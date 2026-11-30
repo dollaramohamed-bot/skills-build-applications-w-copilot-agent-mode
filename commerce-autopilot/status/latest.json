@@ -4,14 +4,14 @@
     "product_categories": "unrestricted",
     "available_spend_cents": 0
   },
-  "observed_at": "2026-11-30T06:43:24.086560+00:00",
-  "run_id": "46368356877",
+  "observed_at": "2026-11-30T12:29:23.578340+00:00",
+  "run_id": "46419110167",
   "mode": "live_public_research",
   "sources": [
     {
       "url": "https://royalcraftwood.com/collections/storage-organization",
       "status": "fetched",
-      "sha256": "c17cb782a0b7850eb0b073178b83f7ff836867a2b6529867725354c6f2357dbd",
+      "sha256": "94179a5ec9dc60f4332f298a4d840245992a5fe8d0c07e363b3473089373222c",
       "product_urls": [
         "https://royalcraftwood.com/products/bamboo-bathroom-organizer",
         "https://royalcraftwood.com/products/bamboo-cheese-board-16x10",
@@ -60,13 +60,13 @@
     {
       "url": "https://trends.google.com/trending/rss?geo=US",
       "status": "fetched",
-      "sha256": "589293da26a39ab2bcbb72c24d3914c6aa0b466f91aceacfce46d681b96f976a",
+      "sha256": "4f98e453e70a99dd2e6c36c367b1bf59bb98a8229984ad0765d418b8db167158",
       "product_urls": []
     },
     {
       "url": "https://products.fourthwall.com/",
       "status": "fetched",
-      "sha256": "eb6e6e977fc5eed3bc1eb4f2ebfbaf82272ee17638ecc4d36f13d4c4d6bbdb74",
+      "sha256": "746439b89b4c2ab7cb0ecba7e57a1fa2284c5899ef951285030bb4a337063550",
       "product_urls": [
         "https://products.fourthwall.com/all-over-print-basic-pillow-case",
         "https://products.fourthwall.com/all-over-print-mens-leggings",
@@ -151,53 +151,53 @@
       ]
     }
   ],
-  "scan_cursor": 756,
+  "scan_cursor": 764,
   "market_attention_queries": [
     {
-      "query": "sunday post thanksgiving flight status",
-      "published": "Sun, 29 Nov 2026 22:10:00 -0800"
+      "query": "arresto",
+      "published": "Mon, 30 Nov 2026 04:10:00 -0800"
     },
     {
-      "query": "paul walker",
-      "published": "Sun, 29 Nov 2026 22:10:00 -0800"
+      "query": "\ub0a0\uc528",
+      "published": "Mon, 30 Nov 2026 04:00:00 -0800"
     },
     {
-      "query": "iran news",
-      "published": "Sun, 29 Nov 2026 21:40:00 -0800"
+      "query": "christina ricci",
+      "published": "Mon, 30 Nov 2026 04:00:00 -0800"
     },
     {
-      "query": "kenley jansen",
-      "published": "Sun, 29 Nov 2026 21:30:00 -0800"
+      "query": "israel news",
+      "published": "Mon, 30 Nov 2026 04:00:00 -0800"
     },
     {
-      "query": "russia news",
-      "published": "Sun, 29 Nov 2026 21:30:00 -0800"
+      "query": "days until christmas",
+      "published": "Mon, 30 Nov 2026 03:50:00 -0800"
     },
     {
-      "query": "christchurch weather",
-      "published": "Sun, 29 Nov 2026 21:30:00 -0800"
+      "query": "ipad cyber monday deals",
+      "published": "Mon, 30 Nov 2026 03:50:00 -0800"
     },
     {
-      "query": "aftershock",
-      "published": "Sun, 29 Nov 2026 21:20:00 -0800"
+      "query": "tiempo de hoy",
+      "published": "Mon, 30 Nov 2026 03:50:00 -0800"
     },
     {
-      "query": "pokemon 30th anniversary",
-      "published": "Sun, 29 Nov 2026 21:10:00 -0800"
+      "query": "prince william news",
+      "published": "Mon, 30 Nov 2026 03:50:00 -0800"
     },
     {
-      "query": "shane steichen",
-      "published": "Sun, 29 Nov 2026 21:00:00 -0800"
+      "query": "\u043f\u043e\u0433\u043e\u0434\u0430",
+      "published": "Mon, 30 Nov 2026 03:40:00 -0800"
     },
     {
-      "query": "when is spotify wrapped coming out",
-      "published": "Sun, 29 Nov 2026 21:00:00 -0800"
+      "query": "colin farrell",
+      "published": "Mon, 30 Nov 2026 03:40:00 -0800"
     }
   ],
   "market_references": [
     {
       "url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-      "observed_at": "2026-11-30T06:43:24.086560+00:00",
+      "observed_at": "2026-11-30T12:29:23.578340+00:00",
       "page_status": "fetched",
       "products": [
         {
@@ -2075,7 +2075,7 @@
       "market_price_comparison": {
         "status": "posted_price_comparison_only",
         "reference_url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-        "observed_at": "2026-11-30T06:43:24.086560+00:00",
+        "observed_at": "2026-11-30T12:29:23.578340+00:00",
         "reference_minimum_price_cents": 1400,
         "contribution_ceiling_if_buyer_pays_shipping_cents": 364,
         "contribution_ceiling_if_seller_pays_shipping_cents": -305,
@@ -2423,7 +2423,6 @@
       ],
       "page_sha256": "e9576093b54e7935f261f7120cfec7d330178f5eafc75d40a0b25fba17dc0270",
       "source_observed_at": "2026-11-30T06:43:24.086560+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2643,7 +2642,6 @@
       ],
       "page_sha256": "0f0e5bcb42453037c24f446b20fc4e1016be3dffc639853fa0a6841e7ab5f1ff",
       "source_observed_at": "2026-11-30T06:43:24.086560+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2863,7 +2861,6 @@
       ],
       "page_sha256": "ed690ee651a9f7f30c6ee4e2ac16218902de8d57a5c4c19f17e564fe7b868837",
       "source_observed_at": "2026-11-30T06:43:24.086560+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3083,7 +3080,6 @@
       ],
       "page_sha256": "75487327404fe39567f2978719c7209c20f55cd0b24aac047f564d55870e2970",
       "source_observed_at": "2026-11-30T06:43:24.086560+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3221,7 +3217,6 @@
       ],
       "page_sha256": "1a2f7edd552e0a8a0573500aa8621530cbdeac1cd615560afb6b88b6c2189b98",
       "source_observed_at": "2026-11-30T06:43:24.086560+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3298,7 +3293,6 @@
       ],
       "page_sha256": "f04a48406dc09e50ac0a3d4b8a9aca17e225d27a5106ac25c5698af341b05800",
       "source_observed_at": "2026-11-30T06:43:24.086560+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3472,7 +3466,6 @@
       ],
       "page_sha256": "edc800d7646f1733c2abb4c75830d04528aed69d145176e5cd6ed76db84f7bf4",
       "source_observed_at": "2026-11-30T06:43:24.086560+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3692,7 +3685,6 @@
       ],
       "page_sha256": "265cecae7ab233cbc6c59cadd1fc3461f71df5bbd0ae3dbb8cbf0f77a097afd9",
       "source_observed_at": "2026-11-30T06:43:24.086560+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3811,6 +3803,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-11-30T12:29:23.578340+00:00",
+      "page_sha256": "ee79b74fe30979cb87e2f4906fa53ca28effa0d60f06ee8aa12fe697af7c1fa4",
       "public_product_data": [
         {
           "name": "Independent Trading Co. Pigment Dyed Hoodie",
@@ -3844,8 +3839,6 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "75e2b9415e5442122a061ffa223bbaf39588793075a4808769da4f64af10db58",
-      "source_observed_at": "2026-11-28T12:25:57.040073+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3881,6 +3874,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-11-30T12:29:23.578340+00:00",
+      "page_sha256": "29c9eb2175f33fa7ef7a083ae0eb988eaad7d74f2e26046e90729be938ac6e02",
       "public_product_data": [
         {
           "name": "Jigsaw Puzzle",
@@ -3898,8 +3894,6 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "f2c2726ee1f5d7ca376ff2d3fa27ba3784a382273650ac8b5b1ddf4b47546734",
-      "source_observed_at": "2026-11-28T12:25:57.040073+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3935,6 +3929,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-11-30T12:29:23.578340+00:00",
+      "page_sha256": "3243d19d050d6ee71d9499499d5db89b465181bac18b2e9aebd01c6c9fd1f165",
       "public_product_data": [
         {
           "name": "Kiss Cut Stickers",
@@ -3954,8 +3951,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 12,
+                      "minValue": 8,
+                      "maxValue": 10,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -3974,8 +3971,6 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "e704247146935c4d035470f36113fbfd4ba44e10e4cd869483c6024e7da008fa",
-      "source_observed_at": "2026-11-28T12:25:57.040073+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4012,8 +4007,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 12,
+                "minValue": 8,
+                "maxValue": 10,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -4048,6 +4043,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-11-30T12:29:23.578340+00:00",
+      "page_sha256": "3a61ac15cd88fb4a16cfd4380659649d453e82e91012a4f4dec1966130579d2a",
       "public_product_data": [
         {
           "name": "Knitted Cardigan Without Pocket",
@@ -4065,8 +4063,6 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "ea0c6820f99f2a92bc21e6927137fbc53407f90cc631f1a4f13874789dc9451c",
-      "source_observed_at": "2026-11-28T12:25:57.040073+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4102,6 +4098,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-11-30T12:29:23.578340+00:00",
+      "page_sha256": "b7755cee2e9db4126b77fef2760ce672fc27aeb449d28cc3ebe22f397f2f9099",
       "public_product_data": [
         {
           "name": "Knitted Unisex Plus Size Crewneck Sweater",
@@ -4119,8 +4118,6 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "7fa1e1c48083ee84b212902f2f2805aae91b92344ef5449b04c08a26ef38fa31",
-      "source_observed_at": "2026-11-28T12:25:57.040073+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4156,6 +4153,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-11-30T12:29:23.578340+00:00",
+      "page_sha256": "9b2e8b13e2a4bf7bd13c8e8db524f2d892c7cfa84c68b5354760bd4d517554ab",
       "public_product_data": [
         {
           "name": "Knitted Unisex Quarter Zip Sweater",
@@ -4173,8 +4173,6 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "7ce1eab65245dfad3da0bdb38be0b7affdf02dc6b2de1e2b41dbd7892c6f1a5f",
-      "source_observed_at": "2026-11-28T12:25:57.040073+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4209,6 +4207,26 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-11-30T12:29:23.578340+00:00",
+      "page_sha256": "0501dc4f07b2d6eda6b87b7889fbb711b91644c83df7587786e199d35e4b1031",
+      "public_product_data": [
+        {
+          "name": " Knitted Unisex Zipped Bomber Jacket",
+          "sku": "pro_LOH9t4-rQPmRw8r6JzzKiA",
+          "catalog_offers": [
+            {
+              "name": " Knitted Unisex Zipped Bomber Jacket (Knitted)",
+              "url": "https://products.fourthwall.com/knitted-unisex-zipped-bomber-jacket?selectedColor=Knitted",
+              "priceCurrency": "USD",
+              "price": 50,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -4262,8 +4280,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "7d2be2a246152b957afcd61fb6fbfba39d84afb1ae1b9cd31188646e895fad46",
-      "source_observed_at": "2026-11-28T18:23:16.062890+00:00",
+      "page_sha256": "780771245197c874d9cf8dfb15cb6e1283befa39dd05c48aa1218198a7047875",
+      "source_observed_at": "2026-11-30T12:29:23.578340+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7295,8 +7314,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "23613b991ec592350275f97619f1d9ef136b41189502a2a641b7eda0e76d98a3",
-      "source_observed_at": "2026-11-29T00:44:53.259015+00:00",
+      "page_sha256": "9d091a4e5070eb70c5e9378a7edbebfc1bbc28c6f6d30389d39ac61ab52b8203",
+      "source_observed_at": "2026-11-30T12:29:23.578340+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7348,8 +7368,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "2a64d120d862e53aed2796b8b68ff3e6950f7c77f37b78e2c4a4ec513d09954f",
-      "source_observed_at": "2026-11-29T00:44:53.259015+00:00",
+      "page_sha256": "d94d41dd98504d4d36f4a0a6a8a16ae86578de8fd1b7310bb19ab1af11a4566d",
+      "source_observed_at": "2026-11-30T12:29:23.578340+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7401,8 +7422,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "6915096d9db377414c21bff55afcd781f2c0a007767a81c936682d3b655c33b1",
-      "source_observed_at": "2026-11-29T06:30:34.812094+00:00",
+      "page_sha256": "838fda19d5ffb77c135a4ec316de050d3ee30bb12ef3c2584abad150cf39dd98",
+      "source_observed_at": "2026-11-30T12:29:23.578340+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7454,8 +7476,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "550d59e4a85c531916dbd38fb0032a08172cfc9d90603bcd0f0dce1e519d2509",
-      "source_observed_at": "2026-11-29T06:30:34.812094+00:00",
+      "page_sha256": "5abdd203410a5afac3ba1180f88fc1793f1e39b947f92652e2bbce78c91e3c89",
+      "source_observed_at": "2026-11-30T12:29:23.578340+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7507,8 +7530,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "678a34f981208c9e2c34caf7a72843a52d939ad78dd3ad3e4b7a3c8f9ab9003d",
-      "source_observed_at": "2026-11-29T06:30:34.812094+00:00",
+      "page_sha256": "ed07b5b6c8b11cf73c35faa51e3541f01678c67d151fe1ea557eb565fc761ce4",
+      "source_observed_at": "2026-11-30T12:29:23.578340+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7560,8 +7584,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "3b4c2b10639bd602d6012c3d062eebe0b13cab79ac89800fb5a98316d0238b90",
-      "source_observed_at": "2026-11-29T06:30:34.812094+00:00",
+      "page_sha256": "615324600a946fd70f241684f89d22b18b8e1e3cd059d87983b6a1c875e16946",
+      "source_observed_at": "2026-11-30T12:29:23.578340+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7613,8 +7638,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "b1ac730552022099b8902c0b5e1d0c8f4cb2f0c76e8550c7a56a487ca07be42e",
-      "source_observed_at": "2026-11-29T06:30:34.812094+00:00",
+      "page_sha256": "2236daa583617c8fa74bbde056c4cfc4c329ae5762f3c066ff2742da01618ea3",
+      "source_observed_at": "2026-11-30T12:29:23.578340+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7666,8 +7692,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "2c91cfec175710be84b24dd5c15a5eb98eae74132c1b1b737936d632ecb4bf4b",
-      "source_observed_at": "2026-11-29T06:30:34.812094+00:00",
+      "page_sha256": "505b0f64ce4226e22a1ebf43661a68282697d3d4e95b25df5fc49a36537830d4",
+      "source_observed_at": "2026-11-30T12:29:23.578340+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9099,7 +9126,6 @@
       ],
       "page_sha256": "61cad3ebfcb219e38557e377c17857c0519af5d54cc84fca17d8cf73b8c24611",
       "source_observed_at": "2026-11-30T06:43:24.086560+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9153,7 +9179,6 @@
       ],
       "page_sha256": "61ba1896391d254c1faa508ab2498752d79b75f46fb726175a758a245b05a745",
       "source_observed_at": "2026-11-30T06:43:24.086560+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9207,7 +9232,6 @@
       ],
       "page_sha256": "22c2681aacec8517261a99b52dd78c25ee515ceb5c99018acef78b6a3b373acd",
       "source_observed_at": "2026-11-30T06:43:24.086560+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9261,7 +9285,6 @@
       ],
       "page_sha256": "ae998bc37c8909d0ae091ff8ddaf80472f865e79cbba01b5ed1a178320521bf5",
       "source_observed_at": "2026-11-30T06:43:24.086560+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9315,7 +9338,6 @@
       ],
       "page_sha256": "9c86426e611426b1c19308014948b29ee8d111553874b10b60637dd041290f70",
       "source_observed_at": "2026-11-30T06:43:24.086560+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9369,7 +9391,6 @@
       ],
       "page_sha256": "f751151ead06d66e6960f5546a2442b7a944156012fa20bbf1256b5efde9deaf",
       "source_observed_at": "2026-11-30T06:43:24.086560+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9423,7 +9444,6 @@
       ],
       "page_sha256": "f4fd02b81c24eb5d5b55ab7bccedaa37889e173544f6285a7403d1c601de3431",
       "source_observed_at": "2026-11-30T06:43:24.086560+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9477,7 +9497,6 @@
       ],
       "page_sha256": "62ee167fc4cda56cb0d0080d1e2a756b465e5caf4b8ae8d9327db7264bff34a0",
       "source_observed_at": "2026-11-30T06:43:24.086560+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9506,7 +9525,7 @@
     {
       "url": "https://products.fourthwall.com/kiss-cut-stickers-1",
       "required_buyer_payment_for_25_contribution_floor_cents": 3486,
-      "observed_at": "2026-11-28T12:25:57.040073+00:00"
+      "observed_at": "2026-11-30T12:29:23.578340+00:00"
     },
     {
       "url": "https://products.fourthwall.com/enhanced-matte-paper-poster-printed",
