@@ -4,14 +4,14 @@
     "product_categories": "unrestricted",
     "available_spend_cents": 0
   },
-  "observed_at": "2026-11-30T18:27:37.387796+00:00",
-  "run_id": "46484465173",
+  "observed_at": "2026-12-01T00:58:21.930742+00:00",
+  "run_id": "46549537607",
   "mode": "live_public_research",
   "sources": [
     {
       "url": "https://royalcraftwood.com/collections/storage-organization",
       "status": "fetched",
-      "sha256": "5ede3ab46302c071bd01ed7624ecd0bc406ab6858081be291796feb1b87fff54",
+      "sha256": "0f449fcf4fdcd816edf37f68c2f1234bc816e9b6b320006386f1e036cad0abc9",
       "product_urls": [
         "https://royalcraftwood.com/products/bamboo-bathroom-organizer",
         "https://royalcraftwood.com/products/bamboo-cheese-board-16x10",
@@ -60,13 +60,13 @@
     {
       "url": "https://trends.google.com/trending/rss?geo=US",
       "status": "fetched",
-      "sha256": "91ff80abfab6bdc0f1d44444a311cb06877036eea955da4e9b8badd15b284e24",
+      "sha256": "afddb2afe1d4c35ae65f0037a10492fa37498ffb7f8e71909be760ed2ae4501c",
       "product_urls": []
     },
     {
       "url": "https://products.fourthwall.com/",
       "status": "fetched",
-      "sha256": "b4197b6b0eddd4576c6e24c8b979a236cbc2d728bbc201bb596248f41a519eef",
+      "sha256": "8749f1d448ef78bb816e4bc5c04c9dfada33b88eed7a3501ccd3855a86767af6",
       "product_urls": [
         "https://products.fourthwall.com/all-over-print-basic-pillow-case",
         "https://products.fourthwall.com/all-over-print-mens-leggings",
@@ -151,53 +151,53 @@
       ]
     }
   ],
-  "scan_cursor": 772,
+  "scan_cursor": 780,
   "market_attention_queries": [
     {
-      "query": "jason eck",
-      "published": "Mon, 30 Nov 2026 10:10:00 -0800"
+      "query": "ted hurst",
+      "published": "Mon, 30 Nov 2026 16:40:00 -0800"
     },
     {
-      "query": "ap top 25 basketball",
-      "published": "Mon, 30 Nov 2026 10:10:00 -0800"
+      "query": "charlie sheen",
+      "published": "Mon, 30 Nov 2026 16:40:00 -0800"
     },
     {
-      "query": "visa bulletin",
-      "published": "Mon, 30 Nov 2026 10:00:00 -0800"
+      "query": "tetairoa mcmillan",
+      "published": "Mon, 30 Nov 2026 16:40:00 -0800"
     },
     {
-      "query": "s\u00fcper lig",
-      "published": "Mon, 30 Nov 2026 10:00:00 -0800"
+      "query": "jim mora",
+      "published": "Mon, 30 Nov 2026 16:30:00 -0800"
     },
     {
-      "query": "ncaa division i football bowl subdivision",
-      "published": "Mon, 30 Nov 2026 09:50:00 -0800"
+      "query": "shane buechele",
+      "published": "Mon, 30 Nov 2026 16:30:00 -0800"
     },
     {
-      "query": "nick pivetta",
-      "published": "Mon, 30 Nov 2026 09:40:00 -0800"
+      "query": "nocturne show",
+      "published": "Mon, 30 Nov 2026 16:30:00 -0800"
     },
     {
-      "query": "bearista glass cold cup",
-      "published": "Mon, 30 Nov 2026 09:40:00 -0800"
+      "query": "the challenge",
+      "published": "Mon, 30 Nov 2026 16:30:00 -0800"
     },
     {
-      "query": "be\u015fikta\u015f vs galatasaray",
-      "published": "Mon, 30 Nov 2026 09:30:00 -0800"
+      "query": "rihanna",
+      "published": "Mon, 30 Nov 2026 16:30:00 -0800"
     },
     {
-      "query": "drake lindsey",
-      "published": "Mon, 30 Nov 2026 09:30:00 -0800"
+      "query": "baker mayfield",
+      "published": "Mon, 30 Nov 2026 16:20:00 -0800"
     },
     {
-      "query": "memory",
-      "published": "Mon, 30 Nov 2026 09:30:00 -0800"
+      "query": "abortion",
+      "published": "Mon, 30 Nov 2026 16:20:00 -0800"
     }
   ],
   "market_references": [
     {
       "url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-      "observed_at": "2026-11-30T18:27:37.387796+00:00",
+      "observed_at": "2026-12-01T00:58:21.930742+00:00",
       "page_status": "fetched",
       "products": [
         {
@@ -2075,7 +2075,7 @@
       "market_price_comparison": {
         "status": "posted_price_comparison_only",
         "reference_url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-        "observed_at": "2026-11-30T18:27:37.387796+00:00",
+        "observed_at": "2026-12-01T00:58:21.930742+00:00",
         "reference_minimum_price_cents": 1400,
         "contribution_ceiling_if_buyer_pays_shipping_cents": 364,
         "contribution_ceiling_if_seller_pays_shipping_cents": -305,
@@ -4310,9 +4310,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
-      "page_sha256": "86efee09f3764d48f5cf2f4555f4cd8d47043f505c149efb926924aa970dc192",
       "public_product_data": [
         {
           "name": "LA Apparel Womens Ribbed Baby Tee Crop Top",
@@ -4346,6 +4343,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "86efee09f3764d48f5cf2f4555f4cd8d47043f505c149efb926924aa970dc192",
+      "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4381,9 +4380,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
-      "page_sha256": "0404c0ac9008ca0fada5ed57707ecb3e0a0f59f8e6d22d5a6d95064fdf8287ff",
       "public_product_data": [
         {
           "name": "Matte Paper Framed Poster With Mat",
@@ -4483,6 +4479,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "0404c0ac9008ca0fada5ed57707ecb3e0a0f59f8e6d22d5a6d95064fdf8287ff",
+      "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4601,9 +4599,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
-      "page_sha256": "08adaec018dbc523517a76235e6d2f3be57ab9d536d26f188de5d96e4f78b5f4",
       "public_product_data": [
         {
           "name": "Otto Vintage Wash Dad Hat",
@@ -4703,6 +4698,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "08adaec018dbc523517a76235e6d2f3be57ab9d536d26f188de5d96e4f78b5f4",
+      "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4821,9 +4818,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
-      "page_sha256": "d0b844d7f1215445359cf35dab303c3f41f2cf39e78e5318b26a39de95e58467",
       "public_product_data": [
         {
           "name": "Pinnacle Vacuum Insulated Travel Tumbler With Straw",
@@ -4857,6 +4851,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "d0b844d7f1215445359cf35dab303c3f41f2cf39e78e5318b26a39de95e58467",
+      "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4892,9 +4888,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
-      "page_sha256": "cb242161f01e1fca6e903366bb0555a83761df523c2b6444ef69a83ccd54c744",
       "public_product_data": [
         {
           "name": "Premium Matte Art Print",
@@ -4912,6 +4905,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "cb242161f01e1fca6e903366bb0555a83761df523c2b6444ef69a83ccd54c744",
+      "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4947,9 +4942,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
-      "page_sha256": "3f269fc6c3923fe504b1b83eda4f2a6bc0891dd2e98e2ffd94bca5a340becf79",
       "public_product_data": [
         {
           "name": "Richardson Trucker Hat",
@@ -5049,6 +5041,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "3f269fc6c3923fe504b1b83eda4f2a6bc0891dd2e98e2ffd94bca5a340becf79",
+      "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5167,9 +5161,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
-      "page_sha256": "692ef4e5192956b3460d5924cf4fecdf7969a24c3864c1ce52c82e533c6d0ad3",
       "public_product_data": [
         {
           "name": "Shaka Wear Unisex Max Heavyweight Short Sleeve",
@@ -5269,6 +5260,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "692ef4e5192956b3460d5924cf4fecdf7969a24c3864c1ce52c82e533c6d0ad3",
+      "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5387,9 +5380,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
-      "page_sha256": "e44b02e9dac02e951d201a8ed08cbe06ded74c24a0758bd9a83eedc843f7c074",
       "public_product_data": [
         {
           "name": "Stanley/Stella Organic Cotton T-Shirt",
@@ -5489,6 +5479,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "e44b02e9dac02e951d201a8ed08cbe06ded74c24a0758bd9a83eedc843f7c074",
+      "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5607,6 +5599,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-01T00:58:21.930742+00:00",
+      "page_sha256": "942e12f4e064b1208d7e6ae4ac20f6455fc17096782ce3696b3ca04bdd8475f8",
       "public_product_data": [
         {
           "name": "Stanley/Stella Unisex Eco Sweatshirt",
@@ -5626,8 +5621,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 11,
+                      "minValue": 8,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5656,8 +5651,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 11,
+                      "minValue": 8,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5686,8 +5681,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 11,
+                      "minValue": 8,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5706,8 +5701,6 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "fc28e3d19f8123fc9a354c4fc0defd1b93bf5d31785df1ebec99e34d9bca7fcf",
-      "source_observed_at": "2026-11-29T00:44:53.259015+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5744,8 +5737,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 11,
+                "minValue": 8,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5767,8 +5760,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 11,
+                "minValue": 8,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5790,8 +5783,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 11,
+                "minValue": 8,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5826,6 +5819,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-01T00:58:21.930742+00:00",
+      "page_sha256": "21e522458f9d94fb48676c0d84f1abfd1c1ad58bdeb814a54bd4dd2ebe6700ec",
       "public_product_data": [
         {
           "name": "Stanley/Stella Unisex Freestyler Heavyweight Long Sleeve Tee",
@@ -5859,8 +5855,6 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "86b1c311b043b21f82e49233f8797ae3107292e13974d3b14de73cfc75852832",
-      "source_observed_at": "2026-11-29T00:44:53.259015+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5896,6 +5890,108 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-01T00:58:21.930742+00:00",
+      "page_sha256": "84b0a5afbb22f5c4417bb1935ab28b9025b4dabb49d24ef3d80732c1fc8c042d",
+      "public_product_data": [
+        {
+          "name": "Stanley/Stella Unisex Heavyweight Zip-Thru Hoodie ",
+          "sku": "pro_o-rIUvxXT4SNY-j8fw0FNQ",
+          "catalog_offers": [
+            {
+              "name": "Stanley/Stella Unisex Heavyweight Zip-Thru Hoodie  (Black)",
+              "url": "https://products.fourthwall.com/stanley-stella-unisex-heavyweight-zip-thru-hoodie-dtg?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 48.1,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 8,
+                      "maxValue": 13,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Stanley/Stella Unisex Heavyweight Zip-Thru Hoodie  (French Navy)",
+              "url": "https://products.fourthwall.com/stanley-stella-unisex-heavyweight-zip-thru-hoodie-dtg?selectedColor=French+Navy",
+              "priceCurrency": "USD",
+              "price": 48.1,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 8,
+                      "maxValue": 13,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Stanley/Stella Unisex Heavyweight Zip-Thru Hoodie  (Khaki Green)",
+              "url": "https://products.fourthwall.com/stanley-stella-unisex-heavyweight-zip-thru-hoodie-dtg?selectedColor=Khaki+Green",
+              "priceCurrency": "USD",
+              "price": 48.1,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 8,
+                      "maxValue": 13,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5916,7 +6012,90 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_o-rIUvxXT4SNY-j8fw0FNQ",
+            "name": "Stanley/Stella Unisex Heavyweight Zip-Thru Hoodie ",
+            "offer_name": "Stanley/Stella Unisex Heavyweight Zip-Thru Hoodie  (Black)",
+            "catalog_base_floor_cents": 4810,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 5639,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 7787,
+              "2500": 8872,
+              "4000": 10501
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 8,
+                "maxValue": 13,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_o-rIUvxXT4SNY-j8fw0FNQ",
+            "name": "Stanley/Stella Unisex Heavyweight Zip-Thru Hoodie ",
+            "offer_name": "Stanley/Stella Unisex Heavyweight Zip-Thru Hoodie  (French Navy)",
+            "catalog_base_floor_cents": 4810,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 5639,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 7787,
+              "2500": 8872,
+              "4000": 10501
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 8,
+                "maxValue": 13,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_o-rIUvxXT4SNY-j8fw0FNQ",
+            "name": "Stanley/Stella Unisex Heavyweight Zip-Thru Hoodie ",
+            "offer_name": "Stanley/Stella Unisex Heavyweight Zip-Thru Hoodie  (Khaki Green)",
+            "catalog_base_floor_cents": 4810,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 5639,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 7787,
+              "2500": 8872,
+              "4000": 10501
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 8,
+                "maxValue": 13,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -5931,6 +6110,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-01T00:58:21.930742+00:00",
+      "page_sha256": "4e33ef62861a2dce25d67139bbd8233b2d8c52423c79d0f77f11e7a151334e49",
       "public_product_data": [
         {
           "name": "Stanley/Stella Unisex Organic Oversized Sweatshirt",
@@ -5950,8 +6132,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 11,
+                      "minValue": 8,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5980,8 +6162,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 11,
+                      "minValue": 8,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -6010,8 +6192,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 11,
+                      "minValue": 8,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -6030,8 +6212,6 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "69b98ce0b99121343fed258fb4d29674a50eea30af90065b63f50b7ac33a4d09",
-      "source_observed_at": "2026-11-29T00:44:53.259015+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6068,8 +6248,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 11,
+                "minValue": 8,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -6091,8 +6271,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 11,
+                "minValue": 8,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -6114,8 +6294,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 11,
+                "minValue": 8,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -6150,6 +6330,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-01T00:58:21.930742+00:00",
+      "page_sha256": "e4b7224fe2dcc9c321f40b24274bd21ccfb8ad7fe99c07459dc3f1acf3060778",
       "public_product_data": [
         {
           "name": "Stanley/Stella Unisex Organic Side Pocket Hoodie",
@@ -6169,8 +6352,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 11,
+                      "minValue": 8,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -6199,8 +6382,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 11,
+                      "minValue": 8,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -6229,8 +6412,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 11,
+                      "minValue": 8,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -6249,8 +6432,6 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "45c5ee1124815b8e381db68ccf03481e849a7384dd0fcbc0d415cacc06b943a9",
-      "source_observed_at": "2026-11-29T00:44:53.259015+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6287,8 +6468,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 11,
+                "minValue": 8,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -6310,8 +6491,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 11,
+                "minValue": 8,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -6333,8 +6514,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 11,
+                "minValue": 8,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -6369,6 +6550,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-01T00:58:21.930742+00:00",
+      "page_sha256": "733656fe232c48079d7d76ddf53559ef5035051fcdfc7b02a9209c32b0511d4d",
       "public_product_data": [
         {
           "name": "Stanley/Stella Unisex Organic Sweatshirt",
@@ -6388,8 +6572,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 11,
+                      "minValue": 8,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -6418,8 +6602,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 11,
+                      "minValue": 8,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -6448,8 +6632,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 11,
+                      "minValue": 8,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -6468,8 +6652,6 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "a00734f7cc402b5a51e586fbd1ab4b14ea4cb2a01300080bcde47d55923f5102",
-      "source_observed_at": "2026-11-29T00:44:53.259015+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6506,8 +6688,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 11,
+                "minValue": 8,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -6529,8 +6711,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 11,
+                "minValue": 8,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -6552,8 +6734,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 11,
+                "minValue": 8,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -6588,6 +6770,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-01T00:58:21.930742+00:00",
+      "page_sha256": "32c6efdbc26d6265b9a003cbd619b978a460b6839c894c37bc2c794823f823a7",
       "public_product_data": [
         {
           "name": "Stanley/Stella Unisex Essential Eco Hoodie",
@@ -6607,8 +6792,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 11,
+                      "minValue": 8,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -6637,8 +6822,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 11,
+                      "minValue": 8,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -6667,8 +6852,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 11,
+                      "minValue": 8,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -6687,8 +6872,6 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "563a098428e018b14f585afa6ae3f21de65be37245904b9457c2479f45130d9c",
-      "source_observed_at": "2026-11-29T00:44:53.259015+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6725,8 +6908,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 11,
+                "minValue": 8,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -6748,8 +6931,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 11,
+                "minValue": 8,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -6771,8 +6954,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 11,
+                "minValue": 8,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -6807,6 +6990,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-01T00:58:21.930742+00:00",
+      "page_sha256": "4501e33465485ba23cbf9991d5f08a8a693af0dd12b2b564cc384518ff508159",
       "public_product_data": [
         {
           "name": "Thin Canvas (in)",
@@ -6824,8 +7010,6 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "cc20fa4739b0153921f1e8aa80b94ea843715f6351270e7e0a4896f9b4e40e27",
-      "source_observed_at": "2026-11-29T00:44:53.259015+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7924,7 +8108,6 @@
       ],
       "page_sha256": "91ede023f0d4460ef6a59d9f16d1767630339ba5393c22f68f54ca1e9413dc10",
       "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7978,7 +8161,6 @@
       ],
       "page_sha256": "856a380bb5c0dd2e949e0a5ed74c331d7685e89f10bf10a65d34605f3253ce71",
       "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8032,7 +8214,6 @@
       ],
       "page_sha256": "14652c2dab4a0e1c1fb65cb745c3689284317dcc9535ef086f096237268ea249",
       "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8086,7 +8267,6 @@
       ],
       "page_sha256": "5234df2d1091c24d1059fc86a127194f278c1b6687cd4ee47fb77d6d31133fb5",
       "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8140,7 +8320,6 @@
       ],
       "page_sha256": "1c247219e6c1578e56ec3f76041ff52ab844bf005830839255ee282c335b7774",
       "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8194,7 +8373,6 @@
       ],
       "page_sha256": "36444c28ab92ec7d0900c036195973ce9fedb50c041050b5b803f556ed64ab6d",
       "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8248,7 +8426,6 @@
       ],
       "page_sha256": "c60c2a35c987ffdb465cbfecc38861bad25e811921e1468b9743ae4f1c592918",
       "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8302,7 +8479,6 @@
       ],
       "page_sha256": "b8ea1afd02989d39115304d151201aee5a63242b5d8010cb561b053514280ca2",
       "source_observed_at": "2026-11-30T18:27:37.387796+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8354,8 +8530,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "69942e87dfaf41c97dfaf7fcbc12002d917d2ff09a2ba8a2809093e242d5994f",
-      "source_observed_at": "2026-11-29T12:26:09.704731+00:00",
+      "page_sha256": "902c86a7b6111a52694fde9e00c5b72a4beed4c75f3bae0dfd3fbb6e73f76bcd",
+      "source_observed_at": "2026-12-01T00:58:21.930742+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8407,8 +8584,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "097b3e797ae6b231286ff9a415b0c17e56fd49651155f1528706a2cab2fda9e4",
-      "source_observed_at": "2026-11-29T12:26:09.704731+00:00",
+      "page_sha256": "c37919c9769a51e0896198d0b89538b7e65ddd05ddc0a051200c45824fd22e28",
+      "source_observed_at": "2026-12-01T00:58:21.930742+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8460,8 +8638,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "05d458b9de8d627f4a5abac0bbec922271f80ef27da54642a4fe52af38b37cdd",
-      "source_observed_at": "2026-11-29T18:23:46.186117+00:00",
+      "page_sha256": "6ba994b3570e25320ae85d1798aaf6f8ce32fff45d0b8d558c2b8a926a4140e9",
+      "source_observed_at": "2026-12-01T00:58:21.930742+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8513,8 +8692,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "f5420258f48ff01a366c2f3d2d1ca1b4550c064e9835bfee129cf0cd90378ac4",
-      "source_observed_at": "2026-11-29T18:23:46.186117+00:00",
+      "page_sha256": "ec09de5e6aaa977b52bfd9df1750fdada9b5f9e410fc7bf22c22f334b7924100",
+      "source_observed_at": "2026-12-01T00:58:21.930742+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8566,8 +8746,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "43e3caa23554d279927ed3307ee3b6e6f4bf8aa05c593862641a91e7a66fe227",
-      "source_observed_at": "2026-11-29T18:23:46.186117+00:00",
+      "page_sha256": "43ba8e93ed4416e2d6868bc477c8f4130854bfba1aa04159573037ec5e0197b4",
+      "source_observed_at": "2026-12-01T00:58:21.930742+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8619,8 +8800,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "8a69c9c6a8f8a6ea83963818693a2e19c5c2608c1a4ce3fb56e693bf458b67bc",
-      "source_observed_at": "2026-11-29T18:23:46.186117+00:00",
+      "page_sha256": "7f387ef74aaa1ae007e7b4e7f2e63dfeb540059477647b6786b9198e27e897e0",
+      "source_observed_at": "2026-12-01T00:58:21.930742+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8672,8 +8854,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "83430ee664a5c20da4fa369f1cb2c635a6d5766cd3030d4d78fe474e5b9cc224",
-      "source_observed_at": "2026-11-29T18:23:46.186117+00:00",
+      "page_sha256": "f05f4dd6ad50bf78af9977c63c5b64dff8698d5d999d7a7800722cfe4a009551",
+      "source_observed_at": "2026-12-01T00:58:21.930742+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8725,8 +8908,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "e586c3faa065a6f601b92da0fdedea93b239f381d62c7fcc4631e56093bd3e87",
-      "source_observed_at": "2026-11-29T18:23:46.186117+00:00",
+      "page_sha256": "9e6269bd3ae2f65750993dcec95514448fd1532551375ec5499bdff459306adf",
+      "source_observed_at": "2026-12-01T00:58:21.930742+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9829,7 +10013,7 @@
     {
       "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-sweatshirt-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 6888,
-      "observed_at": "2026-11-29T00:44:53.259015+00:00"
+      "observed_at": "2026-12-01T00:58:21.930742+00:00"
     },
     {
       "url": "https://products.fourthwall.com/all-over-print-skater-dress",
@@ -9839,12 +10023,12 @@
     {
       "url": "https://products.fourthwall.com/stanleystella-unisex-essential-eco-hoodie",
       "required_buyer_payment_for_25_contribution_floor_cents": 7255,
-      "observed_at": "2026-11-29T00:44:53.259015+00:00"
+      "observed_at": "2026-12-01T00:58:21.930742+00:00"
     },
     {
       "url": "https://products.fourthwall.com/stanley-stella-unisex-eco-sweatshirt-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 7450,
-      "observed_at": "2026-11-29T00:44:53.259015+00:00"
+      "observed_at": "2026-12-01T00:58:21.930742+00:00"
     },
     {
       "url": "https://products.fourthwall.com/matte-paper-framed-poster-with-mat-uv",
@@ -9859,17 +10043,22 @@
     {
       "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-side-pocket-hoodie-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 7884,
-      "observed_at": "2026-11-29T00:44:53.259015+00:00"
+      "observed_at": "2026-12-01T00:58:21.930742+00:00"
     },
     {
       "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-oversized-sweatshirt-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 7995,
-      "observed_at": "2026-11-29T00:44:53.259015+00:00"
+      "observed_at": "2026-12-01T00:58:21.930742+00:00"
     },
     {
       "url": "https://products.fourthwall.com/all-over-print-unisex-cotton-hoodie-sublimation",
       "required_buyer_payment_for_25_contribution_floor_cents": 8589,
       "observed_at": "2026-11-29T12:26:09.704731+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/stanley-stella-unisex-heavyweight-zip-thru-hoodie-dtg",
+      "required_buyer_payment_for_25_contribution_floor_cents": 8872,
+      "observed_at": "2026-12-01T00:58:21.930742+00:00"
     }
   ],
   "quote_priority_caveat": "Research cost thresholds only. Fixed $25 per-order contribution is a planning case, not a product selection target. Market price, achievable order volume, cash and demand must be evaluated together.",
