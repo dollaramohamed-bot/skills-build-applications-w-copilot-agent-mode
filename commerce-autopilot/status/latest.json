@@ -4,14 +4,14 @@
     "product_categories": "unrestricted",
     "available_spend_cents": 0
   },
-  "observed_at": "2026-12-12T09:41:01.848580+00:00",
-  "run_id": "48959009510",
+  "observed_at": "2026-12-13T04:33:39.212620+00:00",
+  "run_id": "49067199437",
   "mode": "live_public_research",
   "sources": [
     {
       "url": "https://royalcraftwood.com/collections/storage-organization",
       "status": "fetched",
-      "sha256": "4125dc42a469d06e6b0c8cf85291adb1e2f05cf80568fbfa05980a6a18df8033",
+      "sha256": "3316b4be66bf782391326b14ca263fb6c24aba64dfd7c38c5700313be19ace29",
       "product_urls": [
         "https://royalcraftwood.com/products/bamboo-bathroom-organizer",
         "https://royalcraftwood.com/products/bamboo-cheese-board-16x10",
@@ -61,13 +61,13 @@
     {
       "url": "https://trends.google.com/trending/rss?geo=US",
       "status": "fetched",
-      "sha256": "99ab22a6cd9ca707bec1919da0f78bff8722614a82623d47b85ec95ba00fdae0",
+      "sha256": "d3b1d424aa94f3328f25198dd63a102313df7abc277264fddaf8ee66a5fc3935",
       "product_urls": []
     },
     {
       "url": "https://products.fourthwall.com/",
       "status": "fetched",
-      "sha256": "2782e043ad3e05a897c81a4893a957d73b59e4bfd416a36de4ebf74a815a4495",
+      "sha256": "218daf351f049c6d80ac06a2cc4f1fe9f7eaba8964c47051c07cc3e3228e0382",
       "product_urls": [
         "https://products.fourthwall.com/all-over-print-basic-pillow-case",
         "https://products.fourthwall.com/all-over-print-mens-leggings",
@@ -124,7 +124,7 @@
     {
       "url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
       "status": "fetched",
-      "sha256": "6c4f94d5d364bd6062bbfe0511f65a872851db001bc13e0f641dd76ee3112591",
+      "sha256": "0411339786b27abc2f11da8ef86a8960275d517b0e823a7a4addc6682fad1ccd",
       "product_urls": [
         "https://deverror101-shop.fourthwall.com/en-aud/products/black-glossy-mug",
         "https://deverror101-shop.fourthwall.com/en-brl/products/black-glossy-mug",
@@ -152,53 +152,53 @@
       ]
     }
   ],
-  "scan_cursor": 1020,
+  "scan_cursor": 1028,
   "market_attention_queries": [
     {
-      "query": "stock market today",
-      "published": "Sat, 12 Dec 2026 01:20:00 -0800"
+      "query": "robert de niro",
+      "published": "Sat, 12 Dec 2026 20:20:00 -0800"
     },
     {
-      "query": "cardi b",
-      "published": "Sat, 12 Dec 2026 01:20:00 -0800"
+      "query": "josh hokit",
+      "published": "Sat, 12 Dec 2026 20:20:00 -0800"
     },
     {
-      "query": "costco stock",
-      "published": "Sat, 12 Dec 2026 01:20:00 -0800"
+      "query": "mamdani",
+      "published": "Sat, 12 Dec 2026 20:20:00 -0800"
     },
     {
-      "query": "\u5929\u6c14",
-      "published": "Sat, 12 Dec 2026 01:20:00 -0800"
+      "query": "usu basketball",
+      "published": "Sat, 12 Dec 2026 20:20:00 -0800"
     },
     {
-      "query": "jubilaci\u00f3n",
-      "published": "Sat, 12 Dec 2026 01:20:00 -0800"
+      "query": "lauri markkanen",
+      "published": "Sat, 12 Dec 2026 20:20:00 -0800"
     },
     {
-      "query": "napoli",
-      "published": "Sat, 12 Dec 2026 01:20:00 -0800"
+      "query": "killing castro",
+      "published": "Sat, 12 Dec 2026 20:10:00 -0800"
     },
     {
-      "query": "iren stock",
-      "published": "Sat, 12 Dec 2026 01:10:00 -0800"
+      "query": "jalen johnson",
+      "published": "Sat, 12 Dec 2026 20:10:00 -0800"
     },
     {
-      "query": "dortmund",
-      "published": "Sat, 12 Dec 2026 01:10:00 -0800"
+      "query": "jalen johnson injury",
+      "published": "Sat, 12 Dec 2026 20:10:00 -0800"
     },
     {
-      "query": "sabonis",
-      "published": "Sat, 12 Dec 2026 01:10:00 -0800"
+      "query": "jermall charlo",
+      "published": "Sat, 12 Dec 2026 20:10:00 -0800"
     },
     {
-      "query": "coinbase",
-      "published": "Sat, 12 Dec 2026 01:10:00 -0800"
+      "query": "ciryl gane",
+      "published": "Sat, 12 Dec 2026 20:00:00 -0800"
     }
   ],
   "market_references": [
     {
       "url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-      "observed_at": "2026-12-12T09:41:01.848580+00:00",
+      "observed_at": "2026-12-13T04:33:39.212620+00:00",
       "page_status": "fetched",
       "products": [
         {
@@ -1574,9 +1574,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
-      "page_sha256": "4b6f42c7741f370f2e7ca99c3b44347e910765549193de47e5d34fd8a07cabcc",
       "public_product_data": [
         {
           "name": "Bella+Canvas Unisex Supersoft T-Shirt",
@@ -1676,6 +1673,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "4b6f42c7741f370f2e7ca99c3b44347e910765549193de47e5d34fd8a07cabcc",
+      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1794,9 +1793,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
-      "page_sha256": "5b158ead7fdc68a23b2b756c8f09557158dd27ca9465f5b50a3eae7e1f69b7ff",
       "public_product_data": [
         {
           "name": "Black Glossy Mug",
@@ -1836,6 +1832,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "5b158ead7fdc68a23b2b756c8f09557158dd27ca9465f5b50a3eae7e1f69b7ff",
+      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1898,7 +1896,7 @@
       "market_price_comparison": {
         "status": "posted_price_comparison_only",
         "reference_url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-        "observed_at": "2026-12-12T09:41:01.848580+00:00",
+        "observed_at": "2026-12-13T04:33:39.212620+00:00",
         "reference_minimum_price_cents": 1400,
         "contribution_ceiling_if_buyer_pays_shipping_cents": 364,
         "contribution_ceiling_if_seller_pays_shipping_cents": -305,
@@ -1926,9 +1924,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
-      "page_sha256": "3ddd38ea0891212c598eec4855461c14c593a396f1fba5384c5687bb769d5a65",
       "public_product_data": [
         {
           "name": "Ceramic Mug with Color Inside",
@@ -2028,6 +2023,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "3ddd38ea0891212c598eec4855461c14c593a396f1fba5384c5687bb769d5a65",
+      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2146,9 +2143,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
-      "page_sha256": "c1bf7dbfb0cd3ed6135051ebc0cafd82937bbb46050715f2e18271911a075a42",
       "public_product_data": [
         {
           "name": "Comfort Colors Garment-Dyed Heavyweight T-Shirt",
@@ -2248,6 +2242,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "c1bf7dbfb0cd3ed6135051ebc0cafd82937bbb46050715f2e18271911a075a42",
+      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2366,9 +2362,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
-      "page_sha256": "ef7c3dc6b541d4c6e639b635d89816e7bb9e7b1aba87766ef91d7a65d5e85b64",
       "public_product_data": [
         {
           "name": "Corzo Copper Vacuum Insulated Cup",
@@ -2402,6 +2395,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "ef7c3dc6b541d4c6e639b635d89816e7bb9e7b1aba87766ef91d7a65d5e85b64",
+      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2437,9 +2432,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
-      "page_sha256": "2f7542006c057d1443989449aa18543382ab0bdfe8f20cc7dc0918a65863631b",
       "public_product_data": [
         {
           "name": "Cotton Heritage Men's Premium Heavyweight Tee",
@@ -2539,6 +2531,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "2f7542006c057d1443989449aa18543382ab0bdfe8f20cc7dc0918a65863631b",
+      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2758,7 +2752,6 @@
       ],
       "page_sha256": "911e86c8f281b70ccb7a7482663801f10f76cb32b5776f53b532fba0f9d09b5a",
       "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2978,7 +2971,6 @@
       ],
       "page_sha256": "70993f6846dd581afe371c105f299f41580d6aa167dc3495871384c8ce68d2f8",
       "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3097,6 +3089,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
+      "page_sha256": "66c78938abd06d9293a464b7e72ed9383738491f22015a140279d7252bb89356",
       "public_product_data": [
         {
           "name": "Custom Plushie",
@@ -3114,8 +3109,6 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "090d11bee5c1199383407b48927f85595469c8bd4352d193e9b44c225474b3ce",
-      "source_observed_at": "2026-12-10T22:54:53.608007+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3151,6 +3144,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
+      "page_sha256": "75e043aa14259df0c7cb15d6c2527d3a78b7828a9e3a73a1a3e6b9b694c28112",
       "public_product_data": [
         {
           "name": "Enhanced Matte Paper Poster",
@@ -3171,7 +3167,7 @@
                   "deliveryTime": {
                     "transitTime": {
                       "minValue": 8,
-                      "maxValue": 13,
+                      "maxValue": 11,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -3190,8 +3186,6 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "09db1bda17ce1d1422cd1eed222132ddda96a57a34172fe9fee8be5f465958c8",
-      "source_observed_at": "2026-12-10T22:54:53.608007+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3229,7 +3223,7 @@
             "transit_time": {
               "transitTime": {
                 "minValue": 8,
-                "maxValue": 13,
+                "maxValue": 11,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -3264,6 +3258,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
+      "page_sha256": "7be3e70076409ae5d3cd96d9f118358c402180e2ea99ec2d866b85254a7fe4aa",
       "public_product_data": [
         {
           "name": "Foam Core Sign",
@@ -3281,8 +3278,6 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "4b3f1ef58b070a728915ed14bf4b1cffc8a33171bacda10822ed4287c02e48d8",
-      "source_observed_at": "2026-12-10T22:54:53.608007+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3318,6 +3313,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
+      "page_sha256": "0cd87b668bf7f4034fbe94f949c4e1b3083b71db38a590b03746fbd6be9aa22e",
       "public_product_data": [
         {
           "name": "Framed High-Quality Matte Poster",
@@ -3337,8 +3335,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 12,
-                      "maxValue": 14,
+                      "minValue": 10,
+                      "maxValue": 12,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -3367,8 +3365,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 12,
-                      "maxValue": 14,
+                      "minValue": 10,
+                      "maxValue": 12,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -3397,8 +3395,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 12,
-                      "maxValue": 14,
+                      "minValue": 10,
+                      "maxValue": 12,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -3417,8 +3415,6 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "f434fccb34de16e9478c9e7daac60414ac8a6b7243394ea6a110000784cd28e2",
-      "source_observed_at": "2026-12-10T22:54:53.608007+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3455,8 +3451,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 12,
-                "maxValue": 14,
+                "minValue": 10,
+                "maxValue": 12,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -3478,8 +3474,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 12,
-                "maxValue": 14,
+                "minValue": 10,
+                "maxValue": 12,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -3501,8 +3497,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 12,
-                "maxValue": 14,
+                "minValue": 10,
+                "maxValue": 12,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -3537,6 +3533,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
+      "page_sha256": "47089cc02a748082b412b12e04f6bead63c41a07f8ede81cf23c3c63604dede4",
       "public_product_data": [
         {
           "name": "Gildan Heavyweight T-Shirt",
@@ -3556,8 +3555,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 7,
-                      "maxValue": 12,
+                      "minValue": 8,
+                      "maxValue": 11,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -3586,8 +3585,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 7,
-                      "maxValue": 12,
+                      "minValue": 8,
+                      "maxValue": 11,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -3616,8 +3615,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 7,
-                      "maxValue": 12,
+                      "minValue": 8,
+                      "maxValue": 11,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -3636,8 +3635,6 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "e723b62dc5ce56669a4c676c39b9f26819882632ee96d5d7df13629c1cb5db48",
-      "source_observed_at": "2026-12-10T22:54:53.608007+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3674,8 +3671,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 7,
-                "maxValue": 12,
+                "minValue": 8,
+                "maxValue": 11,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -3697,8 +3694,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 7,
-                "maxValue": 12,
+                "minValue": 8,
+                "maxValue": 11,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -3720,8 +3717,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 7,
-                "maxValue": 12,
+                "minValue": 8,
+                "maxValue": 11,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -3756,6 +3753,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
+      "page_sha256": "6f212d75ca1c14d8076dd9f32037b42cf6ad30611639f1bc1e8059c6dbaeb90c",
       "public_product_data": [
         {
           "name": "Independent Trading Co. Pigment Dyed Hoodie",
@@ -3789,8 +3789,6 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "63e82b41a5c6fc5c136468ae276b6adc2511fa5d41cd6287bbdf21fef9205bb5",
-      "source_observed_at": "2026-12-10T22:54:53.608007+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3825,6 +3823,26 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
+      "page_sha256": "34ac2aa2d1ce0f1421aae163dfe70f99015f1841804e0f90b4354e1e4802a308",
+      "public_product_data": [
+        {
+          "name": "Jigsaw Puzzle",
+          "sku": "pro_2O8NDLp6TFGBttqSHDpK2Q",
+          "catalog_offers": [
+            {
+              "name": "Jigsaw Puzzle (White)",
+              "url": "https://products.fourthwall.com/jigsaw-puzzle-sublimation?selectedColor=White",
+              "priceCurrency": "USD",
+              "price": 24.45,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -3861,6 +3879,48 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
+      "page_sha256": "101d2ccef79946200add7acf12aa08fd22e360bc1cbfc0528e13285da702cdf6",
+      "public_product_data": [
+        {
+          "name": "Kiss Cut Stickers",
+          "sku": "pro_358",
+          "catalog_offers": [
+            {
+              "name": "Kiss Cut Stickers (White)",
+              "url": "https://products.fourthwall.com/kiss-cut-stickers-1?selectedColor=White",
+              "priceCurrency": "USD",
+              "price": 2.29,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 9,
+                      "maxValue": 11,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.49,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3881,7 +3941,44 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_358",
+            "name": "Kiss Cut Stickers",
+            "offer_name": "Kiss Cut Stickers (White)",
+            "catalog_base_floor_cents": 229,
+            "us_shipping_floor_cents": 449,
+            "landed_floor_cents": 678,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 2400,
+              "2500": 3486,
+              "4000": 5115
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 9,
+                "maxValue": 11,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -4911,20 +5008,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "Cutting Board Set of 5, Bamboo",
-          "sku": "RCW-CUTBO-SET-5",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "d153c73016192cde2e72893f657ccdaf46ed0e5898f90243fb2c502f43a131e2",
-      "source_observed_at": "2026-12-10T22:54:53.608007+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4960,20 +5043,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "Cutting Board XXL, 20\u201dx14\u201d",
-          "sku": "RCW-CUTBO-XL",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "68af6f999fafd25fc890262afe3247e0608f94a6b7a078f47eaac96c7de1bdd6",
-      "source_observed_at": "2026-12-10T22:54:53.608007+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5009,20 +5078,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "Drawer Dividers 22\u201d, Black",
-          "sku": "RCW-DVDRS2-BLK",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "e48910a5dc3f6c62da9e2f4da9b77b6cdf28d8310d30f5c5715245fb796d6c2b",
-      "source_observed_at": "2026-12-10T22:54:53.608007+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5058,20 +5113,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "Drawer Dividers 22\u201d, Gray",
-          "sku": "RCW-DVDRS2-GR",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "34e4f63c75a3f2779c2185195e6ec070784c2e9888b385f46b8b9f6f9a2e401f",
-      "source_observed_at": "2026-12-10T22:54:53.608007+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5107,20 +5148,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "Drawer Dividers 22\u201d, Natural",
-          "sku": "RCW-DVDRS2",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "f7b0583847408546c6ec8e187cffc53f3f419ccfbfe1ec9b94c9c0fcea399c06",
-      "source_observed_at": "2026-12-10T22:54:53.608007+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5156,20 +5183,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "Drawer Dividers 22\u201d, White",
-          "sku": "RCW-DVDRS2-WHT",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "d8ddf5441c9ff7979f7d5b6c79a0a11e90146ec28f9b9103085b9b68bfe91a64",
-      "source_observed_at": "2026-12-10T22:54:53.608007+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5205,20 +5218,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "Storage Box Set of 8, Natural",
-          "sku": "RCW-STBOX-DR-8",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "3edb2769ffc12da71c49f3c9189cc9946821f978a1b41d62da7c8d8f3d48b649",
-      "source_observed_at": "2026-12-10T22:54:53.608007+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5254,20 +5253,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "Basic Silverware Drawer Organizer, Black",
-          "sku": "RCW-KITDRAW-B-BLK",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "094ee7d2bb498cae499c1675d6e5a245cd3a5b09cb48f3e0270d5c9b1c77f7cf",
-      "source_observed_at": "2026-12-10T22:54:53.608007+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5695,9 +5680,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
-      "page_sha256": "bd1ab5c5085ed905c8d6a2ea7c5874d31049ce2a6b6c5253afea5a71d1142283",
       "public_product_data": [
         {
           "name": "Utensil Drawer Organizer, Gray (5 Slots)",
@@ -5710,6 +5692,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "bd1ab5c5085ed905c8d6a2ea7c5874d31049ce2a6b6c5253afea5a71d1142283",
+      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5745,9 +5729,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
-      "page_sha256": "8b6da6b45a25a315970dc0911abaf090a1a2e0c6db07bed34826ca76bfd76ff8",
       "public_product_data": [
         {
           "name": "Utensil Drawer Organizer, Natural (5 Slots)",
@@ -5760,6 +5741,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "8b6da6b45a25a315970dc0911abaf090a1a2e0c6db07bed34826ca76bfd76ff8",
+      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5795,9 +5778,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
-      "page_sha256": "e011e5feae81bad3f6ac40ac11551edc20f1141c567dfe33341bc9d6fd56049a",
       "public_product_data": [
         {
           "name": "Utensil Drawer Organizer, White (5 Slots)",
@@ -5810,6 +5790,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "e011e5feae81bad3f6ac40ac11551edc20f1141c567dfe33341bc9d6fd56049a",
+      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5845,9 +5827,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
-      "page_sha256": "f8ed47b84891148f56e06796c48d6cd22838b1025ed5f9565c44f844edc42b82",
       "public_product_data": [
         {
           "name": "Foldable Bathtub Caddy Tray, Natural",
@@ -5860,6 +5839,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "f8ed47b84891148f56e06796c48d6cd22838b1025ed5f9565c44f844edc42b82",
+      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5895,9 +5876,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
-      "page_sha256": "befc9bbec2e2897857e096d0fd7dbb3990cd854301d1076a7f44817e2fd241b6",
       "public_product_data": [
         {
           "name": "Cheese Board Set with Slate Plate",
@@ -5910,6 +5888,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "befc9bbec2e2897857e096d0fd7dbb3990cd854301d1076a7f44817e2fd241b6",
+      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5945,9 +5925,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
-      "page_sha256": "ce5245ee933f9fc555687c157d6da34e060575f011072ecfa6b83034b3b5ec11",
       "public_product_data": [
         {
           "name": "Cheese Board w/knives, 16.5\"x11\"",
@@ -5960,6 +5937,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "ce5245ee933f9fc555687c157d6da34e060575f011072ecfa6b83034b3b5ec11",
+      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5995,9 +5974,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
-      "page_sha256": "78f1063d9dac64fac1970a3a56968d7ca9b78d89f3b329383cd37afc5c4660b9",
       "public_product_data": [
         {
           "name": "Cheese Board with Slate Plate",
@@ -6010,6 +5986,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "78f1063d9dac64fac1970a3a56968d7ca9b78d89f3b329383cd37afc5c4660b9",
+      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6045,9 +6023,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
-      "page_sha256": "262ffa2370f0b9e78d0d0030318abc4df09d1a4adf6be253738b2e04ec287325",
       "public_product_data": [
         {
           "name": "Cutting Board XL, 18\u201dx12\u201d",
@@ -6060,6 +6035,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "262ffa2370f0b9e78d0d0030318abc4df09d1a4adf6be253738b2e04ec287325",
+      "source_observed_at": "2026-12-12T09:41:01.848580+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6094,6 +6071,21 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
+      "page_sha256": "c0acb544e7e5178e50a2608d8eb7a806fb07b956ae220b0263386513b287d75a",
+      "public_product_data": [
+        {
+          "name": "Dish Washing Brush",
+          "sku": "RCW-DWB-BMB",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -6130,6 +6122,21 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
+      "page_sha256": "3a73576e61313de1f0d34d18f80e33a49c13bb9221fdd05dc7baea1e2bdbfdd7",
+      "public_product_data": [
+        {
+          "name": "Cutting Board 3XL, 24\u201d x 18\u201d",
+          "sku": "RCW-CUTBO-3XL",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6164,6 +6171,21 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
+      "page_sha256": "f28a83375836775f7937fca9e7eef7c1c96dee0947ef97eb1e05b84ce7ff1f57",
+      "public_product_data": [
+        {
+          "name": "Foldable Bathtub Caddy Tray, Black",
+          "sku": "RCW-FLD-CAD-BLK",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -6200,6 +6222,21 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
+      "page_sha256": "8c9af9c246f7f33a04ce244373cbfba44547f2f817b98ac9017dd289ae8535a0",
+      "public_product_data": [
+        {
+          "name": "Foldable Bathtub Caddy Tray, Brown",
+          "sku": "RCW-FLD-CAD-BRW",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6234,6 +6271,21 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
+      "page_sha256": "647d71e950aad7fc71ec2dc683236adad8de8ceb8e04b41b28ae77f0bb4be93f",
+      "public_product_data": [
+        {
+          "name": "Cutting Board Mineral Oil, 300ml",
+          "sku": "RCW-CBOIL-300",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -6270,6 +6322,21 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
+      "page_sha256": "6d885fcdb0d73b2b4036b012e5949f117f483ac6323cf4f0c5e9095584cfe999",
+      "public_product_data": [
+        {
+          "name": "Storage Box Set of 5, Natural",
+          "sku": "RCW-STBOX-DR-MB",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6305,6 +6372,21 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
+      "page_sha256": "ad02f195821f86628d0a93c718cfd5b0e70e2c5490efb4619e54240ef139c64d",
+      "public_product_data": [
+        {
+          "name": "Cheese Board Set, Round",
+          "sku": "RCW-CUTBO-CPTS",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6339,6 +6421,21 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
+      "page_sha256": "6453eafd3d549f2a52cc7e0d9488fec054102ec758441fa0698d883fd6c2bdcd",
+      "public_product_data": [
+        {
+          "name": "Cheese Board, Round",
+          "sku": "RCW-RCHSBO",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -6506,14 +6603,19 @@
   ],
   "quote_priorities": [
     {
+      "url": "https://products.fourthwall.com/kiss-cut-stickers-1",
+      "required_buyer_payment_for_25_contribution_floor_cents": 3486,
+      "observed_at": "2026-12-13T04:33:39.212620+00:00"
+    },
+    {
       "url": "https://products.fourthwall.com/enhanced-matte-paper-poster-printed",
       "required_buyer_payment_for_25_contribution_floor_cents": 3889,
-      "observed_at": "2026-12-10T22:54:53.608007+00:00"
+      "observed_at": "2026-12-13T04:33:39.212620+00:00"
     },
     {
       "url": "https://products.fourthwall.com/gildan-heavyweight-t-shirt-dtfx-1",
       "required_buyer_payment_for_25_contribution_floor_cents": 4247,
-      "observed_at": "2026-12-10T22:54:53.608007+00:00"
+      "observed_at": "2026-12-13T04:33:39.212620+00:00"
     },
     {
       "url": "https://products.fourthwall.com/black-glossy-mug",
@@ -6558,7 +6660,7 @@
     {
       "url": "https://products.fourthwall.com/framed-high-quality-matte-poster-printed",
       "required_buyer_payment_for_25_contribution_floor_cents": 6142,
-      "observed_at": "2026-12-10T22:54:53.608007+00:00"
+      "observed_at": "2026-12-13T04:33:39.212620+00:00"
     },
     {
       "url": "https://products.fourthwall.com/cotton-heritage-unisex-premium-hoodie-dtfx",
