@@ -4,14 +4,14 @@
     "product_categories": "unrestricted",
     "available_spend_cents": 0
   },
-  "observed_at": "2026-12-13T06:35:43.408185+00:00",
-  "run_id": "49077435034",
+  "observed_at": "2026-12-13T12:31:03.758955+00:00",
+  "run_id": "49109799197",
   "mode": "live_public_research",
   "sources": [
     {
       "url": "https://royalcraftwood.com/collections/storage-organization",
       "status": "fetched",
-      "sha256": "a03b906f589ce433502218e71193755a3fd11c1ff6f291d31d5a019897c5757a",
+      "sha256": "695396e7a38b0e756c0b7726fe38437404e6b803bd00560fd16773d74b93faa2",
       "product_urls": [
         "https://royalcraftwood.com/products/bamboo-bathroom-organizer",
         "https://royalcraftwood.com/products/bamboo-cheese-board-16x10",
@@ -61,13 +61,13 @@
     {
       "url": "https://trends.google.com/trending/rss?geo=US",
       "status": "fetched",
-      "sha256": "c10e77b850fef6a22737e000b25ab475c2f2b3a3dc85e3fd0b80976fb06dba63",
+      "sha256": "90ac190002a248c16aa6f78159889673819916072968cf0e9ef939e120545f21",
       "product_urls": []
     },
     {
       "url": "https://products.fourthwall.com/",
       "status": "fetched",
-      "sha256": "398ba1956cd2ce6deecf1629dc9729d53063a6f05427cc4cce3edf0660de030f",
+      "sha256": "06c7354d68fb53e0ca28aea5a5631c48db603b9061c53f221e71436f45767cea",
       "product_urls": [
         "https://products.fourthwall.com/all-over-print-basic-pillow-case",
         "https://products.fourthwall.com/all-over-print-mens-leggings",
@@ -124,7 +124,7 @@
     {
       "url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
       "status": "fetched",
-      "sha256": "0411339786b27abc2f11da8ef86a8960275d517b0e823a7a4addc6682fad1ccd",
+      "sha256": "6c4f94d5d364bd6062bbfe0511f65a872851db001bc13e0f641dd76ee3112591",
       "product_urls": [
         "https://deverror101-shop.fourthwall.com/en-aud/products/black-glossy-mug",
         "https://deverror101-shop.fourthwall.com/en-brl/products/black-glossy-mug",
@@ -152,53 +152,53 @@
       ]
     }
   ],
-  "scan_cursor": 1036,
+  "scan_cursor": 1044,
   "market_attention_queries": [
     {
-      "query": "reyner baker ucsb",
-      "published": "Sat, 12 Dec 2026 21:50:00 -0800"
+      "query": "the gilded age episode 7",
+      "published": "Sun, 13 Dec 2026 04:10:00 -0800"
     },
     {
-      "query": "thor",
-      "published": "Sat, 12 Dec 2026 21:50:00 -0800"
+      "query": "today's weather",
+      "published": "Sun, 13 Dec 2026 04:10:00 -0800"
     },
     {
-      "query": "mick jagger snl",
-      "published": "Sat, 12 Dec 2026 21:40:00 -0800"
+      "query": "baba miller",
+      "published": "Sun, 13 Dec 2026 04:10:00 -0800"
     },
     {
-      "query": "kenan thompson",
-      "published": "Sat, 12 Dec 2026 21:30:00 -0800"
+      "query": "sorana cirstea",
+      "published": "Sun, 13 Dec 2026 04:10:00 -0800"
     },
     {
-      "query": "olivia wilde",
-      "published": "Sat, 12 Dec 2026 21:30:00 -0800"
+      "query": "pittsburgh central catholic football",
+      "published": "Sun, 13 Dec 2026 04:10:00 -0800"
     },
     {
-      "query": "bill cosby",
-      "published": "Sat, 12 Dec 2026 21:20:00 -0800"
+      "query": "pakistan vs india",
+      "published": "Sun, 13 Dec 2026 04:10:00 -0800"
     },
     {
-      "query": "hawaii basketball",
-      "published": "Sat, 12 Dec 2026 21:10:00 -0800"
+      "query": "price of gold today",
+      "published": "Sun, 13 Dec 2026 04:10:00 -0800"
     },
     {
-      "query": "whitecaps",
-      "published": "Sat, 12 Dec 2026 21:00:00 -0800"
+      "query": "snow",
+      "published": "Sun, 13 Dec 2026 04:00:00 -0800"
     },
     {
-      "query": "adam driver",
-      "published": "Sat, 12 Dec 2026 21:00:00 -0800"
+      "query": "lions depth chart",
+      "published": "Sun, 13 Dec 2026 04:00:00 -0800"
     },
     {
-      "query": "movsar evloev",
-      "published": "Sat, 12 Dec 2026 21:00:00 -0800"
+      "query": "mass lottery",
+      "published": "Sun, 13 Dec 2026 04:00:00 -0800"
     }
   ],
   "market_references": [
     {
       "url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-      "observed_at": "2026-12-13T06:35:43.408185+00:00",
+      "observed_at": "2026-12-13T12:31:03.758955+00:00",
       "page_status": "fetched",
       "products": [
         {
@@ -1896,7 +1896,7 @@
       "market_price_comparison": {
         "status": "posted_price_comparison_only",
         "reference_url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-        "observed_at": "2026-12-13T06:35:43.408185+00:00",
+        "observed_at": "2026-12-13T12:31:03.758955+00:00",
         "reference_minimum_price_cents": 1400,
         "contribution_ceiling_if_buyer_pays_shipping_cents": 364,
         "contribution_ceiling_if_seller_pays_shipping_cents": -305,
@@ -3985,9 +3985,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
-      "page_sha256": "1aadec7da8de69c7140670b7a79ebce607ef98ae7e9aef874daad3e8bc92481a",
       "public_product_data": [
         {
           "name": "Knitted Cardigan Without Pocket",
@@ -4005,6 +4002,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "1aadec7da8de69c7140670b7a79ebce607ef98ae7e9aef874daad3e8bc92481a",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4040,9 +4039,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
-      "page_sha256": "ab8b5959d694d24092769ffe921efb64214bca6019aad058d88e8978312f3ed6",
       "public_product_data": [
         {
           "name": "Knitted Unisex Plus Size Crewneck Sweater",
@@ -4060,6 +4056,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "ab8b5959d694d24092769ffe921efb64214bca6019aad058d88e8978312f3ed6",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4095,9 +4093,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
-      "page_sha256": "4712806bbc55aff01f611a8b0a1bb2180c17e7c26f86bcb1454ae72192c9cba5",
       "public_product_data": [
         {
           "name": "Knitted Unisex Quarter Zip Sweater",
@@ -4115,6 +4110,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "4712806bbc55aff01f611a8b0a1bb2180c17e7c26f86bcb1454ae72192c9cba5",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4150,9 +4147,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
-      "page_sha256": "8d97f105b04c4ef46904038f7e1638fff5d97f3d5171bfa7ed77bcefc96db05b",
       "public_product_data": [
         {
           "name": " Knitted Unisex Zipped Bomber Jacket",
@@ -4170,6 +4164,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "8d97f105b04c4ef46904038f7e1638fff5d97f3d5171bfa7ed77bcefc96db05b",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4205,9 +4201,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
-      "page_sha256": "1e0d3e021c4d4d6000f103f3b39b2de28ad9e2e1725151691fb9d3ab06889664",
       "public_product_data": [
         {
           "name": "Knitted V-Neck Vest",
@@ -4225,6 +4218,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "1e0d3e021c4d4d6000f103f3b39b2de28ad9e2e1725151691fb9d3ab06889664",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4260,9 +4255,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
-      "page_sha256": "7796c3a1931db0fcee8c6c739072e6f5c8b3c437069a5b3a5586332da64f5756",
       "public_product_data": [
         {
           "name": "LA Apparel Womens Ribbed Baby Tee Crop Top",
@@ -4296,6 +4288,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "7796c3a1931db0fcee8c6c739072e6f5c8b3c437069a5b3a5586332da64f5756",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4331,9 +4325,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
-      "page_sha256": "9b8b014402c2f3398445c49c89c014fafef06a3f5ce7da1e2b4486f6b5a589ec",
       "public_product_data": [
         {
           "name": "Otto Vintage Wash Dad Hat",
@@ -4433,6 +4424,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "9b8b014402c2f3398445c49c89c014fafef06a3f5ce7da1e2b4486f6b5a589ec",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4551,9 +4544,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
-      "page_sha256": "bbb188571fd03040d1ce213bca3d3cc53fa36d350188703c762d2a6ab336577c",
       "public_product_data": [
         {
           "name": "Plastic Yard Sign",
@@ -4571,6 +4561,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "bbb188571fd03040d1ce213bca3d3cc53fa36d350188703c762d2a6ab336577c",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4605,6 +4597,26 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
+      "page_sha256": "5d8be2cf610637a4cd8cc8d423168b42cf79585c00db0ec31b536735afc3f561",
+      "public_product_data": [
+        {
+          "name": "Premium Matte Art Print",
+          "sku": "pro_HHjmoISESmCCMPHVJg9UeQ",
+          "catalog_offers": [
+            {
+              "name": "Premium Matte Art Print (Matte)",
+              "url": "https://products.fourthwall.com/premium-matte-art-print-printed?selectedColor=Matte",
+              "priceCurrency": "USD",
+              "price": 5.7,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -4641,6 +4653,108 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
+      "page_sha256": "1e85a88953bcfc6cbd9d6b74cb20c887e366dd7ae26083e40a23a2a51d25de7b",
+      "public_product_data": [
+        {
+          "name": "Richardson Trucker Hat",
+          "sku": "pro_e8da30cfb6df4f8c82",
+          "catalog_offers": [
+            {
+              "name": "Richardson Trucker Hat (Black / Charcoal)",
+              "url": "https://products.fourthwall.com/richardson-trucker-hat-embroidery?selectedColor=Black+%252F+Charcoal",
+              "priceCurrency": "USD",
+              "price": 18.89,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 11,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Richardson Trucker Hat (Black)",
+              "url": "https://products.fourthwall.com/richardson-trucker-hat-embroidery?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 18.89,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 11,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Richardson Trucker Hat (Charcoal/Black)",
+              "url": "https://products.fourthwall.com/richardson-trucker-hat-embroidery?selectedColor=Charcoal%252FBlack",
+              "priceCurrency": "USD",
+              "price": 18.89,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 11,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4661,7 +4775,90 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_e8da30cfb6df4f8c82",
+            "name": "Richardson Trucker Hat",
+            "offer_name": "Richardson Trucker Hat (Black / Charcoal)",
+            "catalog_base_floor_cents": 1889,
+            "us_shipping_floor_cents": 469,
+            "landed_floor_cents": 2358,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 4224,
+              "2500": 5310,
+              "4000": 6939
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 11,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_e8da30cfb6df4f8c82",
+            "name": "Richardson Trucker Hat",
+            "offer_name": "Richardson Trucker Hat (Black)",
+            "catalog_base_floor_cents": 1889,
+            "us_shipping_floor_cents": 469,
+            "landed_floor_cents": 2358,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 4224,
+              "2500": 5310,
+              "4000": 6939
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 11,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_e8da30cfb6df4f8c82",
+            "name": "Richardson Trucker Hat",
+            "offer_name": "Richardson Trucker Hat (Charcoal/Black)",
+            "catalog_base_floor_cents": 1889,
+            "us_shipping_floor_cents": 469,
+            "landed_floor_cents": 2358,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 4224,
+              "2500": 5310,
+              "4000": 6939
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 11,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -4676,6 +4873,108 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
+      "page_sha256": "ef9ccc762cd43e5083c6c310cd944ec065ec1d3b7c1ac33fcc8d696357ab7878",
+      "public_product_data": [
+        {
+          "name": "Shaka Wear Unisex Active T-Shirt",
+          "sku": "pro_-eu_2XcAQ8C6RUW2Q4eWXQ",
+          "catalog_offers": [
+            {
+              "name": "Shaka Wear Unisex Active T-Shirt (Black)",
+              "url": "https://products.fourthwall.com/shaka-wear-unisex-active-t-shirt-dtg?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 16.39,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Shaka Wear Unisex Active T-Shirt (Navy)",
+              "url": "https://products.fourthwall.com/shaka-wear-unisex-active-t-shirt-dtg?selectedColor=Navy",
+              "priceCurrency": "USD",
+              "price": 16.39,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Shaka Wear Unisex Active T-Shirt (Brown)",
+              "url": "https://products.fourthwall.com/shaka-wear-unisex-active-t-shirt-dtg?selectedColor=Brown",
+              "priceCurrency": "USD",
+              "price": 16.39,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4696,7 +4995,90 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_-eu_2XcAQ8C6RUW2Q4eWXQ",
+            "name": "Shaka Wear Unisex Active T-Shirt",
+            "offer_name": "Shaka Wear Unisex Active T-Shirt (Black)",
+            "catalog_base_floor_cents": 1639,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 2068,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3909,
+              "2500": 4995,
+              "4000": 6624
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_-eu_2XcAQ8C6RUW2Q4eWXQ",
+            "name": "Shaka Wear Unisex Active T-Shirt",
+            "offer_name": "Shaka Wear Unisex Active T-Shirt (Navy)",
+            "catalog_base_floor_cents": 1639,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 2068,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3909,
+              "2500": 4995,
+              "4000": 6624
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_-eu_2XcAQ8C6RUW2Q4eWXQ",
+            "name": "Shaka Wear Unisex Active T-Shirt",
+            "offer_name": "Shaka Wear Unisex Active T-Shirt (Brown)",
+            "catalog_base_floor_cents": 1639,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 2068,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3909,
+              "2500": 4995,
+              "4000": 6624
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -4711,40 +5093,107 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
-      }
-    },
-    {
-      "url": "https://products.fourthwall.com/stanley-stella-unisex-eco-sweatshirt-dtg",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
+      "page_sha256": "aa302183c5bea33e07140cef66b8c57a88871436aeb67fd5a9869033265cc8ce",
+      "public_product_data": [
+        {
+          "name": "Stanley/Stella Organic Cotton T-Shirt",
+          "sku": "pro_47cc3ae6bb2b4598b7",
+          "catalog_offers": [
+            {
+              "name": "Stanley/Stella Organic Cotton T-Shirt (Black)",
+              "url": "https://products.fourthwall.com/stanley-stella-organic-cotton-t-shirt-dtg?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 14.5,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Stanley/Stella Organic Cotton T-Shirt (French Navy)",
+              "url": "https://products.fourthwall.com/stanley-stella-organic-cotton-t-shirt-dtg?selectedColor=French+Navy",
+              "priceCurrency": "USD",
+              "price": 14.5,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Stanley/Stella Organic Cotton T-Shirt (Dark Heather Grey)",
+              "url": "https://products.fourthwall.com/stanley-stella-organic-cotton-t-shirt-dtg?selectedColor=Dark+Heather+Grey",
+              "priceCurrency": "USD",
+              "price": 14.5,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -4766,7 +5215,310 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_47cc3ae6bb2b4598b7",
+            "name": "Stanley/Stella Organic Cotton T-Shirt",
+            "offer_name": "Stanley/Stella Organic Cotton T-Shirt (Black)",
+            "catalog_base_floor_cents": 1450,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 1879,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3704,
+              "2500": 4790,
+              "4000": 6419
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_47cc3ae6bb2b4598b7",
+            "name": "Stanley/Stella Organic Cotton T-Shirt",
+            "offer_name": "Stanley/Stella Organic Cotton T-Shirt (French Navy)",
+            "catalog_base_floor_cents": 1450,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 1879,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3704,
+              "2500": 4790,
+              "4000": 6419
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_47cc3ae6bb2b4598b7",
+            "name": "Stanley/Stella Organic Cotton T-Shirt",
+            "offer_name": "Stanley/Stella Organic Cotton T-Shirt (Dark Heather Grey)",
+            "catalog_base_floor_cents": 1450,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 1879,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3704,
+              "2500": 4790,
+              "4000": 6419
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
+      }
+    },
+    {
+      "url": "https://products.fourthwall.com/stanley-stella-unisex-eco-sweatshirt-dtg",
+      "decision": "hold",
+      "missing": [
+        "exact SKU quote",
+        "US inventory",
+        "delivery commitment",
+        "returns terms",
+        "authorized media",
+        "purchase-intent evidence",
+        "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
+      "page_sha256": "c38d6dd004103c2882777b4bf465014d33bdc37f769ebf1f469f5b342c71b23e",
+      "public_product_data": [
+        {
+          "name": "Stanley/Stella Unisex Eco Sweatshirt",
+          "sku": "pro_6695501bccab43a481",
+          "catalog_offers": [
+            {
+              "name": "Stanley/Stella Unisex Eco Sweatshirt (Black)",
+              "url": "https://products.fourthwall.com/stanley-stella-unisex-eco-sweatshirt-dtg?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 35,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Stanley/Stella Unisex Eco Sweatshirt (French Navy)",
+              "url": "https://products.fourthwall.com/stanley-stella-unisex-eco-sweatshirt-dtg?selectedColor=French+Navy",
+              "priceCurrency": "USD",
+              "price": 35,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Stanley/Stella Unisex Eco Sweatshirt (White)",
+              "url": "https://products.fourthwall.com/stanley-stella-unisex-eco-sweatshirt-dtg?selectedColor=White",
+              "priceCurrency": "USD",
+              "price": 35,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
+      "profit_gate": {
+        "decision": "hold",
+        "missing": [
+          "price_cents",
+          "supplier_cost_cents",
+          "seller_shipping_cents",
+          "payment_fee_cents",
+          "return_reserve_cents",
+          "ad_cost_cents",
+          "other_cost_cents",
+          "cash_required_cents",
+          "quote_source",
+          "quote_expires_at",
+          "demand_source",
+          "fulfillment_source",
+          "media_rights_source"
+        ],
+        "profit_per_order_cents": null
+      },
+      "cost_screen": {
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_6695501bccab43a481",
+            "name": "Stanley/Stella Unisex Eco Sweatshirt",
+            "offer_name": "Stanley/Stella Unisex Eco Sweatshirt (Black)",
+            "catalog_base_floor_cents": 3500,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 4329,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 6364,
+              "2500": 7450,
+              "4000": 9079
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_6695501bccab43a481",
+            "name": "Stanley/Stella Unisex Eco Sweatshirt",
+            "offer_name": "Stanley/Stella Unisex Eco Sweatshirt (French Navy)",
+            "catalog_base_floor_cents": 3500,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 4329,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 6364,
+              "2500": 7450,
+              "4000": 9079
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_6695501bccab43a481",
+            "name": "Stanley/Stella Unisex Eco Sweatshirt",
+            "offer_name": "Stanley/Stella Unisex Eco Sweatshirt (White)",
+            "catalog_base_floor_cents": 3500,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 4329,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 6364,
+              "2500": 7450,
+              "4000": 9079
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -4780,6 +5532,42 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
+      "page_sha256": "45acf069da65cf1d6588d20c996124a895dcbfcc42f0d734e01485ed49253383",
+      "public_product_data": [
+        {
+          "name": "Stanley/Stella Unisex Freestyler Heavyweight Long Sleeve Tee",
+          "sku": "pro_-DaNZnkrSOuQ_6Pf-6iAIg",
+          "catalog_offers": [
+            {
+              "name": "Stanley/Stella Unisex Freestyler Heavyweight Long Sleeve Tee (French Navy)",
+              "url": "https://products.fourthwall.com/stanley-stella-unisex-freestyler-heavyweight-long-sleeve-tee-dtfx?selectedColor=French+Navy",
+              "priceCurrency": "USD",
+              "price": 24.45,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            },
+            {
+              "name": "Stanley/Stella Unisex Freestyler Heavyweight Long Sleeve Tee (Black)",
+              "url": "https://products.fourthwall.com/stanley-stella-unisex-freestyler-heavyweight-long-sleeve-tee-dtfx?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 24.45,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            },
+            {
+              "name": "Stanley/Stella Unisex Freestyler Heavyweight Long Sleeve Tee (Stargazer)",
+              "url": "https://products.fourthwall.com/stanley-stella-unisex-freestyler-heavyweight-long-sleeve-tee-dtfx?selectedColor=Stargazer",
+              "priceCurrency": "USD",
+              "price": 24.45,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -4816,40 +5604,107 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
-      }
-    },
-    {
-      "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-side-pocket-hoodie-dtg",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
+      "page_sha256": "08e1e43f0e77d46b78efaf90b0394bd2a472b92d2f9da7da022e2b36baca0a3f",
+      "public_product_data": [
+        {
+          "name": "Stanley/Stella Unisex Organic Oversized Sweatshirt",
+          "sku": "pro_2rGgEOJ6QHO-K_OPKVielA",
+          "catalog_offers": [
+            {
+              "name": "Stanley/Stella Unisex Organic Oversized Sweatshirt (Black)",
+              "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-oversized-sweatshirt-dtg?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 40.02,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 15,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Stanley/Stella Unisex Organic Oversized Sweatshirt (French Navy)",
+              "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-oversized-sweatshirt-dtg?selectedColor=French+Navy",
+              "priceCurrency": "USD",
+              "price": 40.02,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 15,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Stanley/Stella Unisex Organic Oversized Sweatshirt (Heather Grey)",
+              "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-oversized-sweatshirt-dtg?selectedColor=Heather+Grey",
+              "priceCurrency": "USD",
+              "price": 40.02,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 15,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -4871,7 +5726,310 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_2rGgEOJ6QHO-K_OPKVielA",
+            "name": "Stanley/Stella Unisex Organic Oversized Sweatshirt",
+            "offer_name": "Stanley/Stella Unisex Organic Oversized Sweatshirt (Black)",
+            "catalog_base_floor_cents": 4002,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 4831,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 6909,
+              "2500": 7995,
+              "4000": 9624
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 15,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_2rGgEOJ6QHO-K_OPKVielA",
+            "name": "Stanley/Stella Unisex Organic Oversized Sweatshirt",
+            "offer_name": "Stanley/Stella Unisex Organic Oversized Sweatshirt (French Navy)",
+            "catalog_base_floor_cents": 4002,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 4831,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 6909,
+              "2500": 7995,
+              "4000": 9624
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 15,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_2rGgEOJ6QHO-K_OPKVielA",
+            "name": "Stanley/Stella Unisex Organic Oversized Sweatshirt",
+            "offer_name": "Stanley/Stella Unisex Organic Oversized Sweatshirt (Heather Grey)",
+            "catalog_base_floor_cents": 4002,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 4831,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 6909,
+              "2500": 7995,
+              "4000": 9624
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 15,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
+      }
+    },
+    {
+      "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-side-pocket-hoodie-dtg",
+      "decision": "hold",
+      "missing": [
+        "exact SKU quote",
+        "US inventory",
+        "delivery commitment",
+        "returns terms",
+        "authorized media",
+        "purchase-intent evidence",
+        "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
+      "page_sha256": "f8c51c80caff2d80841ad21b7eb6b4aae66734a0919386183ea6f11d72991971",
+      "public_product_data": [
+        {
+          "name": "Stanley/Stella Unisex Organic Side Pocket Hoodie",
+          "sku": "pro_MM5b96z_SmuzWjmL8hmSOw",
+          "catalog_offers": [
+            {
+              "name": "Stanley/Stella Unisex Organic Side Pocket Hoodie (Black)",
+              "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-side-pocket-hoodie-dtg?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 39,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 15,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Stanley/Stella Unisex Organic Side Pocket Hoodie (French Navy)",
+              "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-side-pocket-hoodie-dtg?selectedColor=French+Navy",
+              "priceCurrency": "USD",
+              "price": 39,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 15,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Stanley/Stella Unisex Organic Side Pocket Hoodie (Heather Grey)",
+              "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-side-pocket-hoodie-dtg?selectedColor=Heather+Grey",
+              "priceCurrency": "USD",
+              "price": 39,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 15,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
+      "profit_gate": {
+        "decision": "hold",
+        "missing": [
+          "price_cents",
+          "supplier_cost_cents",
+          "seller_shipping_cents",
+          "payment_fee_cents",
+          "return_reserve_cents",
+          "ad_cost_cents",
+          "other_cost_cents",
+          "cash_required_cents",
+          "quote_source",
+          "quote_expires_at",
+          "demand_source",
+          "fulfillment_source",
+          "media_rights_source"
+        ],
+        "profit_per_order_cents": null
+      },
+      "cost_screen": {
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_MM5b96z_SmuzWjmL8hmSOw",
+            "name": "Stanley/Stella Unisex Organic Side Pocket Hoodie",
+            "offer_name": "Stanley/Stella Unisex Organic Side Pocket Hoodie (Black)",
+            "catalog_base_floor_cents": 3900,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 4729,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 6799,
+              "2500": 7884,
+              "4000": 9513
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 15,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_MM5b96z_SmuzWjmL8hmSOw",
+            "name": "Stanley/Stella Unisex Organic Side Pocket Hoodie",
+            "offer_name": "Stanley/Stella Unisex Organic Side Pocket Hoodie (French Navy)",
+            "catalog_base_floor_cents": 3900,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 4729,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 6799,
+              "2500": 7884,
+              "4000": 9513
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 15,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_MM5b96z_SmuzWjmL8hmSOw",
+            "name": "Stanley/Stella Unisex Organic Side Pocket Hoodie",
+            "offer_name": "Stanley/Stella Unisex Organic Side Pocket Hoodie (Heather Grey)",
+            "catalog_base_floor_cents": 3900,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 4729,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 6799,
+              "2500": 7884,
+              "4000": 9513
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 15,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -5096,9 +6254,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
-      "page_sha256": "250cd8a0afe30c82d509f62132e032f3153e2af8aa6321829881123120190904",
       "public_product_data": [
         {
           "name": "Storage Box Set of 3, Natural",
@@ -5111,6 +6266,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "250cd8a0afe30c82d509f62132e032f3153e2af8aa6321829881123120190904",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5146,9 +6303,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
-      "page_sha256": "8b683ef4ba60ff0803dfb6192b6fcca367f122a66194050b86d8aecb5cebcab1",
       "public_product_data": [
         {
           "name": "Cheese Board, 15.5\u201d x 10\u201d",
@@ -5161,6 +6315,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "8b683ef4ba60ff0803dfb6192b6fcca367f122a66194050b86d8aecb5cebcab1",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5196,9 +6352,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
-      "page_sha256": "3608bf5d247dee801c06be8dcdc9f5e44495050f2210d48e33a83325d0823f40",
       "public_product_data": [
         {
           "name": "Cheese Board XXL with Cutlery Set",
@@ -5211,6 +6364,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "3608bf5d247dee801c06be8dcdc9f5e44495050f2210d48e33a83325d0823f40",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5246,9 +6401,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
-      "page_sha256": "305580db051ae5062fea7eb7b45b5f917e79d2ce27c4835d13bca805e0a2fc77",
       "public_product_data": [
         {
           "name": "Cutting Board L, 15\u201dx10\u201d",
@@ -5261,6 +6413,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "305580db051ae5062fea7eb7b45b5f917e79d2ce27c4835d13bca805e0a2fc77",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5295,6 +6449,21 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
+      "page_sha256": "a36e53298b662a2d6d3ef1b559fd0a7be53dd79b42db8e00f0c310b0fffad106",
+      "public_product_data": [
+        {
+          "name": "Cutting Board M, 12\u201dx8\u201d",
+          "sku": "RCW-CUTBO-S",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -5331,6 +6500,21 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
+      "page_sha256": "a020bde893a562d4b91c64d0bf303f90d9aa0ac75e3147b5c051bfd1d565957f",
+      "public_product_data": [
+        {
+          "name": "Cutting Board Set of 3, Natural",
+          "sku": "RCW-CUTBO-SET",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5365,6 +6549,21 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
+      "page_sha256": "81614eee45c2c29fdb35c10125acbd3cf5d2411d60ba1c6d73d8d4cc8b9e95d8",
+      "public_product_data": [
+        {
+          "name": "Cutting Board Set of 4, Bamboo",
+          "sku": "RCW-CUTBO-SET-4",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -5401,6 +6600,7 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "failed",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5435,6 +6635,21 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
+      "page_sha256": "93e367f44db18a98fb30031755d05258711c9b61ea88ffb25d23064dd7e906b4",
+      "public_product_data": [
+        {
+          "name": "Cutting Board XXL, 20\u201dx14\u201d",
+          "sku": "RCW-CUTBO-XL",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -5471,6 +6686,21 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
+      "page_sha256": "fa350e67672b7773527b8327d11e78560220c743e2f35e6386037ec5f986e0e3",
+      "public_product_data": [
+        {
+          "name": "Drawer Dividers 22\u201d, Black",
+          "sku": "RCW-DVDRS2-BLK",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5506,6 +6736,21 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
+      "page_sha256": "3db20ed86b2b8461d17b2d3452cc5c04f4a509ecbf2de2b334cfe330fb6a9cfe",
+      "public_product_data": [
+        {
+          "name": "Drawer Dividers 22\u201d, Gray",
+          "sku": "RCW-DVDRS2-GR",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5540,6 +6785,21 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
+      "page_sha256": "61d0c1bd7d227eb95c39361f0c267137cfe1060c646aa04a788337872929fb0c",
+      "public_product_data": [
+        {
+          "name": "Drawer Dividers 22\u201d, Natural",
+          "sku": "RCW-DVDRS2",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -6857,9 +8117,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
-      "page_sha256": "04c935bb132fd0c9b22ce467f9ccf927083d9f27aba74768ab318d617dd0ca00",
       "public_product_data": [
         {
           "name": "Basic Silverware Drawer Organizer, Natural",
@@ -6872,6 +8129,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "04c935bb132fd0c9b22ce467f9ccf927083d9f27aba74768ab318d617dd0ca00",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6907,9 +8166,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
-      "page_sha256": "78793270ab8ae2337724330a44ee4411592772f84bca5ae343d3586d7cccfa73",
       "public_product_data": [
         {
           "name": "Storage Box Set of 5, Brown",
@@ -6922,6 +8178,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "78793270ab8ae2337724330a44ee4411592772f84bca5ae343d3586d7cccfa73",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6957,9 +8215,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
-      "page_sha256": "0e58fd22ddcafbba9860bc0a6b5e644fd3af3127d6cf063af11aea53fa613a1d",
       "public_product_data": [
         {
           "name": "Cheese Board Set with Side Trays",
@@ -6972,6 +8227,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "0e58fd22ddcafbba9860bc0a6b5e644fd3af3127d6cf063af11aea53fa613a1d",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7007,9 +8264,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
-      "page_sha256": "630f5f9581badacefe95a2183dbaeab0871b2970ce05e4317ce08b36c3df1754",
       "public_product_data": [
         {
           "name": "Cutting Board Set of 2, Bamboo",
@@ -7022,6 +8276,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "630f5f9581badacefe95a2183dbaeab0871b2970ce05e4317ce08b36c3df1754",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7078,9 +8334,19 @@
       "observed_at": "2026-12-12T09:41:01.848580+00:00"
     },
     {
+      "url": "https://products.fourthwall.com/stanley-stella-organic-cotton-t-shirt-dtg",
+      "required_buyer_payment_for_25_contribution_floor_cents": 4790,
+      "observed_at": "2026-12-13T12:31:03.758955+00:00"
+    },
+    {
       "url": "https://products.fourthwall.com/comfort-colors-garment-dyed-heavyweight-t-shirt-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 4893,
       "observed_at": "2026-12-12T09:41:01.848580+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/shaka-wear-unisex-active-t-shirt-dtg",
+      "required_buyer_payment_for_25_contribution_floor_cents": 4995,
+      "observed_at": "2026-12-13T12:31:03.758955+00:00"
     },
     {
       "url": "https://products.fourthwall.com/cotton-heritage-mens-premium-heavyweight-tee-dtg",
@@ -7091,6 +8357,11 @@
       "url": "https://products.fourthwall.com/otto-vintage-wash-dad-hat",
       "required_buyer_payment_for_25_contribution_floor_cents": 5191,
       "observed_at": "2026-12-13T06:35:43.408185+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/richardson-trucker-hat-embroidery",
+      "required_buyer_payment_for_25_contribution_floor_cents": 5310,
+      "observed_at": "2026-12-13T12:31:03.758955+00:00"
     },
     {
       "url": "https://products.fourthwall.com/as-colour-frame-cap-dtfx",
@@ -7123,9 +8394,24 @@
       "observed_at": "2026-12-12T09:41:01.848580+00:00"
     },
     {
+      "url": "https://products.fourthwall.com/stanley-stella-unisex-eco-sweatshirt-dtg",
+      "required_buyer_payment_for_25_contribution_floor_cents": 7450,
+      "observed_at": "2026-12-13T12:31:03.758955+00:00"
+    },
+    {
       "url": "https://products.fourthwall.com/as-colour-unisex-premium-relaxed-hoodie-dtfx",
       "required_buyer_payment_for_25_contribution_floor_cents": 7826,
       "observed_at": "2026-12-11T15:15:05.392740+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-side-pocket-hoodie-dtg",
+      "required_buyer_payment_for_25_contribution_floor_cents": 7884,
+      "observed_at": "2026-12-13T12:31:03.758955+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-oversized-sweatshirt-dtg",
+      "required_buyer_payment_for_25_contribution_floor_cents": 7995,
+      "observed_at": "2026-12-13T12:31:03.758955+00:00"
     },
     {
       "url": "https://products.fourthwall.com/all-over-print-unisex-cotton-hoodie-sublimation",
