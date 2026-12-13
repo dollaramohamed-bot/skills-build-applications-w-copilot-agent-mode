@@ -4,14 +4,14 @@
     "product_categories": "unrestricted",
     "available_spend_cents": 0
   },
-  "observed_at": "2026-12-13T12:31:03.758955+00:00",
-  "run_id": "49109799197",
+  "observed_at": "2026-12-13T18:27:14.791443+00:00",
+  "run_id": "49146871095",
   "mode": "live_public_research",
   "sources": [
     {
       "url": "https://royalcraftwood.com/collections/storage-organization",
       "status": "fetched",
-      "sha256": "695396e7a38b0e756c0b7726fe38437404e6b803bd00560fd16773d74b93faa2",
+      "sha256": "7f558c2e8d44a47b527dbf698a93f4c43e0e03268e488d4a0d830458575e5ed6",
       "product_urls": [
         "https://royalcraftwood.com/products/bamboo-bathroom-organizer",
         "https://royalcraftwood.com/products/bamboo-cheese-board-16x10",
@@ -61,13 +61,13 @@
     {
       "url": "https://trends.google.com/trending/rss?geo=US",
       "status": "fetched",
-      "sha256": "90ac190002a248c16aa6f78159889673819916072968cf0e9ef939e120545f21",
+      "sha256": "52578cf5c7dd15ba832e03813cdce62cc24949a9d8fce8a1d1c3e405a0d4526a",
       "product_urls": []
     },
     {
       "url": "https://products.fourthwall.com/",
       "status": "fetched",
-      "sha256": "06c7354d68fb53e0ca28aea5a5631c48db603b9061c53f221e71436f45767cea",
+      "sha256": "36528826f5f3a9fc92d9866b725816767dd00d6d856c87a65d064282c99dea4d",
       "product_urls": [
         "https://products.fourthwall.com/all-over-print-basic-pillow-case",
         "https://products.fourthwall.com/all-over-print-mens-leggings",
@@ -152,53 +152,53 @@
       ]
     }
   ],
-  "scan_cursor": 1044,
+  "scan_cursor": 1052,
   "market_attention_queries": [
     {
-      "query": "the gilded age episode 7",
-      "published": "Sun, 13 Dec 2026 04:10:00 -0800"
+      "query": "palace vs man utd",
+      "published": "Sun, 13 Dec 2026 10:10:00 -0800"
     },
     {
-      "query": "today's weather",
-      "published": "Sun, 13 Dec 2026 04:10:00 -0800"
+      "query": "andy dalton",
+      "published": "Sun, 13 Dec 2026 10:10:00 -0800"
     },
     {
-      "query": "baba miller",
-      "published": "Sun, 13 Dec 2026 04:10:00 -0800"
+      "query": "wisconsin volleyball",
+      "published": "Sun, 13 Dec 2026 10:10:00 -0800"
     },
     {
-      "query": "sorana cirstea",
-      "published": "Sun, 13 Dec 2026 04:10:00 -0800"
+      "query": "malik willis",
+      "published": "Sun, 13 Dec 2026 10:10:00 -0800"
     },
     {
-      "query": "pittsburgh central catholic football",
-      "published": "Sun, 13 Dec 2026 04:10:00 -0800"
+      "query": "blake miller",
+      "published": "Sun, 13 Dec 2026 10:10:00 -0800"
     },
     {
-      "query": "pakistan vs india",
-      "published": "Sun, 13 Dec 2026 04:10:00 -0800"
+      "query": "tommy tremble",
+      "published": "Sun, 13 Dec 2026 10:10:00 -0800"
     },
     {
-      "query": "price of gold today",
-      "published": "Sun, 13 Dec 2026 04:10:00 -0800"
+      "query": "ravens game today",
+      "published": "Sun, 13 Dec 2026 10:10:00 -0800"
     },
     {
-      "query": "snow",
-      "published": "Sun, 13 Dec 2026 04:00:00 -0800"
+      "query": "iowa women's basketball",
+      "published": "Sun, 13 Dec 2026 10:10:00 -0800"
     },
     {
-      "query": "lions depth chart",
-      "published": "Sun, 13 Dec 2026 04:00:00 -0800"
+      "query": "dolphins qb",
+      "published": "Sun, 13 Dec 2026 10:10:00 -0800"
     },
     {
-      "query": "mass lottery",
-      "published": "Sun, 13 Dec 2026 04:00:00 -0800"
+      "query": "lsu vs houston",
+      "published": "Sun, 13 Dec 2026 10:10:00 -0800"
     }
   ],
   "market_references": [
     {
       "url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-      "observed_at": "2026-12-13T12:31:03.758955+00:00",
+      "observed_at": "2026-12-13T18:27:14.791443+00:00",
       "page_status": "fetched",
       "products": [
         {
@@ -243,40 +243,47 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
-      }
-    },
-    {
-      "url": "https://products.fourthwall.com/all-over-print-mens-leggings",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T18:27:14.791443+00:00",
+      "page_sha256": "1a11e02d2bff4e6d3dc38d075de7954dd4a43c289715db749886cc62ed7aa3c6",
+      "public_product_data": [
+        {
+          "name": "All-Over Print Basic Pillow Case",
+          "sku": "pro_1f46aeeb877742278c",
+          "catalog_offers": [
+            {
+              "name": "All-Over Print Basic Pillow Case (All-Over Print)",
+              "url": "https://products.fourthwall.com/all-over-print-basic-pillow-case?selectedColor=All-Over+Print",
+              "priceCurrency": "USD",
+              "price": 13.21,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -298,7 +305,158 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_1f46aeeb877742278c",
+            "name": "All-Over Print Basic Pillow Case",
+            "offer_name": "All-Over Print Basic Pillow Case (All-Over Print)",
+            "catalog_base_floor_cents": 1321,
+            "us_shipping_floor_cents": 469,
+            "landed_floor_cents": 1790,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3607,
+              "2500": 4693,
+              "4000": 6322
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
+      }
+    },
+    {
+      "url": "https://products.fourthwall.com/all-over-print-mens-leggings",
+      "decision": "hold",
+      "missing": [
+        "exact SKU quote",
+        "US inventory",
+        "delivery commitment",
+        "returns terms",
+        "authorized media",
+        "purchase-intent evidence",
+        "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T18:27:14.791443+00:00",
+      "page_sha256": "02842d128db081caef36d4ac9bcaf7adc557fd7aadf6f4f14d96230463e1e081",
+      "public_product_data": [
+        {
+          "name": "All-Over Print Men's Leggings",
+          "sku": "pro_0b3ff6cb56e44d3d83",
+          "catalog_offers": [
+            {
+              "name": "All-Over Print Men's Leggings (All-Over Print)",
+              "url": "https://products.fourthwall.com/all-over-print-mens-leggings?selectedColor=All-Over+Print",
+              "priceCurrency": "USD",
+              "price": 30.55,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
+      "profit_gate": {
+        "decision": "hold",
+        "missing": [
+          "price_cents",
+          "supplier_cost_cents",
+          "seller_shipping_cents",
+          "payment_fee_cents",
+          "return_reserve_cents",
+          "ad_cost_cents",
+          "other_cost_cents",
+          "cash_required_cents",
+          "quote_source",
+          "quote_expires_at",
+          "demand_source",
+          "fulfillment_source",
+          "media_rights_source"
+        ],
+        "profit_per_order_cents": null
+      },
+      "cost_screen": {
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_0b3ff6cb56e44d3d83",
+            "name": "All-Over Print Men's Leggings",
+            "offer_name": "All-Over Print Men's Leggings (All-Over Print)",
+            "catalog_base_floor_cents": 3055,
+            "us_shipping_floor_cents": 469,
+            "landed_floor_cents": 3524,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 5490,
+              "2500": 6576,
+              "4000": 8205
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -383,47 +541,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "All-Over Print Unisex Cotton Hoodie",
-          "sku": "pro_2rm7OCxJTSmpw8keIxABOg",
-          "catalog_offers": [
-            {
-              "name": "All-Over Print Unisex Cotton Hoodie (All-Over Print)",
-              "url": "https://products.fourthwall.com/all-over-print-unisex-cotton-hoodie-sublimation?selectedColor=All-Over+Print",
-              "priceCurrency": "USD",
-              "price": 45.49,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": [
-                {
-                  "shippingDestination": {
-                    "addressCountry": "US",
-                    "@type": "DefinedRegion"
-                  },
-                  "deliveryTime": {
-                    "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 13,
-                      "unitCode": "d",
-                      "@type": "QuantitativeValue"
-                    },
-                    "@type": "ShippingDeliveryTime"
-                  },
-                  "shippingRate": {
-                    "value": 8.29,
-                    "currency": "USD",
-                    "@type": "MonetaryAmount"
-                  },
-                  "@type": "OfferShippingDetails"
-                }
-              ]
-            }
-          ],
-          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
-        }
-      ],
-      "page_sha256": "9f727fa8765651d133b05aae434a7807f2eac3b055e4316c4ff466e39d39f6ef",
-      "source_observed_at": "2026-12-11T15:15:05.392740+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -444,44 +561,7 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "catalog_floor_only",
-        "offers": [
-          {
-            "sku": "pro_2rm7OCxJTSmpw8keIxABOg",
-            "name": "All-Over Print Unisex Cotton Hoodie",
-            "offer_name": "All-Over Print Unisex Cotton Hoodie (All-Over Print)",
-            "catalog_base_floor_cents": 4549,
-            "us_shipping_floor_cents": 829,
-            "landed_floor_cents": 5378,
-            "required_buyer_payment_for_contribution_cents": {
-              "1500": 7503,
-              "2500": 8589,
-              "4000": 10218
-            },
-            "transit_time": {
-              "transitTime": {
-                "minValue": 11,
-                "maxValue": 13,
-                "unitCode": "d",
-                "@type": "QuantitativeValue"
-              },
-              "@type": "ShippingDeliveryTime"
-            },
-            "availability": "https://schema.org/InStock"
-          }
-        ],
-        "assumptions": {
-          "us_card_rate": "0.029",
-          "fixed_fee_cents": 30,
-          "planning_reserve_rate": "0.05",
-          "ads_cents": 0
-        },
-        "limits": [
-          "Not an exact size, decoration or address quote",
-          "Required selling price has no validated conversion evidence",
-          "Taxes, fixed overhead and exceptional returns may change contribution"
-        ],
-        "eligible_for_checkout": false
+        "status": "missing_us_cost_or_shipping"
       }
     },
     {
@@ -496,107 +576,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "AS Colour Frame Cap",
-          "sku": "pro_LVWLC7h_Qey5goIzGprfug",
-          "catalog_offers": [
-            {
-              "name": "AS Colour Frame Cap (Black)",
-              "url": "https://products.fourthwall.com/as-colour-frame-cap-dtfx?selectedColor=Black",
-              "priceCurrency": "USD",
-              "price": 20.92,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": [
-                {
-                  "shippingDestination": {
-                    "addressCountry": "US",
-                    "@type": "DefinedRegion"
-                  },
-                  "deliveryTime": {
-                    "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 13,
-                      "unitCode": "d",
-                      "@type": "QuantitativeValue"
-                    },
-                    "@type": "ShippingDeliveryTime"
-                  },
-                  "shippingRate": {
-                    "value": 4.69,
-                    "currency": "USD",
-                    "@type": "MonetaryAmount"
-                  },
-                  "@type": "OfferShippingDetails"
-                }
-              ]
-            },
-            {
-              "name": "AS Colour Frame Cap (Navy)",
-              "url": "https://products.fourthwall.com/as-colour-frame-cap-dtfx?selectedColor=Navy",
-              "priceCurrency": "USD",
-              "price": 20.92,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": [
-                {
-                  "shippingDestination": {
-                    "addressCountry": "US",
-                    "@type": "DefinedRegion"
-                  },
-                  "deliveryTime": {
-                    "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 13,
-                      "unitCode": "d",
-                      "@type": "QuantitativeValue"
-                    },
-                    "@type": "ShippingDeliveryTime"
-                  },
-                  "shippingRate": {
-                    "value": 4.69,
-                    "currency": "USD",
-                    "@type": "MonetaryAmount"
-                  },
-                  "@type": "OfferShippingDetails"
-                }
-              ]
-            },
-            {
-              "name": "AS Colour Frame Cap (Walnut)",
-              "url": "https://products.fourthwall.com/as-colour-frame-cap-dtfx?selectedColor=Walnut",
-              "priceCurrency": "USD",
-              "price": 20.92,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": [
-                {
-                  "shippingDestination": {
-                    "addressCountry": "US",
-                    "@type": "DefinedRegion"
-                  },
-                  "deliveryTime": {
-                    "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 13,
-                      "unitCode": "d",
-                      "@type": "QuantitativeValue"
-                    },
-                    "@type": "ShippingDeliveryTime"
-                  },
-                  "shippingRate": {
-                    "value": 4.69,
-                    "currency": "USD",
-                    "@type": "MonetaryAmount"
-                  },
-                  "@type": "OfferShippingDetails"
-                }
-              ]
-            }
-          ],
-          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
-        }
-      ],
-      "page_sha256": "ecf1b91e83ecf621c587b5d0e5f0b730eb41a5f2e5c7678988faee250d3f35ba",
-      "source_observed_at": "2026-12-11T15:15:05.392740+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -617,90 +596,7 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "catalog_floor_only",
-        "offers": [
-          {
-            "sku": "pro_LVWLC7h_Qey5goIzGprfug",
-            "name": "AS Colour Frame Cap",
-            "offer_name": "AS Colour Frame Cap (Black)",
-            "catalog_base_floor_cents": 2092,
-            "us_shipping_floor_cents": 469,
-            "landed_floor_cents": 2561,
-            "required_buyer_payment_for_contribution_cents": {
-              "1500": 4445,
-              "2500": 5530,
-              "4000": 7159
-            },
-            "transit_time": {
-              "transitTime": {
-                "minValue": 11,
-                "maxValue": 13,
-                "unitCode": "d",
-                "@type": "QuantitativeValue"
-              },
-              "@type": "ShippingDeliveryTime"
-            },
-            "availability": "https://schema.org/InStock"
-          },
-          {
-            "sku": "pro_LVWLC7h_Qey5goIzGprfug",
-            "name": "AS Colour Frame Cap",
-            "offer_name": "AS Colour Frame Cap (Navy)",
-            "catalog_base_floor_cents": 2092,
-            "us_shipping_floor_cents": 469,
-            "landed_floor_cents": 2561,
-            "required_buyer_payment_for_contribution_cents": {
-              "1500": 4445,
-              "2500": 5530,
-              "4000": 7159
-            },
-            "transit_time": {
-              "transitTime": {
-                "minValue": 11,
-                "maxValue": 13,
-                "unitCode": "d",
-                "@type": "QuantitativeValue"
-              },
-              "@type": "ShippingDeliveryTime"
-            },
-            "availability": "https://schema.org/InStock"
-          },
-          {
-            "sku": "pro_LVWLC7h_Qey5goIzGprfug",
-            "name": "AS Colour Frame Cap",
-            "offer_name": "AS Colour Frame Cap (Walnut)",
-            "catalog_base_floor_cents": 2092,
-            "us_shipping_floor_cents": 469,
-            "landed_floor_cents": 2561,
-            "required_buyer_payment_for_contribution_cents": {
-              "1500": 4445,
-              "2500": 5530,
-              "4000": 7159
-            },
-            "transit_time": {
-              "transitTime": {
-                "minValue": 11,
-                "maxValue": 13,
-                "unitCode": "d",
-                "@type": "QuantitativeValue"
-              },
-              "@type": "ShippingDeliveryTime"
-            },
-            "availability": "https://schema.org/InStock"
-          }
-        ],
-        "assumptions": {
-          "us_card_rate": "0.029",
-          "fixed_fee_cents": 30,
-          "planning_reserve_rate": "0.05",
-          "ads_cents": 0
-        },
-        "limits": [
-          "Not an exact size, decoration or address quote",
-          "Required selling price has no validated conversion evidence",
-          "Taxes, fixed overhead and exceptional returns may change contribution"
-        ],
-        "eligible_for_checkout": false
+        "status": "missing_us_cost_or_shipping"
       }
     },
     {
@@ -715,33 +611,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "AS Colour Heavy Faded Minus Tee",
-          "sku": "pro_0dgd_sdgRUCGRZrsP1M4rg",
-          "catalog_offers": [
-            {
-              "name": "AS Colour Heavy Faded Minus Tee (Faded Bone)",
-              "url": "https://products.fourthwall.com/as-colour-heavy-faded-minus-tee-dtg?selectedColor=Faded+Bone",
-              "priceCurrency": "USD",
-              "price": 21.45,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": []
-            },
-            {
-              "name": "AS Colour Heavy Faded Minus Tee (Faded White)",
-              "url": "https://products.fourthwall.com/as-colour-heavy-faded-minus-tee-dtg?selectedColor=Faded+White",
-              "priceCurrency": "USD",
-              "price": 21.45,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
-        }
-      ],
-      "page_sha256": "72cfe2b95b509dc787f8f6230aded5f52fd3890d1b20dfbd4a0a2aeb2c77a559",
-      "source_observed_at": "2026-12-11T15:15:05.392740+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -777,41 +646,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "AS Colour Heavy T-shirt",
-          "sku": "pro_05kHMsNpQZubKsMrnysvyQ",
-          "catalog_offers": [
-            {
-              "name": "AS Colour Heavy T-shirt (Black)",
-              "url": "https://products.fourthwall.com/as-colour-heavy-t-shirt-dtg?selectedColor=Black",
-              "priceCurrency": "USD",
-              "price": 24.84,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": []
-            },
-            {
-              "name": "AS Colour Heavy T-shirt (Navy)",
-              "url": "https://products.fourthwall.com/as-colour-heavy-t-shirt-dtg?selectedColor=Navy",
-              "priceCurrency": "USD",
-              "price": 24.84,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": []
-            },
-            {
-              "name": "AS Colour Heavy T-shirt (Pine Green)",
-              "url": "https://products.fourthwall.com/as-colour-heavy-t-shirt-dtg?selectedColor=Pine+Green",
-              "priceCurrency": "USD",
-              "price": 24.84,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
-        }
-      ],
-      "page_sha256": "b9cd4b19a108cdc0c5db1dc8237449d51f31e49071b4b95b7e24383b96029974",
-      "source_observed_at": "2026-12-11T15:15:05.392740+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -847,107 +681,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "AS Colour Premium Oversized Faded T-Shirt",
-          "sku": "pro_jdRtdbSURmauaeahssYxeQ",
-          "catalog_offers": [
-            {
-              "name": "AS Colour Premium Oversized Faded T-Shirt (Faded Black)",
-              "url": "https://products.fourthwall.com/as-colour-premium-oversized-faded-t-shirt-dtfx?selectedColor=Faded+Black",
-              "priceCurrency": "USD",
-              "price": 24.17,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": [
-                {
-                  "shippingDestination": {
-                    "addressCountry": "US",
-                    "@type": "DefinedRegion"
-                  },
-                  "deliveryTime": {
-                    "transitTime": {
-                      "minValue": 7,
-                      "maxValue": 12,
-                      "unitCode": "d",
-                      "@type": "QuantitativeValue"
-                    },
-                    "@type": "ShippingDeliveryTime"
-                  },
-                  "shippingRate": {
-                    "value": 4.29,
-                    "currency": "USD",
-                    "@type": "MonetaryAmount"
-                  },
-                  "@type": "OfferShippingDetails"
-                }
-              ]
-            },
-            {
-              "name": "AS Colour Premium Oversized Faded T-Shirt (Faded Coal)",
-              "url": "https://products.fourthwall.com/as-colour-premium-oversized-faded-t-shirt-dtfx?selectedColor=Faded+Coal",
-              "priceCurrency": "USD",
-              "price": 24.17,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": [
-                {
-                  "shippingDestination": {
-                    "addressCountry": "US",
-                    "@type": "DefinedRegion"
-                  },
-                  "deliveryTime": {
-                    "transitTime": {
-                      "minValue": 7,
-                      "maxValue": 12,
-                      "unitCode": "d",
-                      "@type": "QuantitativeValue"
-                    },
-                    "@type": "ShippingDeliveryTime"
-                  },
-                  "shippingRate": {
-                    "value": 4.29,
-                    "currency": "USD",
-                    "@type": "MonetaryAmount"
-                  },
-                  "@type": "OfferShippingDetails"
-                }
-              ]
-            },
-            {
-              "name": "AS Colour Premium Oversized Faded T-Shirt (Faded Indigo)",
-              "url": "https://products.fourthwall.com/as-colour-premium-oversized-faded-t-shirt-dtfx?selectedColor=Faded+Indigo",
-              "priceCurrency": "USD",
-              "price": 24.17,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": [
-                {
-                  "shippingDestination": {
-                    "addressCountry": "US",
-                    "@type": "DefinedRegion"
-                  },
-                  "deliveryTime": {
-                    "transitTime": {
-                      "minValue": 7,
-                      "maxValue": 12,
-                      "unitCode": "d",
-                      "@type": "QuantitativeValue"
-                    },
-                    "@type": "ShippingDeliveryTime"
-                  },
-                  "shippingRate": {
-                    "value": 4.29,
-                    "currency": "USD",
-                    "@type": "MonetaryAmount"
-                  },
-                  "@type": "OfferShippingDetails"
-                }
-              ]
-            }
-          ],
-          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
-        }
-      ],
-      "page_sha256": "6a2f14278a350ac9bbbc365b11c33fecc30df78e7d45e917a856fc9aabe2c05c",
-      "source_observed_at": "2026-12-11T15:15:05.392740+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -968,90 +701,7 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "catalog_floor_only",
-        "offers": [
-          {
-            "sku": "pro_jdRtdbSURmauaeahssYxeQ",
-            "name": "AS Colour Premium Oversized Faded T-Shirt",
-            "offer_name": "AS Colour Premium Oversized Faded T-Shirt (Faded Black)",
-            "catalog_base_floor_cents": 2417,
-            "us_shipping_floor_cents": 429,
-            "landed_floor_cents": 2846,
-            "required_buyer_payment_for_contribution_cents": {
-              "1500": 4754,
-              "2500": 5840,
-              "4000": 7468
-            },
-            "transit_time": {
-              "transitTime": {
-                "minValue": 7,
-                "maxValue": 12,
-                "unitCode": "d",
-                "@type": "QuantitativeValue"
-              },
-              "@type": "ShippingDeliveryTime"
-            },
-            "availability": "https://schema.org/InStock"
-          },
-          {
-            "sku": "pro_jdRtdbSURmauaeahssYxeQ",
-            "name": "AS Colour Premium Oversized Faded T-Shirt",
-            "offer_name": "AS Colour Premium Oversized Faded T-Shirt (Faded Coal)",
-            "catalog_base_floor_cents": 2417,
-            "us_shipping_floor_cents": 429,
-            "landed_floor_cents": 2846,
-            "required_buyer_payment_for_contribution_cents": {
-              "1500": 4754,
-              "2500": 5840,
-              "4000": 7468
-            },
-            "transit_time": {
-              "transitTime": {
-                "minValue": 7,
-                "maxValue": 12,
-                "unitCode": "d",
-                "@type": "QuantitativeValue"
-              },
-              "@type": "ShippingDeliveryTime"
-            },
-            "availability": "https://schema.org/InStock"
-          },
-          {
-            "sku": "pro_jdRtdbSURmauaeahssYxeQ",
-            "name": "AS Colour Premium Oversized Faded T-Shirt",
-            "offer_name": "AS Colour Premium Oversized Faded T-Shirt (Faded Indigo)",
-            "catalog_base_floor_cents": 2417,
-            "us_shipping_floor_cents": 429,
-            "landed_floor_cents": 2846,
-            "required_buyer_payment_for_contribution_cents": {
-              "1500": 4754,
-              "2500": 5840,
-              "4000": 7468
-            },
-            "transit_time": {
-              "transitTime": {
-                "minValue": 7,
-                "maxValue": 12,
-                "unitCode": "d",
-                "@type": "QuantitativeValue"
-              },
-              "@type": "ShippingDeliveryTime"
-            },
-            "availability": "https://schema.org/InStock"
-          }
-        ],
-        "assumptions": {
-          "us_card_rate": "0.029",
-          "fixed_fee_cents": 30,
-          "planning_reserve_rate": "0.05",
-          "ads_cents": 0
-        },
-        "limits": [
-          "Not an exact size, decoration or address quote",
-          "Required selling price has no validated conversion evidence",
-          "Taxes, fixed overhead and exceptional returns may change contribution"
-        ],
-        "eligible_for_checkout": false
+        "status": "missing_us_cost_or_shipping"
       }
     },
     {
@@ -1066,107 +716,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "AS Colour Unisex Premium Heavyweight Long Sleeve Shirt",
-          "sku": "pro_Gke2BSS5Tc2pABL9Pfk4gg",
-          "catalog_offers": [
-            {
-              "name": "AS Colour Unisex Premium Heavyweight Long Sleeve Shirt (Black)",
-              "url": "https://products.fourthwall.com/as-colour-unisex-premium-heavyweight-long-sleeve-shirt-dtg?selectedColor=Black",
-              "priceCurrency": "USD",
-              "price": 25.31,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": [
-                {
-                  "shippingDestination": {
-                    "addressCountry": "US",
-                    "@type": "DefinedRegion"
-                  },
-                  "deliveryTime": {
-                    "transitTime": {
-                      "minValue": 12,
-                      "maxValue": 13,
-                      "unitCode": "d",
-                      "@type": "QuantitativeValue"
-                    },
-                    "@type": "ShippingDeliveryTime"
-                  },
-                  "shippingRate": {
-                    "value": 4.29,
-                    "currency": "USD",
-                    "@type": "MonetaryAmount"
-                  },
-                  "@type": "OfferShippingDetails"
-                }
-              ]
-            },
-            {
-              "name": "AS Colour Unisex Premium Heavyweight Long Sleeve Shirt (Midnight Blue)",
-              "url": "https://products.fourthwall.com/as-colour-unisex-premium-heavyweight-long-sleeve-shirt-dtg?selectedColor=Midnight+Blue",
-              "priceCurrency": "USD",
-              "price": 25.31,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": [
-                {
-                  "shippingDestination": {
-                    "addressCountry": "US",
-                    "@type": "DefinedRegion"
-                  },
-                  "deliveryTime": {
-                    "transitTime": {
-                      "minValue": 12,
-                      "maxValue": 13,
-                      "unitCode": "d",
-                      "@type": "QuantitativeValue"
-                    },
-                    "@type": "ShippingDeliveryTime"
-                  },
-                  "shippingRate": {
-                    "value": 4.29,
-                    "currency": "USD",
-                    "@type": "MonetaryAmount"
-                  },
-                  "@type": "OfferShippingDetails"
-                }
-              ]
-            },
-            {
-              "name": "AS Colour Unisex Premium Heavyweight Long Sleeve Shirt (Cypress)",
-              "url": "https://products.fourthwall.com/as-colour-unisex-premium-heavyweight-long-sleeve-shirt-dtg?selectedColor=Cypress",
-              "priceCurrency": "USD",
-              "price": 25.31,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": [
-                {
-                  "shippingDestination": {
-                    "addressCountry": "US",
-                    "@type": "DefinedRegion"
-                  },
-                  "deliveryTime": {
-                    "transitTime": {
-                      "minValue": 12,
-                      "maxValue": 13,
-                      "unitCode": "d",
-                      "@type": "QuantitativeValue"
-                    },
-                    "@type": "ShippingDeliveryTime"
-                  },
-                  "shippingRate": {
-                    "value": 4.29,
-                    "currency": "USD",
-                    "@type": "MonetaryAmount"
-                  },
-                  "@type": "OfferShippingDetails"
-                }
-              ]
-            }
-          ],
-          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
-        }
-      ],
-      "page_sha256": "1f48e8f4380c84eedb0bce2527dc834b5e9b58a248e5c62f0f46bf5ae3900271",
-      "source_observed_at": "2026-12-11T15:15:05.392740+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1187,90 +736,7 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "catalog_floor_only",
-        "offers": [
-          {
-            "sku": "pro_Gke2BSS5Tc2pABL9Pfk4gg",
-            "name": "AS Colour Unisex Premium Heavyweight Long Sleeve Shirt",
-            "offer_name": "AS Colour Unisex Premium Heavyweight Long Sleeve Shirt (Black)",
-            "catalog_base_floor_cents": 2531,
-            "us_shipping_floor_cents": 429,
-            "landed_floor_cents": 2960,
-            "required_buyer_payment_for_contribution_cents": {
-              "1500": 4878,
-              "2500": 5964,
-              "4000": 7592
-            },
-            "transit_time": {
-              "transitTime": {
-                "minValue": 12,
-                "maxValue": 13,
-                "unitCode": "d",
-                "@type": "QuantitativeValue"
-              },
-              "@type": "ShippingDeliveryTime"
-            },
-            "availability": "https://schema.org/InStock"
-          },
-          {
-            "sku": "pro_Gke2BSS5Tc2pABL9Pfk4gg",
-            "name": "AS Colour Unisex Premium Heavyweight Long Sleeve Shirt",
-            "offer_name": "AS Colour Unisex Premium Heavyweight Long Sleeve Shirt (Midnight Blue)",
-            "catalog_base_floor_cents": 2531,
-            "us_shipping_floor_cents": 429,
-            "landed_floor_cents": 2960,
-            "required_buyer_payment_for_contribution_cents": {
-              "1500": 4878,
-              "2500": 5964,
-              "4000": 7592
-            },
-            "transit_time": {
-              "transitTime": {
-                "minValue": 12,
-                "maxValue": 13,
-                "unitCode": "d",
-                "@type": "QuantitativeValue"
-              },
-              "@type": "ShippingDeliveryTime"
-            },
-            "availability": "https://schema.org/InStock"
-          },
-          {
-            "sku": "pro_Gke2BSS5Tc2pABL9Pfk4gg",
-            "name": "AS Colour Unisex Premium Heavyweight Long Sleeve Shirt",
-            "offer_name": "AS Colour Unisex Premium Heavyweight Long Sleeve Shirt (Cypress)",
-            "catalog_base_floor_cents": 2531,
-            "us_shipping_floor_cents": 429,
-            "landed_floor_cents": 2960,
-            "required_buyer_payment_for_contribution_cents": {
-              "1500": 4878,
-              "2500": 5964,
-              "4000": 7592
-            },
-            "transit_time": {
-              "transitTime": {
-                "minValue": 12,
-                "maxValue": 13,
-                "unitCode": "d",
-                "@type": "QuantitativeValue"
-              },
-              "@type": "ShippingDeliveryTime"
-            },
-            "availability": "https://schema.org/InStock"
-          }
-        ],
-        "assumptions": {
-          "us_card_rate": "0.029",
-          "fixed_fee_cents": 30,
-          "planning_reserve_rate": "0.05",
-          "ads_cents": 0
-        },
-        "limits": [
-          "Not an exact size, decoration or address quote",
-          "Required selling price has no validated conversion evidence",
-          "Taxes, fixed overhead and exceptional returns may change contribution"
-        ],
-        "eligible_for_checkout": false
+        "status": "missing_us_cost_or_shipping"
       }
     },
     {
@@ -1285,107 +751,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "AS Colour Unisex Premium Relaxed Hoodie",
-          "sku": "pro_aFuN8XE0Q4WKIhqY1-KbxA",
-          "catalog_offers": [
-            {
-              "name": "AS Colour Unisex Premium Relaxed Hoodie (Black)",
-              "url": "https://products.fourthwall.com/as-colour-unisex-premium-relaxed-hoodie-dtfx?selectedColor=Black",
-              "priceCurrency": "USD",
-              "price": 38.46,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": [
-                {
-                  "shippingDestination": {
-                    "addressCountry": "US",
-                    "@type": "DefinedRegion"
-                  },
-                  "deliveryTime": {
-                    "transitTime": {
-                      "minValue": 7,
-                      "maxValue": 12,
-                      "unitCode": "d",
-                      "@type": "QuantitativeValue"
-                    },
-                    "@type": "ShippingDeliveryTime"
-                  },
-                  "shippingRate": {
-                    "value": 8.29,
-                    "currency": "USD",
-                    "@type": "MonetaryAmount"
-                  },
-                  "@type": "OfferShippingDetails"
-                }
-              ]
-            },
-            {
-              "name": "AS Colour Unisex Premium Relaxed Hoodie (Pine Green)",
-              "url": "https://products.fourthwall.com/as-colour-unisex-premium-relaxed-hoodie-dtfx?selectedColor=Pine+Green",
-              "priceCurrency": "USD",
-              "price": 38.46,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": [
-                {
-                  "shippingDestination": {
-                    "addressCountry": "US",
-                    "@type": "DefinedRegion"
-                  },
-                  "deliveryTime": {
-                    "transitTime": {
-                      "minValue": 7,
-                      "maxValue": 12,
-                      "unitCode": "d",
-                      "@type": "QuantitativeValue"
-                    },
-                    "@type": "ShippingDeliveryTime"
-                  },
-                  "shippingRate": {
-                    "value": 8.29,
-                    "currency": "USD",
-                    "@type": "MonetaryAmount"
-                  },
-                  "@type": "OfferShippingDetails"
-                }
-              ]
-            },
-            {
-              "name": "AS Colour Unisex Premium Relaxed Hoodie (Cobalt)",
-              "url": "https://products.fourthwall.com/as-colour-unisex-premium-relaxed-hoodie-dtfx?selectedColor=Cobalt",
-              "priceCurrency": "USD",
-              "price": 38.46,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": [
-                {
-                  "shippingDestination": {
-                    "addressCountry": "US",
-                    "@type": "DefinedRegion"
-                  },
-                  "deliveryTime": {
-                    "transitTime": {
-                      "minValue": 7,
-                      "maxValue": 12,
-                      "unitCode": "d",
-                      "@type": "QuantitativeValue"
-                    },
-                    "@type": "ShippingDeliveryTime"
-                  },
-                  "shippingRate": {
-                    "value": 8.29,
-                    "currency": "USD",
-                    "@type": "MonetaryAmount"
-                  },
-                  "@type": "OfferShippingDetails"
-                }
-              ]
-            }
-          ],
-          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
-        }
-      ],
-      "page_sha256": "f83e117279e352ab05a5ee73317c83ced7e00d70e53563cf32f0f424d297d299",
-      "source_observed_at": "2026-12-11T15:15:05.392740+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1406,90 +771,7 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "catalog_floor_only",
-        "offers": [
-          {
-            "sku": "pro_aFuN8XE0Q4WKIhqY1-KbxA",
-            "name": "AS Colour Unisex Premium Relaxed Hoodie",
-            "offer_name": "AS Colour Unisex Premium Relaxed Hoodie (Black)",
-            "catalog_base_floor_cents": 3846,
-            "us_shipping_floor_cents": 829,
-            "landed_floor_cents": 4675,
-            "required_buyer_payment_for_contribution_cents": {
-              "1500": 6740,
-              "2500": 7826,
-              "4000": 9454
-            },
-            "transit_time": {
-              "transitTime": {
-                "minValue": 7,
-                "maxValue": 12,
-                "unitCode": "d",
-                "@type": "QuantitativeValue"
-              },
-              "@type": "ShippingDeliveryTime"
-            },
-            "availability": "https://schema.org/InStock"
-          },
-          {
-            "sku": "pro_aFuN8XE0Q4WKIhqY1-KbxA",
-            "name": "AS Colour Unisex Premium Relaxed Hoodie",
-            "offer_name": "AS Colour Unisex Premium Relaxed Hoodie (Pine Green)",
-            "catalog_base_floor_cents": 3846,
-            "us_shipping_floor_cents": 829,
-            "landed_floor_cents": 4675,
-            "required_buyer_payment_for_contribution_cents": {
-              "1500": 6740,
-              "2500": 7826,
-              "4000": 9454
-            },
-            "transit_time": {
-              "transitTime": {
-                "minValue": 7,
-                "maxValue": 12,
-                "unitCode": "d",
-                "@type": "QuantitativeValue"
-              },
-              "@type": "ShippingDeliveryTime"
-            },
-            "availability": "https://schema.org/InStock"
-          },
-          {
-            "sku": "pro_aFuN8XE0Q4WKIhqY1-KbxA",
-            "name": "AS Colour Unisex Premium Relaxed Hoodie",
-            "offer_name": "AS Colour Unisex Premium Relaxed Hoodie (Cobalt)",
-            "catalog_base_floor_cents": 3846,
-            "us_shipping_floor_cents": 829,
-            "landed_floor_cents": 4675,
-            "required_buyer_payment_for_contribution_cents": {
-              "1500": 6740,
-              "2500": 7826,
-              "4000": 9454
-            },
-            "transit_time": {
-              "transitTime": {
-                "minValue": 7,
-                "maxValue": 12,
-                "unitCode": "d",
-                "@type": "QuantitativeValue"
-              },
-              "@type": "ShippingDeliveryTime"
-            },
-            "availability": "https://schema.org/InStock"
-          }
-        ],
-        "assumptions": {
-          "us_card_rate": "0.029",
-          "fixed_fee_cents": 30,
-          "planning_reserve_rate": "0.05",
-          "ads_cents": 0
-        },
-        "limits": [
-          "Not an exact size, decoration or address quote",
-          "Required selling price has no validated conversion evidence",
-          "Taxes, fixed overhead and exceptional returns may change contribution"
-        ],
-        "eligible_for_checkout": false
+        "status": "missing_us_cost_or_shipping"
       }
     },
     {
@@ -1504,41 +786,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "AS Colour Women's Martina Tee",
-          "sku": "pro_5NycT-v2TVKx_zwjxq936A",
-          "catalog_offers": [
-            {
-              "name": "AS Colour Women's Martina Tee (Black)",
-              "url": "https://products.fourthwall.com/as-colour-womens-martina-tee-dtg?selectedColor=Black",
-              "priceCurrency": "USD",
-              "price": 15.95,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": []
-            },
-            {
-              "name": "AS Colour Women's Martina Tee (Ink Blue)",
-              "url": "https://products.fourthwall.com/as-colour-womens-martina-tee-dtg?selectedColor=Ink+Blue",
-              "priceCurrency": "USD",
-              "price": 15.95,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": []
-            },
-            {
-              "name": "AS Colour Women's Martina Tee (Shadow)",
-              "url": "https://products.fourthwall.com/as-colour-womens-martina-tee-dtg?selectedColor=Shadow",
-              "priceCurrency": "USD",
-              "price": 15.95,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
-        }
-      ],
-      "page_sha256": "0865a053d9608e6693d4f84e9519d8a1ed92a5be34dc5d3412cc7329aed5e2b4",
-      "source_observed_at": "2026-12-11T15:15:05.392740+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1896,7 +1143,7 @@
       "market_price_comparison": {
         "status": "posted_price_comparison_only",
         "reference_url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-        "observed_at": "2026-12-13T12:31:03.758955+00:00",
+        "observed_at": "2026-12-13T18:27:14.791443+00:00",
         "reference_minimum_price_cents": 1400,
         "contribution_ceiling_if_buyer_pays_shipping_cents": 364,
         "contribution_ceiling_if_seller_pays_shipping_cents": -305,
@@ -4598,9 +3845,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
-      "page_sha256": "5d8be2cf610637a4cd8cc8d423168b42cf79585c00db0ec31b536735afc3f561",
       "public_product_data": [
         {
           "name": "Premium Matte Art Print",
@@ -4618,6 +3862,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "5d8be2cf610637a4cd8cc8d423168b42cf79585c00db0ec31b536735afc3f561",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4653,9 +3899,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
-      "page_sha256": "1e85a88953bcfc6cbd9d6b74cb20c887e366dd7ae26083e40a23a2a51d25de7b",
       "public_product_data": [
         {
           "name": "Richardson Trucker Hat",
@@ -4755,6 +3998,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "1e85a88953bcfc6cbd9d6b74cb20c887e366dd7ae26083e40a23a2a51d25de7b",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4873,9 +4118,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
-      "page_sha256": "ef9ccc762cd43e5083c6c310cd944ec065ec1d3b7c1ac33fcc8d696357ab7878",
       "public_product_data": [
         {
           "name": "Shaka Wear Unisex Active T-Shirt",
@@ -4975,6 +4217,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "ef9ccc762cd43e5083c6c310cd944ec065ec1d3b7c1ac33fcc8d696357ab7878",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5093,9 +4337,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
-      "page_sha256": "aa302183c5bea33e07140cef66b8c57a88871436aeb67fd5a9869033265cc8ce",
       "public_product_data": [
         {
           "name": "Stanley/Stella Organic Cotton T-Shirt",
@@ -5195,6 +4436,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "aa302183c5bea33e07140cef66b8c57a88871436aeb67fd5a9869033265cc8ce",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5313,9 +4556,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
-      "page_sha256": "c38d6dd004103c2882777b4bf465014d33bdc37f769ebf1f469f5b342c71b23e",
       "public_product_data": [
         {
           "name": "Stanley/Stella Unisex Eco Sweatshirt",
@@ -5415,6 +4655,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "c38d6dd004103c2882777b4bf465014d33bdc37f769ebf1f469f5b342c71b23e",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5533,9 +4775,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
-      "page_sha256": "45acf069da65cf1d6588d20c996124a895dcbfcc42f0d734e01485ed49253383",
       "public_product_data": [
         {
           "name": "Stanley/Stella Unisex Freestyler Heavyweight Long Sleeve Tee",
@@ -5569,6 +4808,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "45acf069da65cf1d6588d20c996124a895dcbfcc42f0d734e01485ed49253383",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5604,9 +4845,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
-      "page_sha256": "08e1e43f0e77d46b78efaf90b0394bd2a472b92d2f9da7da022e2b36baca0a3f",
       "public_product_data": [
         {
           "name": "Stanley/Stella Unisex Organic Oversized Sweatshirt",
@@ -5706,6 +4944,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "08e1e43f0e77d46b78efaf90b0394bd2a472b92d2f9da7da022e2b36baca0a3f",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5824,9 +5064,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
-      "page_sha256": "f8c51c80caff2d80841ad21b7eb6b4aae66734a0919386183ea6f11d72991971",
       "public_product_data": [
         {
           "name": "Stanley/Stella Unisex Organic Side Pocket Hoodie",
@@ -5926,6 +5163,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "f8c51c80caff2d80841ad21b7eb6b4aae66734a0919386183ea6f11d72991971",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6044,40 +5283,107 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
-      }
-    },
-    {
-      "url": "https://products.fourthwall.com/stanleystella-unisex-essential-eco-hoodie",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T18:27:14.791443+00:00",
+      "page_sha256": "5df643c0a25c7ef0111dd19fa05c1b112191353cbf94379feecfebe84e7d52c2",
+      "public_product_data": [
+        {
+          "name": "Stanley/Stella Unisex Organic Sweatshirt",
+          "sku": "pro_dfj8YGtrTWKCUTkb6YUbLg",
+          "catalog_offers": [
+            {
+              "name": "Stanley/Stella Unisex Organic Sweatshirt (Black)",
+              "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-sweatshirt-dtg?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 29.82,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 16,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Stanley/Stella Unisex Organic Sweatshirt (French Navy)",
+              "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-sweatshirt-dtg?selectedColor=French+Navy",
+              "priceCurrency": "USD",
+              "price": 29.82,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 16,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Stanley/Stella Unisex Organic Sweatshirt (Desert Dust)",
+              "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-sweatshirt-dtg?selectedColor=Desert+Dust",
+              "priceCurrency": "USD",
+              "price": 29.82,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 16,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -6099,7 +5405,310 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_dfj8YGtrTWKCUTkb6YUbLg",
+            "name": "Stanley/Stella Unisex Organic Sweatshirt",
+            "offer_name": "Stanley/Stella Unisex Organic Sweatshirt (Black)",
+            "catalog_base_floor_cents": 2982,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 3811,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 5802,
+              "2500": 6888,
+              "4000": 8516
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 16,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_dfj8YGtrTWKCUTkb6YUbLg",
+            "name": "Stanley/Stella Unisex Organic Sweatshirt",
+            "offer_name": "Stanley/Stella Unisex Organic Sweatshirt (French Navy)",
+            "catalog_base_floor_cents": 2982,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 3811,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 5802,
+              "2500": 6888,
+              "4000": 8516
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 16,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_dfj8YGtrTWKCUTkb6YUbLg",
+            "name": "Stanley/Stella Unisex Organic Sweatshirt",
+            "offer_name": "Stanley/Stella Unisex Organic Sweatshirt (Desert Dust)",
+            "catalog_base_floor_cents": 2982,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 3811,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 5802,
+              "2500": 6888,
+              "4000": 8516
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 16,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
+      }
+    },
+    {
+      "url": "https://products.fourthwall.com/stanleystella-unisex-essential-eco-hoodie",
+      "decision": "hold",
+      "missing": [
+        "exact SKU quote",
+        "US inventory",
+        "delivery commitment",
+        "returns terms",
+        "authorized media",
+        "purchase-intent evidence",
+        "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T18:27:14.791443+00:00",
+      "page_sha256": "cb43aab558d660815d7d6d38dd12008ba86903a84a2bbe389009effb96190d4f",
+      "public_product_data": [
+        {
+          "name": "Stanley/Stella Unisex Essential Eco Hoodie",
+          "sku": "pro_ace97e7bf0c64e98ba",
+          "catalog_offers": [
+            {
+              "name": "Stanley/Stella Unisex Essential Eco Hoodie (Black)",
+              "url": "https://products.fourthwall.com/stanleystella-unisex-essential-eco-hoodie?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 33.2,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Stanley/Stella Unisex Essential Eco Hoodie (French Navy)",
+              "url": "https://products.fourthwall.com/stanleystella-unisex-essential-eco-hoodie?selectedColor=French+Navy",
+              "priceCurrency": "USD",
+              "price": 33.2,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Stanley/Stella Unisex Essential Eco Hoodie (Desert Dust)",
+              "url": "https://products.fourthwall.com/stanleystella-unisex-essential-eco-hoodie?selectedColor=Desert+Dust",
+              "priceCurrency": "USD",
+              "price": 33.2,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
+      "profit_gate": {
+        "decision": "hold",
+        "missing": [
+          "price_cents",
+          "supplier_cost_cents",
+          "seller_shipping_cents",
+          "payment_fee_cents",
+          "return_reserve_cents",
+          "ad_cost_cents",
+          "other_cost_cents",
+          "cash_required_cents",
+          "quote_source",
+          "quote_expires_at",
+          "demand_source",
+          "fulfillment_source",
+          "media_rights_source"
+        ],
+        "profit_per_order_cents": null
+      },
+      "cost_screen": {
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_ace97e7bf0c64e98ba",
+            "name": "Stanley/Stella Unisex Essential Eco Hoodie",
+            "offer_name": "Stanley/Stella Unisex Essential Eco Hoodie (Black)",
+            "catalog_base_floor_cents": 3320,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 4149,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 6169,
+              "2500": 7255,
+              "4000": 8883
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_ace97e7bf0c64e98ba",
+            "name": "Stanley/Stella Unisex Essential Eco Hoodie",
+            "offer_name": "Stanley/Stella Unisex Essential Eco Hoodie (French Navy)",
+            "catalog_base_floor_cents": 3320,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 4149,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 6169,
+              "2500": 7255,
+              "4000": 8883
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_ace97e7bf0c64e98ba",
+            "name": "Stanley/Stella Unisex Essential Eco Hoodie",
+            "offer_name": "Stanley/Stella Unisex Essential Eco Hoodie (Desert Dust)",
+            "catalog_base_floor_cents": 3320,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 4149,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 6169,
+              "2500": 7255,
+              "4000": 8883
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -6113,6 +5722,42 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T18:27:14.791443+00:00",
+      "page_sha256": "80700140be9922c30cf08a41a79f3d0cecec0a46e39456278ab4900b7552cf4a",
+      "public_product_data": [
+        {
+          "name": "Thor Copper Vacuum Insulated Bottle 22oz",
+          "sku": "pro_6ZGxApdMR9qmkO-yiIowNQ",
+          "catalog_offers": [
+            {
+              "name": "Thor Copper Vacuum Insulated Bottle 22oz (Black)",
+              "url": "https://products.fourthwall.com/thor-copper-vacuum-insulated-bottle-22oz-uv-1?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 22.45,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            },
+            {
+              "name": "Thor Copper Vacuum Insulated Bottle 22oz (Navy)",
+              "url": "https://products.fourthwall.com/thor-copper-vacuum-insulated-bottle-22oz-uv-1?selectedColor=Navy",
+              "priceCurrency": "USD",
+              "price": 22.45,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            },
+            {
+              "name": "Thor Copper Vacuum Insulated Bottle 22oz (Red)",
+              "url": "https://products.fourthwall.com/thor-copper-vacuum-insulated-bottle-22oz-uv-1?selectedColor=Red",
+              "priceCurrency": "USD",
+              "price": 22.45,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -6149,6 +5794,48 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T18:27:14.791443+00:00",
+      "page_sha256": "7a4877aecd3b7a8b1bd60c00f98f4b69b468fb6035c7a1eb9e8d8e6ebe83adc1",
+      "public_product_data": [
+        {
+          "name": "White Glossy Mug",
+          "sku": "pro_4v5OfYhyRx62KW5b7Oj6Uw",
+          "catalog_offers": [
+            {
+              "name": "White Glossy Mug (White)",
+              "url": "https://products.fourthwall.com/white-glossy-mug-sublimation?selectedColor=White",
+              "priceCurrency": "USD",
+              "price": 5.95,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 6.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6169,7 +5856,44 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_4v5OfYhyRx62KW5b7Oj6Uw",
+            "name": "White Glossy Mug",
+            "offer_name": "White Glossy Mug (White)",
+            "catalog_base_floor_cents": 595,
+            "us_shipping_floor_cents": 669,
+            "landed_floor_cents": 1264,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3036,
+              "2500": 4122,
+              "4000": 5751
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -6184,40 +5908,107 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
-      }
-    },
-    {
-      "url": "https://products.fourthwall.com/yupoong-cuffed-beanie",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T18:27:14.791443+00:00",
+      "page_sha256": "0c3e2b0973602419ba3603224df08cadb9965a6bd870ead39d44a5e7b873e7e1",
+      "public_product_data": [
+        {
+          "name": "Yupoong Classic Dad Hat",
+          "sku": "pro_9qrmiEUEQ9-fq-zYZOr4ww",
+          "catalog_offers": [
+            {
+              "name": "Yupoong Classic Dad Hat (Black)",
+              "url": "https://products.fourthwall.com/yupoong-classic-dad-hat?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 15.65,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Yupoong Classic Dad Hat (Navy)",
+              "url": "https://products.fourthwall.com/yupoong-classic-dad-hat?selectedColor=Navy",
+              "priceCurrency": "USD",
+              "price": 15.65,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Yupoong Classic Dad Hat (Dark Grey)",
+              "url": "https://products.fourthwall.com/yupoong-classic-dad-hat?selectedColor=Dark+Grey",
+              "priceCurrency": "USD",
+              "price": 15.65,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -6239,7 +6030,310 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_9qrmiEUEQ9-fq-zYZOr4ww",
+            "name": "Yupoong Classic Dad Hat",
+            "offer_name": "Yupoong Classic Dad Hat (Black)",
+            "catalog_base_floor_cents": 1565,
+            "us_shipping_floor_cents": 469,
+            "landed_floor_cents": 2034,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3872,
+              "2500": 4958,
+              "4000": 6587
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_9qrmiEUEQ9-fq-zYZOr4ww",
+            "name": "Yupoong Classic Dad Hat",
+            "offer_name": "Yupoong Classic Dad Hat (Navy)",
+            "catalog_base_floor_cents": 1565,
+            "us_shipping_floor_cents": 469,
+            "landed_floor_cents": 2034,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3872,
+              "2500": 4958,
+              "4000": 6587
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_9qrmiEUEQ9-fq-zYZOr4ww",
+            "name": "Yupoong Classic Dad Hat",
+            "offer_name": "Yupoong Classic Dad Hat (Dark Grey)",
+            "catalog_base_floor_cents": 1565,
+            "us_shipping_floor_cents": 469,
+            "landed_floor_cents": 2034,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3872,
+              "2500": 4958,
+              "4000": 6587
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
+      }
+    },
+    {
+      "url": "https://products.fourthwall.com/yupoong-cuffed-beanie",
+      "decision": "hold",
+      "missing": [
+        "exact SKU quote",
+        "US inventory",
+        "delivery commitment",
+        "returns terms",
+        "authorized media",
+        "purchase-intent evidence",
+        "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T18:27:14.791443+00:00",
+      "page_sha256": "6dee61684ee0fa4a8872691885e1b188b69c3abe6965eec20b80aea0ddb7b098",
+      "public_product_data": [
+        {
+          "name": "Yupoong Cuffed Beanie",
+          "sku": "pro_266",
+          "catalog_offers": [
+            {
+              "name": "Yupoong Cuffed Beanie (Black)",
+              "url": "https://products.fourthwall.com/yupoong-cuffed-beanie?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 13.79,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Yupoong Cuffed Beanie (Brown)",
+              "url": "https://products.fourthwall.com/yupoong-cuffed-beanie?selectedColor=Brown",
+              "priceCurrency": "USD",
+              "price": 13.79,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Yupoong Cuffed Beanie (Navy)",
+              "url": "https://products.fourthwall.com/yupoong-cuffed-beanie?selectedColor=Navy",
+              "priceCurrency": "USD",
+              "price": 13.79,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
+      "profit_gate": {
+        "decision": "hold",
+        "missing": [
+          "price_cents",
+          "supplier_cost_cents",
+          "seller_shipping_cents",
+          "payment_fee_cents",
+          "return_reserve_cents",
+          "ad_cost_cents",
+          "other_cost_cents",
+          "cash_required_cents",
+          "quote_source",
+          "quote_expires_at",
+          "demand_source",
+          "fulfillment_source",
+          "media_rights_source"
+        ],
+        "profit_per_order_cents": null
+      },
+      "cost_screen": {
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_266",
+            "name": "Yupoong Cuffed Beanie",
+            "offer_name": "Yupoong Cuffed Beanie (Black)",
+            "catalog_base_floor_cents": 1379,
+            "us_shipping_floor_cents": 469,
+            "landed_floor_cents": 1848,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3670,
+              "2500": 4756,
+              "4000": 6385
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_266",
+            "name": "Yupoong Cuffed Beanie",
+            "offer_name": "Yupoong Cuffed Beanie (Brown)",
+            "catalog_base_floor_cents": 1379,
+            "us_shipping_floor_cents": 469,
+            "landed_floor_cents": 1848,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3670,
+              "2500": 4756,
+              "4000": 6385
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_266",
+            "name": "Yupoong Cuffed Beanie",
+            "offer_name": "Yupoong Cuffed Beanie (Navy)",
+            "catalog_base_floor_cents": 1379,
+            "us_shipping_floor_cents": 469,
+            "landed_floor_cents": 1848,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3670,
+              "2500": 4756,
+              "4000": 6385
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -6450,9 +6544,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
-      "page_sha256": "a36e53298b662a2d6d3ef1b559fd0a7be53dd79b42db8e00f0c310b0fffad106",
       "public_product_data": [
         {
           "name": "Cutting Board M, 12\u201dx8\u201d",
@@ -6465,6 +6556,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "a36e53298b662a2d6d3ef1b559fd0a7be53dd79b42db8e00f0c310b0fffad106",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6500,9 +6593,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
-      "page_sha256": "a020bde893a562d4b91c64d0bf303f90d9aa0ac75e3147b5c051bfd1d565957f",
       "public_product_data": [
         {
           "name": "Cutting Board Set of 3, Natural",
@@ -6515,6 +6605,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "a020bde893a562d4b91c64d0bf303f90d9aa0ac75e3147b5c051bfd1d565957f",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6550,9 +6642,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
-      "page_sha256": "81614eee45c2c29fdb35c10125acbd3cf5d2411d60ba1c6d73d8d4cc8b9e95d8",
       "public_product_data": [
         {
           "name": "Cutting Board Set of 4, Bamboo",
@@ -6565,6 +6654,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "81614eee45c2c29fdb35c10125acbd3cf5d2411d60ba1c6d73d8d4cc8b9e95d8",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6600,7 +6691,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "failed",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6636,9 +6726,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
-      "page_sha256": "93e367f44db18a98fb30031755d05258711c9b61ea88ffb25d23064dd7e906b4",
       "public_product_data": [
         {
           "name": "Cutting Board XXL, 20\u201dx14\u201d",
@@ -6651,6 +6738,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "93e367f44db18a98fb30031755d05258711c9b61ea88ffb25d23064dd7e906b4",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6686,9 +6775,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
-      "page_sha256": "fa350e67672b7773527b8327d11e78560220c743e2f35e6386037ec5f986e0e3",
       "public_product_data": [
         {
           "name": "Drawer Dividers 22\u201d, Black",
@@ -6701,6 +6787,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "fa350e67672b7773527b8327d11e78560220c743e2f35e6386037ec5f986e0e3",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6736,9 +6824,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
-      "page_sha256": "3db20ed86b2b8461d17b2d3452cc5c04f4a509ecbf2de2b334cfe330fb6a9cfe",
       "public_product_data": [
         {
           "name": "Drawer Dividers 22\u201d, Gray",
@@ -6751,6 +6836,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "3db20ed86b2b8461d17b2d3452cc5c04f4a509ecbf2de2b334cfe330fb6a9cfe",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6786,9 +6873,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
-      "page_sha256": "61d0c1bd7d227eb95c39361f0c267137cfe1060c646aa04a788337872929fb0c",
       "public_product_data": [
         {
           "name": "Drawer Dividers 22\u201d, Natural",
@@ -6801,6 +6885,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "61d0c1bd7d227eb95c39361f0c267137cfe1060c646aa04a788337872929fb0c",
+      "source_observed_at": "2026-12-13T12:31:03.758955+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6835,6 +6921,21 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T18:27:14.791443+00:00",
+      "page_sha256": "476d9e221adfae42b803e0d8c85d74a8ef7a8c8536cef702b00b492789ba16dc",
+      "public_product_data": [
+        {
+          "name": "Drawer Dividers 22\u201d, White",
+          "sku": "RCW-DVDRS2-WHT",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -6871,6 +6972,21 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T18:27:14.791443+00:00",
+      "page_sha256": "f3c8863266e7b1760866aa31032d2247f52303b196a5ad554b48fcc452faf16a",
+      "public_product_data": [
+        {
+          "name": "Storage Box Set of 8, Natural",
+          "sku": "RCW-STBOX-DR-8",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6905,6 +7021,21 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T18:27:14.791443+00:00",
+      "page_sha256": "ae32747777d4950ea0d1735efd52e11d914313c9e9e05e09dce56b8fa468a9ba",
+      "public_product_data": [
+        {
+          "name": "Basic Silverware Drawer Organizer, Black",
+          "sku": "RCW-KITDRAW-B-BLK",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -6941,6 +7072,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T18:27:14.791443+00:00",
+      "page_sha256": "c0f1fe933d68b7df5b8127b4ab7e54233ed6f6542fce0de9acfd855a280c8165",
       "public_product_data": [
         {
           "name": "Basic Silverware Drawer Organizer, Gray",
@@ -6953,8 +7087,6 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "651a1565c91f940a3d54b8bc0257eecd1a666f7f8a7736e739e4a3a221b89167",
-      "source_observed_at": "2026-12-11T15:15:05.392740+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6990,6 +7122,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T18:27:14.791443+00:00",
+      "page_sha256": "440b57932bb0ff5fe04364d48f844f1323dfaf7d812bbbf363b3f1b12cad481e",
       "public_product_data": [
         {
           "name": "Basic Silverware Drawer Organizer, White",
@@ -7002,8 +7137,6 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "cf5fb74fab968f149d2d620b532ef9384314deb1060644d8cf1d50c7434092dd",
-      "source_observed_at": "2026-12-11T15:15:05.392740+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7039,6 +7172,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T18:27:14.791443+00:00",
+      "page_sha256": "404b714099b6faab05a0dc6c5e1f8b9b8d73e5f4d1ca45adaf68d1f5d6c2c625",
       "public_product_data": [
         {
           "name": "Silverware Drawer Organizer, Black (9 Slots)",
@@ -7051,8 +7187,6 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "0e1f48bd970f9e6864d46877259a52102bbcfada81e0e4b577febaef1bfad22e",
-      "source_observed_at": "2026-12-11T15:15:05.392740+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7088,6 +7222,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T18:27:14.791443+00:00",
+      "page_sha256": "1692b1027e37a7e13f9a500e886b7ce13e194d83048bafe4461600c5c6ec6e0b",
       "public_product_data": [
         {
           "name": "Silverware Drawer Organizer, Brown Bamboo (9 Slots)",
@@ -7100,8 +7237,6 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "dac1d2dbf9500d03381778a8d89d6a4aa04d96ac381ab569cc04d52be31f4e8a",
-      "source_observed_at": "2026-12-11T15:15:05.392740+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7137,6 +7272,9 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T18:27:14.791443+00:00",
+      "page_sha256": "d3d46c090fe203d2267dbef529b4c0de22ed923c2b03700c7f1a00e002b0af9e",
       "public_product_data": [
         {
           "name": "Silverware Drawer Organizer, Gray (9 Slots)",
@@ -7149,8 +7287,6 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "baca784141815fe81bd63ae5a4ab08443d08caf303387940cae219a4d4778c15",
-      "source_observed_at": "2026-12-11T15:15:05.392740+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7186,20 +7322,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "Silverware Drawer Organizer, Natural (9 Slots)",
-          "sku": "RCW-KITDRAW",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "4468acb94efa3f6355b7fe0b0bab28aea055bf8deeff5c72340161ce2cccdcf8",
-      "source_observed_at": "2026-12-11T15:15:05.392740+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7235,20 +7357,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "Silverware Drawer Organizer, White (9 Slots)",
-          "sku": "RCWKITDRAW-WHT",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "2cc0520c2bde4d5b4b7026537b311445e7410cb63c3577620d215e6a5779c2f2",
-      "source_observed_at": "2026-12-11T15:15:05.392740+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7284,20 +7392,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "Utensil Drawer Organizer, Black (5 Slots)",
-          "sku": "RCW-KITDRAW-5-BLK",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "bf6073b9959ae74e43f00e61c34568840feee5abe89d8bd335c53419d4fd5e66",
-      "source_observed_at": "2026-12-11T15:15:05.392740+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8314,6 +8408,11 @@
       "observed_at": "2026-12-13T04:33:39.212620+00:00"
     },
     {
+      "url": "https://products.fourthwall.com/white-glossy-mug-sublimation",
+      "required_buyer_payment_for_25_contribution_floor_cents": 4122,
+      "observed_at": "2026-12-13T18:27:14.791443+00:00"
+    },
+    {
       "url": "https://products.fourthwall.com/gildan-heavyweight-t-shirt-dtfx-1",
       "required_buyer_payment_for_25_contribution_floor_cents": 4247,
       "observed_at": "2026-12-13T04:33:39.212620+00:00"
@@ -8334,6 +8433,16 @@
       "observed_at": "2026-12-12T09:41:01.848580+00:00"
     },
     {
+      "url": "https://products.fourthwall.com/all-over-print-basic-pillow-case",
+      "required_buyer_payment_for_25_contribution_floor_cents": 4693,
+      "observed_at": "2026-12-13T18:27:14.791443+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/yupoong-cuffed-beanie",
+      "required_buyer_payment_for_25_contribution_floor_cents": 4756,
+      "observed_at": "2026-12-13T18:27:14.791443+00:00"
+    },
+    {
       "url": "https://products.fourthwall.com/stanley-stella-organic-cotton-t-shirt-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 4790,
       "observed_at": "2026-12-13T12:31:03.758955+00:00"
@@ -8342,6 +8451,11 @@
       "url": "https://products.fourthwall.com/comfort-colors-garment-dyed-heavyweight-t-shirt-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 4893,
       "observed_at": "2026-12-12T09:41:01.848580+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/yupoong-classic-dad-hat",
+      "required_buyer_payment_for_25_contribution_floor_cents": 4958,
+      "observed_at": "2026-12-13T18:27:14.791443+00:00"
     },
     {
       "url": "https://products.fourthwall.com/shaka-wear-unisex-active-t-shirt-dtg",
@@ -8364,24 +8478,14 @@
       "observed_at": "2026-12-13T12:31:03.758955+00:00"
     },
     {
-      "url": "https://products.fourthwall.com/as-colour-frame-cap-dtfx",
-      "required_buyer_payment_for_25_contribution_floor_cents": 5530,
-      "observed_at": "2026-12-11T15:15:05.392740+00:00"
-    },
-    {
-      "url": "https://products.fourthwall.com/as-colour-premium-oversized-faded-t-shirt-dtfx",
-      "required_buyer_payment_for_25_contribution_floor_cents": 5840,
-      "observed_at": "2026-12-11T15:15:05.392740+00:00"
-    },
-    {
-      "url": "https://products.fourthwall.com/as-colour-unisex-premium-heavyweight-long-sleeve-shirt-dtg",
-      "required_buyer_payment_for_25_contribution_floor_cents": 5964,
-      "observed_at": "2026-12-11T15:15:05.392740+00:00"
-    },
-    {
       "url": "https://products.fourthwall.com/framed-high-quality-matte-poster-printed",
       "required_buyer_payment_for_25_contribution_floor_cents": 6142,
       "observed_at": "2026-12-13T04:33:39.212620+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/all-over-print-mens-leggings",
+      "required_buyer_payment_for_25_contribution_floor_cents": 6576,
+      "observed_at": "2026-12-13T18:27:14.791443+00:00"
     },
     {
       "url": "https://products.fourthwall.com/cotton-heritage-unisex-premium-hoodie-dtfx",
@@ -8394,14 +8498,19 @@
       "observed_at": "2026-12-12T09:41:01.848580+00:00"
     },
     {
+      "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-sweatshirt-dtg",
+      "required_buyer_payment_for_25_contribution_floor_cents": 6888,
+      "observed_at": "2026-12-13T18:27:14.791443+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/stanleystella-unisex-essential-eco-hoodie",
+      "required_buyer_payment_for_25_contribution_floor_cents": 7255,
+      "observed_at": "2026-12-13T18:27:14.791443+00:00"
+    },
+    {
       "url": "https://products.fourthwall.com/stanley-stella-unisex-eco-sweatshirt-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 7450,
       "observed_at": "2026-12-13T12:31:03.758955+00:00"
-    },
-    {
-      "url": "https://products.fourthwall.com/as-colour-unisex-premium-relaxed-hoodie-dtfx",
-      "required_buyer_payment_for_25_contribution_floor_cents": 7826,
-      "observed_at": "2026-12-11T15:15:05.392740+00:00"
     },
     {
       "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-side-pocket-hoodie-dtg",
@@ -8412,11 +8521,6 @@
       "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-oversized-sweatshirt-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 7995,
       "observed_at": "2026-12-13T12:31:03.758955+00:00"
-    },
-    {
-      "url": "https://products.fourthwall.com/all-over-print-unisex-cotton-hoodie-sublimation",
-      "required_buyer_payment_for_25_contribution_floor_cents": 8589,
-      "observed_at": "2026-12-11T15:15:05.392740+00:00"
     }
   ],
   "quote_priority_caveat": "Research cost thresholds only. Fixed $25 per-order contribution is a planning case, not a product selection target. Market price, achievable order volume, cash and demand must be evaluated together.",
