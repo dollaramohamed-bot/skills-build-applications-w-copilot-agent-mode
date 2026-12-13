@@ -4,14 +4,14 @@
     "product_categories": "unrestricted",
     "available_spend_cents": 0
   },
-  "observed_at": "2026-12-13T04:33:39.212620+00:00",
-  "run_id": "49067199437",
+  "observed_at": "2026-12-13T06:35:43.408185+00:00",
+  "run_id": "49077435034",
   "mode": "live_public_research",
   "sources": [
     {
       "url": "https://royalcraftwood.com/collections/storage-organization",
       "status": "fetched",
-      "sha256": "3316b4be66bf782391326b14ca263fb6c24aba64dfd7c38c5700313be19ace29",
+      "sha256": "a03b906f589ce433502218e71193755a3fd11c1ff6f291d31d5a019897c5757a",
       "product_urls": [
         "https://royalcraftwood.com/products/bamboo-bathroom-organizer",
         "https://royalcraftwood.com/products/bamboo-cheese-board-16x10",
@@ -61,13 +61,13 @@
     {
       "url": "https://trends.google.com/trending/rss?geo=US",
       "status": "fetched",
-      "sha256": "d3b1d424aa94f3328f25198dd63a102313df7abc277264fddaf8ee66a5fc3935",
+      "sha256": "c10e77b850fef6a22737e000b25ab475c2f2b3a3dc85e3fd0b80976fb06dba63",
       "product_urls": []
     },
     {
       "url": "https://products.fourthwall.com/",
       "status": "fetched",
-      "sha256": "218daf351f049c6d80ac06a2cc4f1fe9f7eaba8964c47051c07cc3e3228e0382",
+      "sha256": "398ba1956cd2ce6deecf1629dc9729d53063a6f05427cc4cce3edf0660de030f",
       "product_urls": [
         "https://products.fourthwall.com/all-over-print-basic-pillow-case",
         "https://products.fourthwall.com/all-over-print-mens-leggings",
@@ -152,53 +152,53 @@
       ]
     }
   ],
-  "scan_cursor": 1028,
+  "scan_cursor": 1036,
   "market_attention_queries": [
     {
-      "query": "robert de niro",
-      "published": "Sat, 12 Dec 2026 20:20:00 -0800"
+      "query": "reyner baker ucsb",
+      "published": "Sat, 12 Dec 2026 21:50:00 -0800"
     },
     {
-      "query": "josh hokit",
-      "published": "Sat, 12 Dec 2026 20:20:00 -0800"
+      "query": "thor",
+      "published": "Sat, 12 Dec 2026 21:50:00 -0800"
     },
     {
-      "query": "mamdani",
-      "published": "Sat, 12 Dec 2026 20:20:00 -0800"
+      "query": "mick jagger snl",
+      "published": "Sat, 12 Dec 2026 21:40:00 -0800"
     },
     {
-      "query": "usu basketball",
-      "published": "Sat, 12 Dec 2026 20:20:00 -0800"
+      "query": "kenan thompson",
+      "published": "Sat, 12 Dec 2026 21:30:00 -0800"
     },
     {
-      "query": "lauri markkanen",
-      "published": "Sat, 12 Dec 2026 20:20:00 -0800"
+      "query": "olivia wilde",
+      "published": "Sat, 12 Dec 2026 21:30:00 -0800"
     },
     {
-      "query": "killing castro",
-      "published": "Sat, 12 Dec 2026 20:10:00 -0800"
+      "query": "bill cosby",
+      "published": "Sat, 12 Dec 2026 21:20:00 -0800"
     },
     {
-      "query": "jalen johnson",
-      "published": "Sat, 12 Dec 2026 20:10:00 -0800"
+      "query": "hawaii basketball",
+      "published": "Sat, 12 Dec 2026 21:10:00 -0800"
     },
     {
-      "query": "jalen johnson injury",
-      "published": "Sat, 12 Dec 2026 20:10:00 -0800"
+      "query": "whitecaps",
+      "published": "Sat, 12 Dec 2026 21:00:00 -0800"
     },
     {
-      "query": "jermall charlo",
-      "published": "Sat, 12 Dec 2026 20:10:00 -0800"
+      "query": "adam driver",
+      "published": "Sat, 12 Dec 2026 21:00:00 -0800"
     },
     {
-      "query": "ciryl gane",
-      "published": "Sat, 12 Dec 2026 20:00:00 -0800"
+      "query": "movsar evloev",
+      "published": "Sat, 12 Dec 2026 21:00:00 -0800"
     }
   ],
   "market_references": [
     {
       "url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-      "observed_at": "2026-12-13T04:33:39.212620+00:00",
+      "observed_at": "2026-12-13T06:35:43.408185+00:00",
       "page_status": "fetched",
       "products": [
         {
@@ -1896,7 +1896,7 @@
       "market_price_comparison": {
         "status": "posted_price_comparison_only",
         "reference_url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-        "observed_at": "2026-12-13T04:33:39.212620+00:00",
+        "observed_at": "2026-12-13T06:35:43.408185+00:00",
         "reference_minimum_price_cents": 1400,
         "contribution_ceiling_if_buyer_pays_shipping_cents": 364,
         "contribution_ceiling_if_seller_pays_shipping_cents": -305,
@@ -3089,9 +3089,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
-      "page_sha256": "66c78938abd06d9293a464b7e72ed9383738491f22015a140279d7252bb89356",
       "public_product_data": [
         {
           "name": "Custom Plushie",
@@ -3109,6 +3106,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "66c78938abd06d9293a464b7e72ed9383738491f22015a140279d7252bb89356",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3144,9 +3143,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
-      "page_sha256": "75e043aa14259df0c7cb15d6c2527d3a78b7828a9e3a73a1a3e6b9b694c28112",
       "public_product_data": [
         {
           "name": "Enhanced Matte Paper Poster",
@@ -3186,6 +3182,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "75e043aa14259df0c7cb15d6c2527d3a78b7828a9e3a73a1a3e6b9b694c28112",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3258,9 +3256,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
-      "page_sha256": "7be3e70076409ae5d3cd96d9f118358c402180e2ea99ec2d866b85254a7fe4aa",
       "public_product_data": [
         {
           "name": "Foam Core Sign",
@@ -3278,6 +3273,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "7be3e70076409ae5d3cd96d9f118358c402180e2ea99ec2d866b85254a7fe4aa",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3313,9 +3310,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
-      "page_sha256": "0cd87b668bf7f4034fbe94f949c4e1b3083b71db38a590b03746fbd6be9aa22e",
       "public_product_data": [
         {
           "name": "Framed High-Quality Matte Poster",
@@ -3415,6 +3409,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "0cd87b668bf7f4034fbe94f949c4e1b3083b71db38a590b03746fbd6be9aa22e",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3533,9 +3529,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
-      "page_sha256": "47089cc02a748082b412b12e04f6bead63c41a07f8ede81cf23c3c63604dede4",
       "public_product_data": [
         {
           "name": "Gildan Heavyweight T-Shirt",
@@ -3635,6 +3628,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "47089cc02a748082b412b12e04f6bead63c41a07f8ede81cf23c3c63604dede4",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3753,9 +3748,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
-      "page_sha256": "6f212d75ca1c14d8076dd9f32037b42cf6ad30611639f1bc1e8059c6dbaeb90c",
       "public_product_data": [
         {
           "name": "Independent Trading Co. Pigment Dyed Hoodie",
@@ -3789,6 +3781,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "6f212d75ca1c14d8076dd9f32037b42cf6ad30611639f1bc1e8059c6dbaeb90c",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3824,9 +3818,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
-      "page_sha256": "34ac2aa2d1ce0f1421aae163dfe70f99015f1841804e0f90b4354e1e4802a308",
       "public_product_data": [
         {
           "name": "Jigsaw Puzzle",
@@ -3844,6 +3835,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "34ac2aa2d1ce0f1421aae163dfe70f99015f1841804e0f90b4354e1e4802a308",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3879,9 +3872,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
-      "page_sha256": "101d2ccef79946200add7acf12aa08fd22e360bc1cbfc0528e13285da702cdf6",
       "public_product_data": [
         {
           "name": "Kiss Cut Stickers",
@@ -3921,6 +3911,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "101d2ccef79946200add7acf12aa08fd22e360bc1cbfc0528e13285da702cdf6",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3993,6 +3985,26 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
+      "page_sha256": "1aadec7da8de69c7140670b7a79ebce607ef98ae7e9aef874daad3e8bc92481a",
+      "public_product_data": [
+        {
+          "name": "Knitted Cardigan Without Pocket",
+          "sku": "pro_jxzU4X9-SpuG6MnU0DDPIg",
+          "catalog_offers": [
+            {
+              "name": "Knitted Cardigan Without Pocket (Knitted)",
+              "url": "https://products.fourthwall.com/knitted-cardigan-without-pocket?selectedColor=Knitted",
+              "priceCurrency": "USD",
+              "price": 42,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4027,6 +4039,26 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
+      "page_sha256": "ab8b5959d694d24092769ffe921efb64214bca6019aad058d88e8978312f3ed6",
+      "public_product_data": [
+        {
+          "name": "Knitted Unisex Plus Size Crewneck Sweater",
+          "sku": "pro_GeIZVqi6TjivHzrizM1KKQ",
+          "catalog_offers": [
+            {
+              "name": "Knitted Unisex Plus Size Crewneck Sweater (Knitted)",
+              "url": "https://products.fourthwall.com/knitted-unisex-plus-size-crewneck-sweater?selectedColor=Knitted",
+              "priceCurrency": "USD",
+              "price": 44,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -4063,6 +4095,26 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
+      "page_sha256": "4712806bbc55aff01f611a8b0a1bb2180c17e7c26f86bcb1454ae72192c9cba5",
+      "public_product_data": [
+        {
+          "name": "Knitted Unisex Quarter Zip Sweater",
+          "sku": "pro_9IEPqxSWRWm_pCsJTuFTbQ",
+          "catalog_offers": [
+            {
+              "name": "Knitted Unisex Quarter Zip Sweater (Knitted)",
+              "url": "https://products.fourthwall.com/knitted-unisex-quarter-zip-sweater?selectedColor=Knitted",
+              "priceCurrency": "USD",
+              "price": 42,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4097,6 +4149,26 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
+      "page_sha256": "8d97f105b04c4ef46904038f7e1638fff5d97f3d5171bfa7ed77bcefc96db05b",
+      "public_product_data": [
+        {
+          "name": " Knitted Unisex Zipped Bomber Jacket",
+          "sku": "pro_LOH9t4-rQPmRw8r6JzzKiA",
+          "catalog_offers": [
+            {
+              "name": " Knitted Unisex Zipped Bomber Jacket (Knitted)",
+              "url": "https://products.fourthwall.com/knitted-unisex-zipped-bomber-jacket?selectedColor=Knitted",
+              "priceCurrency": "USD",
+              "price": 50,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -4133,6 +4205,26 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
+      "page_sha256": "1e0d3e021c4d4d6000f103f3b39b2de28ad9e2e1725151691fb9d3ab06889664",
+      "public_product_data": [
+        {
+          "name": "Knitted V-Neck Vest",
+          "sku": "pro_FZD2mAbLTLaGckQjmYi-6Q",
+          "catalog_offers": [
+            {
+              "name": "Knitted V-Neck Vest (Knitted)",
+              "url": "https://products.fourthwall.com/knitted-v-neck-vest?selectedColor=Knitted",
+              "priceCurrency": "USD",
+              "price": 34,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4167,6 +4259,42 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
+      "page_sha256": "7796c3a1931db0fcee8c6c739072e6f5c8b3c437069a5b3a5586332da64f5756",
+      "public_product_data": [
+        {
+          "name": "LA Apparel Womens Ribbed Baby Tee Crop Top",
+          "sku": "pro_eyZIwAjKTNOwvfnmukcbqg",
+          "catalog_offers": [
+            {
+              "name": "LA Apparel Womens Ribbed Baby Tee Crop Top (Black)",
+              "url": "https://products.fourthwall.com/la-apparel-womens-ribbed-baby-tee-crop-top-dtfx?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 23.64,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            },
+            {
+              "name": "LA Apparel Womens Ribbed Baby Tee Crop Top (Brown)",
+              "url": "https://products.fourthwall.com/la-apparel-womens-ribbed-baby-tee-crop-top-dtfx?selectedColor=Brown",
+              "priceCurrency": "USD",
+              "price": 23.64,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            },
+            {
+              "name": "LA Apparel Womens Ribbed Baby Tee Crop Top (Red)",
+              "url": "https://products.fourthwall.com/la-apparel-womens-ribbed-baby-tee-crop-top-dtfx?selectedColor=Red",
+              "priceCurrency": "USD",
+              "price": 23.64,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -4203,6 +4331,108 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
+      "page_sha256": "9b8b014402c2f3398445c49c89c014fafef06a3f5ce7da1e2b4486f6b5a589ec",
+      "public_product_data": [
+        {
+          "name": "Otto Vintage Wash Dad Hat",
+          "sku": "pro_XwrUCs-wTFSwVJIuIvNkIw",
+          "catalog_offers": [
+            {
+              "name": "Otto Vintage Wash Dad Hat (Black)",
+              "url": "https://products.fourthwall.com/otto-vintage-wash-dad-hat?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 17.79,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 11,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Otto Vintage Wash Dad Hat (Navy)",
+              "url": "https://products.fourthwall.com/otto-vintage-wash-dad-hat?selectedColor=Navy",
+              "priceCurrency": "USD",
+              "price": 17.79,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 11,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Otto Vintage Wash Dad Hat (Maroon)",
+              "url": "https://products.fourthwall.com/otto-vintage-wash-dad-hat?selectedColor=Maroon",
+              "priceCurrency": "USD",
+              "price": 17.79,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 11,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4223,7 +4453,90 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_XwrUCs-wTFSwVJIuIvNkIw",
+            "name": "Otto Vintage Wash Dad Hat",
+            "offer_name": "Otto Vintage Wash Dad Hat (Black)",
+            "catalog_base_floor_cents": 1779,
+            "us_shipping_floor_cents": 469,
+            "landed_floor_cents": 2248,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 4105,
+              "2500": 5191,
+              "4000": 6819
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 11,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_XwrUCs-wTFSwVJIuIvNkIw",
+            "name": "Otto Vintage Wash Dad Hat",
+            "offer_name": "Otto Vintage Wash Dad Hat (Navy)",
+            "catalog_base_floor_cents": 1779,
+            "us_shipping_floor_cents": 469,
+            "landed_floor_cents": 2248,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 4105,
+              "2500": 5191,
+              "4000": 6819
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 11,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_XwrUCs-wTFSwVJIuIvNkIw",
+            "name": "Otto Vintage Wash Dad Hat",
+            "offer_name": "Otto Vintage Wash Dad Hat (Maroon)",
+            "catalog_base_floor_cents": 1779,
+            "us_shipping_floor_cents": 469,
+            "landed_floor_cents": 2248,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 4105,
+              "2500": 5191,
+              "4000": 6819
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 11,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -4237,6 +4550,26 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
+      "page_sha256": "bbb188571fd03040d1ce213bca3d3cc53fa36d350188703c762d2a6ab336577c",
+      "public_product_data": [
+        {
+          "name": "Plastic Yard Sign",
+          "sku": "pro_AwrGFiB3RaSjm1UjhTYu_A",
+          "catalog_offers": [
+            {
+              "name": "Plastic Yard Sign (Printed)",
+              "url": "https://products.fourthwall.com/plastic-yard-sign-printed?selectedColor=Printed",
+              "priceCurrency": "USD",
+              "price": 17.95,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -4763,6 +5096,21 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
+      "page_sha256": "250cd8a0afe30c82d509f62132e032f3153e2af8aa6321829881123120190904",
+      "public_product_data": [
+        {
+          "name": "Storage Box Set of 3, Natural",
+          "sku": "RCW-STBOX-DR-3",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4797,6 +5145,21 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
+      "page_sha256": "8b683ef4ba60ff0803dfb6192b6fcca367f122a66194050b86d8aecb5cebcab1",
+      "public_product_data": [
+        {
+          "name": "Cheese Board, 15.5\u201d x 10\u201d",
+          "sku": "RCW-CHSBO-SM",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -4833,6 +5196,21 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
+      "page_sha256": "3608bf5d247dee801c06be8dcdc9f5e44495050f2210d48e33a83325d0823f40",
+      "public_product_data": [
+        {
+          "name": "Cheese Board XXL with Cutlery Set",
+          "sku": "RCW-CHBXXL-KNS",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4867,6 +5245,21 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
+      "page_sha256": "305580db051ae5062fea7eb7b45b5f917e79d2ce27c4835d13bca805e0a2fc77",
+      "public_product_data": [
+        {
+          "name": "Cutting Board L, 15\u201dx10\u201d",
+          "sku": "RCW-CUTBO-M",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -6072,9 +6465,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
-      "page_sha256": "c0acb544e7e5178e50a2608d8eb7a806fb07b956ae220b0263386513b287d75a",
       "public_product_data": [
         {
           "name": "Dish Washing Brush",
@@ -6087,6 +6477,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "c0acb544e7e5178e50a2608d8eb7a806fb07b956ae220b0263386513b287d75a",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6122,9 +6514,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
-      "page_sha256": "3a73576e61313de1f0d34d18f80e33a49c13bb9221fdd05dc7baea1e2bdbfdd7",
       "public_product_data": [
         {
           "name": "Cutting Board 3XL, 24\u201d x 18\u201d",
@@ -6137,6 +6526,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "3a73576e61313de1f0d34d18f80e33a49c13bb9221fdd05dc7baea1e2bdbfdd7",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6172,9 +6563,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
-      "page_sha256": "f28a83375836775f7937fca9e7eef7c1c96dee0947ef97eb1e05b84ce7ff1f57",
       "public_product_data": [
         {
           "name": "Foldable Bathtub Caddy Tray, Black",
@@ -6187,6 +6575,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "f28a83375836775f7937fca9e7eef7c1c96dee0947ef97eb1e05b84ce7ff1f57",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6222,9 +6612,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
-      "page_sha256": "8c9af9c246f7f33a04ce244373cbfba44547f2f817b98ac9017dd289ae8535a0",
       "public_product_data": [
         {
           "name": "Foldable Bathtub Caddy Tray, Brown",
@@ -6237,6 +6624,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "8c9af9c246f7f33a04ce244373cbfba44547f2f817b98ac9017dd289ae8535a0",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6272,9 +6661,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
-      "page_sha256": "647d71e950aad7fc71ec2dc683236adad8de8ceb8e04b41b28ae77f0bb4be93f",
       "public_product_data": [
         {
           "name": "Cutting Board Mineral Oil, 300ml",
@@ -6287,6 +6673,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "647d71e950aad7fc71ec2dc683236adad8de8ceb8e04b41b28ae77f0bb4be93f",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6322,9 +6710,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
-      "page_sha256": "6d885fcdb0d73b2b4036b012e5949f117f483ac6323cf4f0c5e9095584cfe999",
       "public_product_data": [
         {
           "name": "Storage Box Set of 5, Natural",
@@ -6337,6 +6722,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "6d885fcdb0d73b2b4036b012e5949f117f483ac6323cf4f0c5e9095584cfe999",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6372,9 +6759,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
-      "page_sha256": "ad02f195821f86628d0a93c718cfd5b0e70e2c5490efb4619e54240ef139c64d",
       "public_product_data": [
         {
           "name": "Cheese Board Set, Round",
@@ -6387,6 +6771,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "ad02f195821f86628d0a93c718cfd5b0e70e2c5490efb4619e54240ef139c64d",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6422,9 +6808,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
-      "page_sha256": "6453eafd3d549f2a52cc7e0d9488fec054102ec758441fa0698d883fd6c2bdcd",
       "public_product_data": [
         {
           "name": "Cheese Board, Round",
@@ -6437,6 +6820,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
+      "page_sha256": "6453eafd3d549f2a52cc7e0d9488fec054102ec758441fa0698d883fd6c2bdcd",
+      "source_observed_at": "2026-12-13T04:33:39.212620+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6471,6 +6856,21 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
+      "page_sha256": "04c935bb132fd0c9b22ce467f9ccf927083d9f27aba74768ab318d617dd0ca00",
+      "public_product_data": [
+        {
+          "name": "Basic Silverware Drawer Organizer, Natural",
+          "sku": "RCW-KITDRAW-B",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -6507,6 +6907,21 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
+      "page_sha256": "78793270ab8ae2337724330a44ee4411592772f84bca5ae343d3586d7cccfa73",
+      "public_product_data": [
+        {
+          "name": "Storage Box Set of 5, Brown",
+          "sku": "RCW-STBOX-DR-5-BRW",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6542,6 +6957,21 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
+      "page_sha256": "0e58fd22ddcafbba9860bc0a6b5e644fd3af3127d6cf063af11aea53fa613a1d",
+      "public_product_data": [
+        {
+          "name": "Cheese Board Set with Side Trays",
+          "sku": "RCW-CHBXXL-ST",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6576,6 +7006,21 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-13T06:35:43.408185+00:00",
+      "page_sha256": "630f5f9581badacefe95a2183dbaeab0871b2970ce05e4317ce08b36c3df1754",
+      "public_product_data": [
+        {
+          "name": "Cutting Board Set of 2, Bamboo",
+          "sku": "RCW-CUTBO-SET-2",
+          "catalog_offers": [
+            {
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Retail page only; wholesale and freight unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -6641,6 +7086,11 @@
       "url": "https://products.fourthwall.com/cotton-heritage-mens-premium-heavyweight-tee-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 5045,
       "observed_at": "2026-12-12T09:41:01.848580+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/otto-vintage-wash-dad-hat",
+      "required_buyer_payment_for_25_contribution_floor_cents": 5191,
+      "observed_at": "2026-12-13T06:35:43.408185+00:00"
     },
     {
       "url": "https://products.fourthwall.com/as-colour-frame-cap-dtfx",
