@@ -4,14 +4,14 @@
     "product_categories": "unrestricted",
     "available_spend_cents": 0
   },
-  "observed_at": "2026-12-19T12:23:48.144158+00:00",
-  "run_id": "50486933730",
+  "observed_at": "2026-12-19T18:22:13.644763+00:00",
+  "run_id": "50523019308",
   "mode": "live_public_research",
   "sources": [
     {
       "url": "https://royalcraftwood.com/collections/storage-organization",
       "status": "fetched",
-      "sha256": "6e46675a4df17b16a88e3e9a882cdad30ecd0e856dbb172479f00aff209a6d3e",
+      "sha256": "1a59c028f461c35e608897bff49698bb35b88c6268e58854d69d7e9ff6605241",
       "product_urls": [
         "https://royalcraftwood.com/products/bamboo-bathroom-organizer",
         "https://royalcraftwood.com/products/bamboo-cheese-board-16x10",
@@ -61,13 +61,13 @@
     {
       "url": "https://trends.google.com/trending/rss?geo=US",
       "status": "fetched",
-      "sha256": "990cc1bc7dd82651daa89fae9aee911dc27368dddd4b35397f096d31bf13f8ff",
+      "sha256": "be29a948364977c8a50e54d2d764e71392c3688cc7a9ba9b1574bbbfb22fcf71",
       "product_urls": []
     },
     {
       "url": "https://products.fourthwall.com/",
       "status": "fetched",
-      "sha256": "0229517c5fa1412f7cef497cddc322c4569d63f12a84e01a32d5f5efec367441",
+      "sha256": "0472f7ef70d7c1852a2d60153e9516ab2ae14709dec8909d38c4407c758983ad",
       "product_urls": [
         "https://products.fourthwall.com/all-over-print-basic-pillow-case",
         "https://products.fourthwall.com/all-over-print-mens-leggings",
@@ -153,53 +153,53 @@
       ]
     }
   ],
-  "scan_cursor": 1236,
+  "scan_cursor": 1244,
   "market_attention_queries": [
     {
-      "query": "sevilla - racing de santander",
-      "published": "Sat, 19 Dec 2026 04:10:00 -0800"
+      "query": "south carolina vs maryland",
+      "published": "Sat, 19 Dec 2026 10:00:00 -0800"
     },
     {
-      "query": "kate middleton",
-      "published": "Sat, 19 Dec 2026 04:10:00 -0800"
+      "query": "montana tech football",
+      "published": "Sat, 19 Dec 2026 09:50:00 -0800"
     },
     {
-      "query": "delcy rodr\u00edguez",
-      "published": "Sat, 19 Dec 2026 04:10:00 -0800"
+      "query": "virgil van dijk",
+      "published": "Sat, 19 Dec 2026 09:50:00 -0800"
     },
     {
-      "query": "birmingham vs west ham",
-      "published": "Sat, 19 Dec 2026 04:00:00 -0800"
+      "query": "christian pulisic",
+      "published": "Sat, 19 Dec 2026 09:50:00 -0800"
     },
     {
-      "query": "charlotte weather",
-      "published": "Sat, 19 Dec 2026 04:00:00 -0800"
+      "query": "flames vs panthers",
+      "published": "Sat, 19 Dec 2026 09:40:00 -0800"
     },
     {
-      "query": "was there a rocket launch this morning",
-      "published": "Sat, 19 Dec 2026 03:50:00 -0800"
+      "query": "taylor sheridan new streaming show",
+      "published": "Sat, 19 Dec 2026 09:40:00 -0800"
     },
     {
-      "query": "common",
-      "published": "Sat, 19 Dec 2026 03:50:00 -0800"
+      "query": "wsl",
+      "published": "Sat, 19 Dec 2026 09:40:00 -0800"
     },
     {
-      "query": "andrew garfield",
-      "published": "Sat, 19 Dec 2026 03:50:00 -0800"
+      "query": "ferris state football game today",
+      "published": "Sat, 19 Dec 2026 09:40:00 -0800"
     },
     {
-      "query": "people magazine",
-      "published": "Sat, 19 Dec 2026 03:50:00 -0800"
+      "query": "l.j. phillips jr.",
+      "published": "Sat, 19 Dec 2026 09:30:00 -0800"
     },
     {
-      "query": "england vs south africa",
-      "published": "Sat, 19 Dec 2026 03:30:00 -0800"
+      "query": "lj phillips",
+      "published": "Sat, 19 Dec 2026 09:30:00 -0800"
     }
   ],
   "market_references": [
     {
       "url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-      "observed_at": "2026-12-19T12:23:48.144158+00:00",
+      "observed_at": "2026-12-19T18:22:13.644763+00:00",
       "page_status": "fetched",
       "products": [
         {
@@ -737,7 +737,6 @@
       ],
       "page_sha256": "4d52a1afaa662cdcb9e04ab27b71ce3d5951448f7a7e3eca7263ff85274c86d6",
       "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -911,7 +910,6 @@
       ],
       "page_sha256": "b3abf3eeb5dd8e75e64a94cdd94618bffcc3fc49c4a5062621d1f794365abbbf",
       "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1057,7 +1055,6 @@
       ],
       "page_sha256": "831a271c8b1261363aaf30e635b934665b82632eb67b756619be29132d972f1c",
       "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1128,7 +1125,6 @@
       ],
       "page_sha256": "26eddfcdaec0dcf39496ecec60a35c0c3bac3f88dd9932c0e7160452f2919321",
       "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1199,7 +1195,6 @@
       ],
       "page_sha256": "7dbc60e43b547a574d5b35c7b32285c79d79dd9dd1a1e95b6e286564e19507b4",
       "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1235,9 +1230,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
-      "page_sha256": "c065208b9e3b20e1ac90a88b2bf2fde3c529180197e0d7728a10dde71e63fc52",
       "public_product_data": [
         {
           "name": "AS Colour Premium Oversized Faded T-Shirt",
@@ -1337,6 +1329,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "c065208b9e3b20e1ac90a88b2bf2fde3c529180197e0d7728a10dde71e63fc52",
+      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1556,7 +1550,6 @@
       ],
       "page_sha256": "c9ce855ef1616bd5e59ce0d3c704b317a6f1a9d3ac3702b0ac4764d17274705e",
       "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1675,9 +1668,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
-      "page_sha256": "f84b7277e87d36f51989cf431114ab41037a88d81b89ce55e108bf16a698553f",
       "public_product_data": [
         {
           "name": "AS Colour Unisex Premium Relaxed Hoodie",
@@ -1777,6 +1767,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "f84b7277e87d36f51989cf431114ab41037a88d81b89ce55e108bf16a698553f",
+      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1895,6 +1887,108 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_sha256": "f902a1cd4286bd8ef779e3f52b94ae804f435b4440bf2fbc4cb1a7c4875597e3",
+      "public_product_data": [
+        {
+          "name": "Bella+Canvas Unisex Supersoft T-Shirt",
+          "sku": "pro_k66ZW4fsRm6c2def3itltA",
+          "catalog_offers": [
+            {
+              "name": "Bella+Canvas Unisex Supersoft T-Shirt (Black)",
+              "url": "https://products.fourthwall.com/bella-canvas-unisex-supersoft-t-shirt-dtg?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 11.75,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 16,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Bella+Canvas Unisex Supersoft T-Shirt (Team Purple)",
+              "url": "https://products.fourthwall.com/bella-canvas-unisex-supersoft-t-shirt-dtg?selectedColor=Team+Purple",
+              "priceCurrency": "USD",
+              "price": 11.75,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 16,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Bella+Canvas Unisex Supersoft T-Shirt (Oxblood Black)",
+              "url": "https://products.fourthwall.com/bella-canvas-unisex-supersoft-t-shirt-dtg?selectedColor=Oxblood+Black",
+              "priceCurrency": "USD",
+              "price": 11.75,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 16,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1915,7 +2009,90 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_k66ZW4fsRm6c2def3itltA",
+            "name": "Bella+Canvas Unisex Supersoft T-Shirt",
+            "offer_name": "Bella+Canvas Unisex Supersoft T-Shirt (Black)",
+            "catalog_base_floor_cents": 1175,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 1604,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3405,
+              "2500": 4491,
+              "4000": 6120
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 16,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_k66ZW4fsRm6c2def3itltA",
+            "name": "Bella+Canvas Unisex Supersoft T-Shirt",
+            "offer_name": "Bella+Canvas Unisex Supersoft T-Shirt (Team Purple)",
+            "catalog_base_floor_cents": 1175,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 1604,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3405,
+              "2500": 4491,
+              "4000": 6120
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 16,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_k66ZW4fsRm6c2def3itltA",
+            "name": "Bella+Canvas Unisex Supersoft T-Shirt",
+            "offer_name": "Bella+Canvas Unisex Supersoft T-Shirt (Oxblood Black)",
+            "catalog_base_floor_cents": 1175,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 1604,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3405,
+              "2500": 4491,
+              "4000": 6120
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 16,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -1930,6 +2107,48 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_sha256": "92cf374397d650786add71589e8177f4e0611aec04dcb114d4d634502bb982d0",
+      "public_product_data": [
+        {
+          "name": "Black Glossy Mug",
+          "sku": "pro_dWMJDO04TgWcXKGQohVnHw",
+          "catalog_offers": [
+            {
+              "name": "Black Glossy Mug (Black)",
+              "url": "https://products.fourthwall.com/black-glossy-mug?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 8.95,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 6.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1950,10 +2169,62 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_dWMJDO04TgWcXKGQohVnHw",
+            "name": "Black Glossy Mug",
+            "offer_name": "Black Glossy Mug (Black)",
+            "catalog_base_floor_cents": 895,
+            "us_shipping_floor_cents": 669,
+            "landed_floor_cents": 1564,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3362,
+              "2500": 4448,
+              "4000": 6077
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       },
       "market_price_comparison": {
-        "status": "insufficient_current_evidence"
+        "status": "posted_price_comparison_only",
+        "reference_url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
+        "observed_at": "2026-12-19T18:22:13.644763+00:00",
+        "reference_minimum_price_cents": 1400,
+        "contribution_ceiling_if_buyer_pays_shipping_cents": 364,
+        "contribution_ceiling_if_seller_pays_shipping_cents": -305,
+        "minimum_orders_for_10000_before_overhead_if_buyer_pays_shipping": 2748,
+        "free_shipping_at_reference_price": "nonpositive_even_at_catalog_floor",
+        "limits": [
+          "Independent seller art and audience differ",
+          "Reference minimum price and supplier minimum cost may represent different variants",
+          "Buyer-paid shipping case excludes processing charged on freight and tax",
+          "Catalog cost is a floor, so contribution is an upper bound",
+          "No demand, conversion rate or realized profit is established"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -1968,40 +2239,107 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
-      }
-    },
-    {
-      "url": "https://products.fourthwall.com/comfort-colors-garment-dyed-heavyweight-t-shirt-dtg",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_sha256": "e9c384d7f86d2d4aacd17371e48b1509852959d10c08a56fea34f614b482ba73",
+      "public_product_data": [
+        {
+          "name": "Ceramic Mug with Color Inside",
+          "sku": "pro_7eff6f9b20aa4edb83",
+          "catalog_offers": [
+            {
+              "name": "Ceramic Mug with Color Inside (Black)",
+              "url": "https://products.fourthwall.com/ceramic-mug-with-color-inside-1?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 8.95,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 6.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Ceramic Mug with Color Inside (Dark Blue)",
+              "url": "https://products.fourthwall.com/ceramic-mug-with-color-inside-1?selectedColor=Dark+Blue",
+              "priceCurrency": "USD",
+              "price": 8.95,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 6.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Ceramic Mug with Color Inside (Dark Green)",
+              "url": "https://products.fourthwall.com/ceramic-mug-with-color-inside-1?selectedColor=Dark+Green",
+              "priceCurrency": "USD",
+              "price": 8.95,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 6.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -2023,7 +2361,310 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_7eff6f9b20aa4edb83",
+            "name": "Ceramic Mug with Color Inside",
+            "offer_name": "Ceramic Mug with Color Inside (Black)",
+            "catalog_base_floor_cents": 895,
+            "us_shipping_floor_cents": 669,
+            "landed_floor_cents": 1564,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3362,
+              "2500": 4448,
+              "4000": 6077
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_7eff6f9b20aa4edb83",
+            "name": "Ceramic Mug with Color Inside",
+            "offer_name": "Ceramic Mug with Color Inside (Dark Blue)",
+            "catalog_base_floor_cents": 895,
+            "us_shipping_floor_cents": 669,
+            "landed_floor_cents": 1564,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3362,
+              "2500": 4448,
+              "4000": 6077
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_7eff6f9b20aa4edb83",
+            "name": "Ceramic Mug with Color Inside",
+            "offer_name": "Ceramic Mug with Color Inside (Dark Green)",
+            "catalog_base_floor_cents": 895,
+            "us_shipping_floor_cents": 669,
+            "landed_floor_cents": 1564,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3362,
+              "2500": 4448,
+              "4000": 6077
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
+      }
+    },
+    {
+      "url": "https://products.fourthwall.com/comfort-colors-garment-dyed-heavyweight-t-shirt-dtg",
+      "decision": "hold",
+      "missing": [
+        "exact SKU quote",
+        "US inventory",
+        "delivery commitment",
+        "returns terms",
+        "authorized media",
+        "purchase-intent evidence",
+        "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_sha256": "0e82d1ee8167643956c5c52d1ae56e1f8776f87001f548d11e2fc0167cb221ed",
+      "public_product_data": [
+        {
+          "name": "Comfort Colors Garment-Dyed Heavyweight T-Shirt",
+          "sku": "pro_8be1acca2fe7403f89",
+          "catalog_offers": [
+            {
+              "name": "Comfort Colors Garment-Dyed Heavyweight T-Shirt (Black)",
+              "url": "https://products.fourthwall.com/comfort-colors-garment-dyed-heavyweight-t-shirt-dtg?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 15.45,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 16,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Comfort Colors Garment-Dyed Heavyweight T-Shirt (True Navy)",
+              "url": "https://products.fourthwall.com/comfort-colors-garment-dyed-heavyweight-t-shirt-dtg?selectedColor=True+Navy",
+              "priceCurrency": "USD",
+              "price": 15.45,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 16,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Comfort Colors Garment-Dyed Heavyweight T-Shirt (Graphite)",
+              "url": "https://products.fourthwall.com/comfort-colors-garment-dyed-heavyweight-t-shirt-dtg?selectedColor=Graphite",
+              "priceCurrency": "USD",
+              "price": 15.45,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 16,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
+      "profit_gate": {
+        "decision": "hold",
+        "missing": [
+          "price_cents",
+          "supplier_cost_cents",
+          "seller_shipping_cents",
+          "payment_fee_cents",
+          "return_reserve_cents",
+          "ad_cost_cents",
+          "other_cost_cents",
+          "cash_required_cents",
+          "quote_source",
+          "quote_expires_at",
+          "demand_source",
+          "fulfillment_source",
+          "media_rights_source"
+        ],
+        "profit_per_order_cents": null
+      },
+      "cost_screen": {
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_8be1acca2fe7403f89",
+            "name": "Comfort Colors Garment-Dyed Heavyweight T-Shirt",
+            "offer_name": "Comfort Colors Garment-Dyed Heavyweight T-Shirt (Black)",
+            "catalog_base_floor_cents": 1545,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 1974,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3807,
+              "2500": 4893,
+              "4000": 6522
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 16,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_8be1acca2fe7403f89",
+            "name": "Comfort Colors Garment-Dyed Heavyweight T-Shirt",
+            "offer_name": "Comfort Colors Garment-Dyed Heavyweight T-Shirt (True Navy)",
+            "catalog_base_floor_cents": 1545,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 1974,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3807,
+              "2500": 4893,
+              "4000": 6522
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 16,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_8be1acca2fe7403f89",
+            "name": "Comfort Colors Garment-Dyed Heavyweight T-Shirt",
+            "offer_name": "Comfort Colors Garment-Dyed Heavyweight T-Shirt (Graphite)",
+            "catalog_base_floor_cents": 1545,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 1974,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3807,
+              "2500": 4893,
+              "4000": 6522
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 16,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -2037,6 +2678,42 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_sha256": "797d45ca3c08bb4cca7d94a7d771e14d478ec99c2e054c5be845c842b3e31990",
+      "public_product_data": [
+        {
+          "name": "Corzo Copper Vacuum Insulated Cup",
+          "sku": "pro_79FzlXFSS-GfR1T2hSdMEw",
+          "catalog_offers": [
+            {
+              "name": "Corzo Copper Vacuum Insulated Cup (Black)",
+              "url": "https://products.fourthwall.com/corzo-copper-vacuum-insulated-cup-uv?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 19.95,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            },
+            {
+              "name": "Corzo Copper Vacuum Insulated Cup (Navy)",
+              "url": "https://products.fourthwall.com/corzo-copper-vacuum-insulated-cup-uv?selectedColor=Navy",
+              "priceCurrency": "USD",
+              "price": 19.95,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            },
+            {
+              "name": "Corzo Copper Vacuum Insulated Cup (Red)",
+              "url": "https://products.fourthwall.com/corzo-copper-vacuum-insulated-cup-uv?selectedColor=Red",
+              "priceCurrency": "USD",
+              "price": 19.95,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -2073,6 +2750,108 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_sha256": "0684ac63e4dda67442f460ff440a28ca5e816ddeede94ba4748dbf8df19c18e7",
+      "public_product_data": [
+        {
+          "name": "Cotton Heritage Men's Premium Heavyweight Tee",
+          "sku": "pro_573566ef15794bf3ac",
+          "catalog_offers": [
+            {
+              "name": "Cotton Heritage Men's Premium Heavyweight Tee (Black)",
+              "url": "https://products.fourthwall.com/cotton-heritage-mens-premium-heavyweight-tee-dtg?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 16.85,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 16,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Cotton Heritage Men's Premium Heavyweight Tee (Charcoal Heather)",
+              "url": "https://products.fourthwall.com/cotton-heritage-mens-premium-heavyweight-tee-dtg?selectedColor=Charcoal+Heather",
+              "priceCurrency": "USD",
+              "price": 16.85,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 16,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Cotton Heritage Men's Premium Heavyweight Tee (Brick Red)",
+              "url": "https://products.fourthwall.com/cotton-heritage-mens-premium-heavyweight-tee-dtg?selectedColor=Brick+Red",
+              "priceCurrency": "USD",
+              "price": 16.85,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 16,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2093,7 +2872,90 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_573566ef15794bf3ac",
+            "name": "Cotton Heritage Men's Premium Heavyweight Tee",
+            "offer_name": "Cotton Heritage Men's Premium Heavyweight Tee (Black)",
+            "catalog_base_floor_cents": 1685,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 2114,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3959,
+              "2500": 5045,
+              "4000": 6674
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 16,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_573566ef15794bf3ac",
+            "name": "Cotton Heritage Men's Premium Heavyweight Tee",
+            "offer_name": "Cotton Heritage Men's Premium Heavyweight Tee (Charcoal Heather)",
+            "catalog_base_floor_cents": 1685,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 2114,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3959,
+              "2500": 5045,
+              "4000": 6674
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 16,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_573566ef15794bf3ac",
+            "name": "Cotton Heritage Men's Premium Heavyweight Tee",
+            "offer_name": "Cotton Heritage Men's Premium Heavyweight Tee (Brick Red)",
+            "catalog_base_floor_cents": 1685,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 2114,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3959,
+              "2500": 5045,
+              "4000": 6674
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 16,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -2108,40 +2970,107 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
-      }
-    },
-    {
-      "url": "https://products.fourthwall.com/cotton-heritage-unisex-premium-hoodie-dtg",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_sha256": "b70cd1077989a25bd74a32c826e07302233b3e14e8df86621edb3603aea695e3",
+      "public_product_data": [
+        {
+          "name": "Cotton Heritage Unisex Premium Hoodie",
+          "sku": "pro_Ve53HhSHT565G7Uw5H1_EA",
+          "catalog_offers": [
+            {
+              "name": "Cotton Heritage Unisex Premium Hoodie (Black)",
+              "url": "https://products.fourthwall.com/cotton-heritage-unisex-premium-hoodie-dtfx?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 27.29,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Cotton Heritage Unisex Premium Hoodie (Navy Blazer)",
+              "url": "https://products.fourthwall.com/cotton-heritage-unisex-premium-hoodie-dtfx?selectedColor=Navy+Blazer",
+              "priceCurrency": "USD",
+              "price": 27.29,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Cotton Heritage Unisex Premium Hoodie (Charcoal Heather)",
+              "url": "https://products.fourthwall.com/cotton-heritage-unisex-premium-hoodie-dtfx?selectedColor=Charcoal+Heather",
+              "priceCurrency": "USD",
+              "price": 27.29,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -2163,7 +3092,310 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_Ve53HhSHT565G7Uw5H1_EA",
+            "name": "Cotton Heritage Unisex Premium Hoodie",
+            "offer_name": "Cotton Heritage Unisex Premium Hoodie (Black)",
+            "catalog_base_floor_cents": 2729,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 3558,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 5527,
+              "2500": 6613,
+              "4000": 8242
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_Ve53HhSHT565G7Uw5H1_EA",
+            "name": "Cotton Heritage Unisex Premium Hoodie",
+            "offer_name": "Cotton Heritage Unisex Premium Hoodie (Navy Blazer)",
+            "catalog_base_floor_cents": 2729,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 3558,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 5527,
+              "2500": 6613,
+              "4000": 8242
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_Ve53HhSHT565G7Uw5H1_EA",
+            "name": "Cotton Heritage Unisex Premium Hoodie",
+            "offer_name": "Cotton Heritage Unisex Premium Hoodie (Charcoal Heather)",
+            "catalog_base_floor_cents": 2729,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 3558,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 5527,
+              "2500": 6613,
+              "4000": 8242
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
+      }
+    },
+    {
+      "url": "https://products.fourthwall.com/cotton-heritage-unisex-premium-hoodie-dtg",
+      "decision": "hold",
+      "missing": [
+        "exact SKU quote",
+        "US inventory",
+        "delivery commitment",
+        "returns terms",
+        "authorized media",
+        "purchase-intent evidence",
+        "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_sha256": "cd74d2defafb2889958a1b845cdc998a4d9d30b17f4c94ee783c342f8fc93dd7",
+      "public_product_data": [
+        {
+          "name": "Cotton Heritage Unisex Premium Hoodie",
+          "sku": "pro_380",
+          "catalog_offers": [
+            {
+              "name": "Cotton Heritage Unisex Premium Hoodie (Black)",
+              "url": "https://products.fourthwall.com/cotton-heritage-unisex-premium-hoodie-dtg?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 27.29,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 16,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Cotton Heritage Unisex Premium Hoodie (Navy Blazer)",
+              "url": "https://products.fourthwall.com/cotton-heritage-unisex-premium-hoodie-dtg?selectedColor=Navy+Blazer",
+              "priceCurrency": "USD",
+              "price": 27.29,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 16,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Cotton Heritage Unisex Premium Hoodie (Charcoal Heather)",
+              "url": "https://products.fourthwall.com/cotton-heritage-unisex-premium-hoodie-dtg?selectedColor=Charcoal+Heather",
+              "priceCurrency": "USD",
+              "price": 27.29,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 16,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
+      "profit_gate": {
+        "decision": "hold",
+        "missing": [
+          "price_cents",
+          "supplier_cost_cents",
+          "seller_shipping_cents",
+          "payment_fee_cents",
+          "return_reserve_cents",
+          "ad_cost_cents",
+          "other_cost_cents",
+          "cash_required_cents",
+          "quote_source",
+          "quote_expires_at",
+          "demand_source",
+          "fulfillment_source",
+          "media_rights_source"
+        ],
+        "profit_per_order_cents": null
+      },
+      "cost_screen": {
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_380",
+            "name": "Cotton Heritage Unisex Premium Hoodie",
+            "offer_name": "Cotton Heritage Unisex Premium Hoodie (Black)",
+            "catalog_base_floor_cents": 2729,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 3558,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 5527,
+              "2500": 6613,
+              "4000": 8242
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 16,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_380",
+            "name": "Cotton Heritage Unisex Premium Hoodie",
+            "offer_name": "Cotton Heritage Unisex Premium Hoodie (Navy Blazer)",
+            "catalog_base_floor_cents": 2729,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 3558,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 5527,
+              "2500": 6613,
+              "4000": 8242
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 16,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_380",
+            "name": "Cotton Heritage Unisex Premium Hoodie",
+            "offer_name": "Cotton Heritage Unisex Premium Hoodie (Charcoal Heather)",
+            "catalog_base_floor_cents": 2729,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 3558,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 5527,
+              "2500": 6613,
+              "4000": 8242
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 16,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -2213,47 +3445,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "Enhanced Matte Paper Poster",
-          "sku": "pro_15bc29bc8a324d449d",
-          "catalog_offers": [
-            {
-              "name": "Enhanced Matte Paper Poster (Printed)",
-              "url": "https://products.fourthwall.com/enhanced-matte-paper-poster-printed?selectedColor=Printed",
-              "priceCurrency": "USD",
-              "price": 5.5,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": [
-                {
-                  "shippingDestination": {
-                    "addressCountry": "US",
-                    "@type": "DefinedRegion"
-                  },
-                  "deliveryTime": {
-                    "transitTime": {
-                      "minValue": 7,
-                      "maxValue": 12,
-                      "unitCode": "d",
-                      "@type": "QuantitativeValue"
-                    },
-                    "@type": "ShippingDeliveryTime"
-                  },
-                  "shippingRate": {
-                    "value": 4.99,
-                    "currency": "USD",
-                    "@type": "MonetaryAmount"
-                  },
-                  "@type": "OfferShippingDetails"
-                }
-              ]
-            }
-          ],
-          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
-        }
-      ],
-      "page_sha256": "1d3e3912d3d4139ac2c7ffad8c96eaf080c1e6ce2c90db2047a78c8a373f2fe0",
-      "source_observed_at": "2026-12-17T18:22:05.156289+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2274,44 +3465,7 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "catalog_floor_only",
-        "offers": [
-          {
-            "sku": "pro_15bc29bc8a324d449d",
-            "name": "Enhanced Matte Paper Poster",
-            "offer_name": "Enhanced Matte Paper Poster (Printed)",
-            "catalog_base_floor_cents": 550,
-            "us_shipping_floor_cents": 499,
-            "landed_floor_cents": 1049,
-            "required_buyer_payment_for_contribution_cents": {
-              "1500": 2803,
-              "2500": 3889,
-              "4000": 5517
-            },
-            "transit_time": {
-              "transitTime": {
-                "minValue": 7,
-                "maxValue": 12,
-                "unitCode": "d",
-                "@type": "QuantitativeValue"
-              },
-              "@type": "ShippingDeliveryTime"
-            },
-            "availability": "https://schema.org/InStock"
-          }
-        ],
-        "assumptions": {
-          "us_card_rate": "0.029",
-          "fixed_fee_cents": 30,
-          "planning_reserve_rate": "0.05",
-          "ads_cents": 0
-        },
-        "limits": [
-          "Not an exact size, decoration or address quote",
-          "Required selling price has no validated conversion evidence",
-          "Taxes, fixed overhead and exceptional returns may change contribution"
-        ],
-        "eligible_for_checkout": false
+        "status": "missing_us_cost_or_shipping"
       }
     },
     {
@@ -2326,25 +3480,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "Foam Core Sign",
-          "sku": "pro_N8r9U-ybSkKV7XqZW1uBzg",
-          "catalog_offers": [
-            {
-              "name": "Foam Core Sign (Printed)",
-              "url": "https://products.fourthwall.com/foam-core-sign-printed?selectedColor=Printed",
-              "priceCurrency": "USD",
-              "price": 23.95,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
-        }
-      ],
-      "page_sha256": "1414949dd58c5b6de45bca9fbb9d5f6eb20255413032f347a60297bbf8e9d48c",
-      "source_observed_at": "2026-12-17T18:22:05.156289+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2380,107 +3515,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "Framed High-Quality Matte Poster",
-          "sku": "pro_kRSsoYjwSoyyTEmWko5o0A",
-          "catalog_offers": [
-            {
-              "name": "Framed High-Quality Matte Poster (Black)",
-              "url": "https://products.fourthwall.com/framed-high-quality-matte-poster-printed?selectedColor=Black",
-              "priceCurrency": "USD",
-              "price": 20.35,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": [
-                {
-                  "shippingDestination": {
-                    "addressCountry": "US",
-                    "@type": "DefinedRegion"
-                  },
-                  "deliveryTime": {
-                    "transitTime": {
-                      "minValue": 12,
-                      "maxValue": 14,
-                      "unitCode": "d",
-                      "@type": "QuantitativeValue"
-                    },
-                    "@type": "ShippingDeliveryTime"
-                  },
-                  "shippingRate": {
-                    "value": 10.89,
-                    "currency": "USD",
-                    "@type": "MonetaryAmount"
-                  },
-                  "@type": "OfferShippingDetails"
-                }
-              ]
-            },
-            {
-              "name": "Framed High-Quality Matte Poster (Red Oak)",
-              "url": "https://products.fourthwall.com/framed-high-quality-matte-poster-printed?selectedColor=Red+Oak",
-              "priceCurrency": "USD",
-              "price": 20.35,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": [
-                {
-                  "shippingDestination": {
-                    "addressCountry": "US",
-                    "@type": "DefinedRegion"
-                  },
-                  "deliveryTime": {
-                    "transitTime": {
-                      "minValue": 12,
-                      "maxValue": 14,
-                      "unitCode": "d",
-                      "@type": "QuantitativeValue"
-                    },
-                    "@type": "ShippingDeliveryTime"
-                  },
-                  "shippingRate": {
-                    "value": 10.89,
-                    "currency": "USD",
-                    "@type": "MonetaryAmount"
-                  },
-                  "@type": "OfferShippingDetails"
-                }
-              ]
-            },
-            {
-              "name": "Framed High-Quality Matte Poster (White)",
-              "url": "https://products.fourthwall.com/framed-high-quality-matte-poster-printed?selectedColor=White",
-              "priceCurrency": "USD",
-              "price": 20.35,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": [
-                {
-                  "shippingDestination": {
-                    "addressCountry": "US",
-                    "@type": "DefinedRegion"
-                  },
-                  "deliveryTime": {
-                    "transitTime": {
-                      "minValue": 12,
-                      "maxValue": 14,
-                      "unitCode": "d",
-                      "@type": "QuantitativeValue"
-                    },
-                    "@type": "ShippingDeliveryTime"
-                  },
-                  "shippingRate": {
-                    "value": 10.89,
-                    "currency": "USD",
-                    "@type": "MonetaryAmount"
-                  },
-                  "@type": "OfferShippingDetails"
-                }
-              ]
-            }
-          ],
-          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
-        }
-      ],
-      "page_sha256": "f6e99be8197419f75bbb9e3a8ee56861748a38bcfcc843c7e9cf28d064fa6587",
-      "source_observed_at": "2026-12-17T18:22:05.156289+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2501,90 +3535,7 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "catalog_floor_only",
-        "offers": [
-          {
-            "sku": "pro_kRSsoYjwSoyyTEmWko5o0A",
-            "name": "Framed High-Quality Matte Poster",
-            "offer_name": "Framed High-Quality Matte Poster (Black)",
-            "catalog_base_floor_cents": 2035,
-            "us_shipping_floor_cents": 1089,
-            "landed_floor_cents": 3124,
-            "required_buyer_payment_for_contribution_cents": {
-              "1500": 5056,
-              "2500": 6142,
-              "4000": 7770
-            },
-            "transit_time": {
-              "transitTime": {
-                "minValue": 12,
-                "maxValue": 14,
-                "unitCode": "d",
-                "@type": "QuantitativeValue"
-              },
-              "@type": "ShippingDeliveryTime"
-            },
-            "availability": "https://schema.org/InStock"
-          },
-          {
-            "sku": "pro_kRSsoYjwSoyyTEmWko5o0A",
-            "name": "Framed High-Quality Matte Poster",
-            "offer_name": "Framed High-Quality Matte Poster (Red Oak)",
-            "catalog_base_floor_cents": 2035,
-            "us_shipping_floor_cents": 1089,
-            "landed_floor_cents": 3124,
-            "required_buyer_payment_for_contribution_cents": {
-              "1500": 5056,
-              "2500": 6142,
-              "4000": 7770
-            },
-            "transit_time": {
-              "transitTime": {
-                "minValue": 12,
-                "maxValue": 14,
-                "unitCode": "d",
-                "@type": "QuantitativeValue"
-              },
-              "@type": "ShippingDeliveryTime"
-            },
-            "availability": "https://schema.org/InStock"
-          },
-          {
-            "sku": "pro_kRSsoYjwSoyyTEmWko5o0A",
-            "name": "Framed High-Quality Matte Poster",
-            "offer_name": "Framed High-Quality Matte Poster (White)",
-            "catalog_base_floor_cents": 2035,
-            "us_shipping_floor_cents": 1089,
-            "landed_floor_cents": 3124,
-            "required_buyer_payment_for_contribution_cents": {
-              "1500": 5056,
-              "2500": 6142,
-              "4000": 7770
-            },
-            "transit_time": {
-              "transitTime": {
-                "minValue": 12,
-                "maxValue": 14,
-                "unitCode": "d",
-                "@type": "QuantitativeValue"
-              },
-              "@type": "ShippingDeliveryTime"
-            },
-            "availability": "https://schema.org/InStock"
-          }
-        ],
-        "assumptions": {
-          "us_card_rate": "0.029",
-          "fixed_fee_cents": 30,
-          "planning_reserve_rate": "0.05",
-          "ads_cents": 0
-        },
-        "limits": [
-          "Not an exact size, decoration or address quote",
-          "Required selling price has no validated conversion evidence",
-          "Taxes, fixed overhead and exceptional returns may change contribution"
-        ],
-        "eligible_for_checkout": false
+        "status": "missing_us_cost_or_shipping"
       }
     },
     {
@@ -2669,25 +3620,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "Jigsaw Puzzle",
-          "sku": "pro_2O8NDLp6TFGBttqSHDpK2Q",
-          "catalog_offers": [
-            {
-              "name": "Jigsaw Puzzle (White)",
-              "url": "https://products.fourthwall.com/jigsaw-puzzle-sublimation?selectedColor=White",
-              "priceCurrency": "USD",
-              "price": 24.45,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
-        }
-      ],
-      "page_sha256": "3023a4d9759e83af9a5fa0a9b80118b77e70cb41c4137072c3a1827c6b3398a3",
-      "source_observed_at": "2026-12-17T18:22:05.156289+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2723,47 +3655,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "Kiss Cut Stickers",
-          "sku": "pro_358",
-          "catalog_offers": [
-            {
-              "name": "Kiss Cut Stickers (White)",
-              "url": "https://products.fourthwall.com/kiss-cut-stickers-1?selectedColor=White",
-              "priceCurrency": "USD",
-              "price": 2.29,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": [
-                {
-                  "shippingDestination": {
-                    "addressCountry": "US",
-                    "@type": "DefinedRegion"
-                  },
-                  "deliveryTime": {
-                    "transitTime": {
-                      "minValue": 8,
-                      "maxValue": 13,
-                      "unitCode": "d",
-                      "@type": "QuantitativeValue"
-                    },
-                    "@type": "ShippingDeliveryTime"
-                  },
-                  "shippingRate": {
-                    "value": 4.49,
-                    "currency": "USD",
-                    "@type": "MonetaryAmount"
-                  },
-                  "@type": "OfferShippingDetails"
-                }
-              ]
-            }
-          ],
-          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
-        }
-      ],
-      "page_sha256": "ff147e264265803e9f988d004fc5fb903aa17307e3499c43cc8d1aef0e148c7e",
-      "source_observed_at": "2026-12-17T18:22:05.156289+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2784,44 +3675,7 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "catalog_floor_only",
-        "offers": [
-          {
-            "sku": "pro_358",
-            "name": "Kiss Cut Stickers",
-            "offer_name": "Kiss Cut Stickers (White)",
-            "catalog_base_floor_cents": 229,
-            "us_shipping_floor_cents": 449,
-            "landed_floor_cents": 678,
-            "required_buyer_payment_for_contribution_cents": {
-              "1500": 2400,
-              "2500": 3486,
-              "4000": 5115
-            },
-            "transit_time": {
-              "transitTime": {
-                "minValue": 8,
-                "maxValue": 13,
-                "unitCode": "d",
-                "@type": "QuantitativeValue"
-              },
-              "@type": "ShippingDeliveryTime"
-            },
-            "availability": "https://schema.org/InStock"
-          }
-        ],
-        "assumptions": {
-          "us_card_rate": "0.029",
-          "fixed_fee_cents": 30,
-          "planning_reserve_rate": "0.05",
-          "ads_cents": 0
-        },
-        "limits": [
-          "Not an exact size, decoration or address quote",
-          "Required selling price has no validated conversion evidence",
-          "Taxes, fixed overhead and exceptional returns may change contribution"
-        ],
-        "eligible_for_checkout": false
+        "status": "missing_us_cost_or_shipping"
       }
     },
     {
@@ -2836,25 +3690,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "Knitted Cardigan Without Pocket",
-          "sku": "pro_jxzU4X9-SpuG6MnU0DDPIg",
-          "catalog_offers": [
-            {
-              "name": "Knitted Cardigan Without Pocket (Knitted)",
-              "url": "https://products.fourthwall.com/knitted-cardigan-without-pocket?selectedColor=Knitted",
-              "priceCurrency": "USD",
-              "price": 42,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
-        }
-      ],
-      "page_sha256": "f18cc63391748749a71f102042c4067c3933b308a5ee8f3807b706b2d5f71f7c",
-      "source_observed_at": "2026-12-17T18:22:05.156289+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2890,25 +3725,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "Knitted Unisex Plus Size Crewneck Sweater",
-          "sku": "pro_GeIZVqi6TjivHzrizM1KKQ",
-          "catalog_offers": [
-            {
-              "name": "Knitted Unisex Plus Size Crewneck Sweater (Knitted)",
-              "url": "https://products.fourthwall.com/knitted-unisex-plus-size-crewneck-sweater?selectedColor=Knitted",
-              "priceCurrency": "USD",
-              "price": 44,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
-        }
-      ],
-      "page_sha256": "295a3106090a554a9cbd198449cff179e7f4473d08ed8479b35da3026cf76224",
-      "source_observed_at": "2026-12-17T18:22:05.156289+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2944,25 +3760,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "public_product_data": [
-        {
-          "name": "Knitted Unisex Quarter Zip Sweater",
-          "sku": "pro_9IEPqxSWRWm_pCsJTuFTbQ",
-          "catalog_offers": [
-            {
-              "name": "Knitted Unisex Quarter Zip Sweater (Knitted)",
-              "url": "https://products.fourthwall.com/knitted-unisex-quarter-zip-sweater?selectedColor=Knitted",
-              "priceCurrency": "USD",
-              "price": 42,
-              "availability": "https://schema.org/InStock",
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
-        }
-      ],
-      "page_sha256": "e954b5f13fea44ebe400f6a271c23438b6e71cf7547b52c0f8ced144af4c9b8f",
-      "source_observed_at": "2026-12-17T18:22:05.156289+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7355,7 +8152,6 @@
       ],
       "page_sha256": "bad09966365990aa4fc762c8d03af6c3bd4d7fb3b56c80049bba1f7267e7a0e6",
       "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7405,7 +8201,6 @@
       ],
       "page_sha256": "27eba707519ef6701d9da478fd2581eec9a8cdba6531dc25996cacc46bc7cfb8",
       "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7455,7 +8250,6 @@
       ],
       "page_sha256": "9ce81286508070febad7916aa326db725536482c897201467530297f816c2db5",
       "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7505,7 +8299,6 @@
       ],
       "page_sha256": "22b74b8491ca9caaf1846965397df2cb119529f93c9060884c4e4ea86c41032c",
       "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7555,7 +8348,6 @@
       ],
       "page_sha256": "27f345c460a24a984f36ee0cf5f54c22522f99685fc53ca606ffae7c31880f14",
       "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7605,7 +8397,6 @@
       ],
       "page_sha256": "5cf5c44ea1ecd5296f5609a7a3e2cf7d687c473cc59068287a4aacf37eaa0549",
       "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7655,7 +8446,6 @@
       ],
       "page_sha256": "2b8b28fd017f3e1b4c0b15381e815688776a99d4c625b409d83ec23949585c73",
       "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7705,7 +8495,6 @@
       ],
       "page_sha256": "8979b0352e9b17fa14a324e179484476542657fe959e8472c1cb0134ec671c26",
       "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7753,8 +8542,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "9090d8ce6432a495a0ee55cc45cb80588cb4fd6e4741c2125623c3753bedd233",
-      "source_observed_at": "2026-12-18T06:28:54.945212+00:00",
+      "page_sha256": "900b2b0f3fbc716b49e6c86bf4147101937c52e1712f96f7a5f03985f1d3cd2d",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7802,8 +8592,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "82f80eb8e7f4060ae73f690f0516a0fb377774f20d7f315282b1310850ff5441",
-      "source_observed_at": "2026-12-18T06:28:54.945212+00:00",
+      "page_sha256": "dc5455424ae3292eb620ebbf104182b132d88b3b994f3269730bf1e12d253cc5",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7851,8 +8642,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "be10e92adb5387c9c72e46409e22533c164fa84ec3a963d0d30b57a3ea69f0f3",
-      "source_observed_at": "2026-12-18T06:28:54.945212+00:00",
+      "page_sha256": "2f323a382509eca758345e1c3fa66dbca700093062078212faacf4147b608f96",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7900,8 +8692,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "8f96fd4ac460ebb2acc3ae6d6d0ac248829afa3bf0b37102ec144c3d3d5318e8",
-      "source_observed_at": "2026-12-18T12:25:28.853796+00:00",
+      "page_sha256": "515fe00f37ccddc2f3643fe2e9734551ad561c0ec4fb43da480b7a378a56933f",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7949,8 +8742,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "593361cae6578020d4b22cd03d331a32a03c53339383f841bb81bc7b3c9e530d",
-      "source_observed_at": "2026-12-18T12:25:28.853796+00:00",
+      "page_sha256": "cd52b470f258002fa933d627a8880db186b8c41f1cd1b9ae6a06fe01dd3df7e8",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7998,8 +8792,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "8a5272e297244991f9c4889416ce31a461c39183107e6c32a5e7d71939880d75",
-      "source_observed_at": "2026-12-18T12:25:28.853796+00:00",
+      "page_sha256": "2b2f046727d1115215b102612a66367640a01d06ea3fb8ba9403cc6384547c24",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8047,8 +8842,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "4f1458e0b651000218e594ab55de584318373d16f75820c492c48752f847ca0f",
-      "source_observed_at": "2026-12-18T12:25:28.853796+00:00",
+      "page_sha256": "9d52ac29285ba7d2ca2d3faae9aae616be6e3626b366ce364c9403f0070eaeb3",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8096,8 +8892,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "5b8e87f83ab0abe56ef71e25b7e45778fdcf2626420d2397aaaac8374d7d8aee",
-      "source_observed_at": "2026-12-18T12:25:28.853796+00:00",
+      "page_sha256": "f2b8e97dcc34b785f1b4c14b874a8cca8eee03e912896fc2c9780efae79def15",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8271,19 +9068,24 @@
   ],
   "quote_priorities": [
     {
-      "url": "https://products.fourthwall.com/kiss-cut-stickers-1",
-      "required_buyer_payment_for_25_contribution_floor_cents": 3486,
-      "observed_at": "2026-12-17T18:22:05.156289+00:00"
-    },
-    {
-      "url": "https://products.fourthwall.com/enhanced-matte-paper-poster-printed",
-      "required_buyer_payment_for_25_contribution_floor_cents": 3889,
-      "observed_at": "2026-12-17T18:22:05.156289+00:00"
-    },
-    {
       "url": "https://products.fourthwall.com/white-glossy-mug-sublimation",
       "required_buyer_payment_for_25_contribution_floor_cents": 4122,
       "observed_at": "2026-12-19T06:27:06.358831+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/black-glossy-mug",
+      "required_buyer_payment_for_25_contribution_floor_cents": 4448,
+      "observed_at": "2026-12-19T18:22:13.644763+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/ceramic-mug-with-color-inside-1",
+      "required_buyer_payment_for_25_contribution_floor_cents": 4448,
+      "observed_at": "2026-12-19T18:22:13.644763+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/bella-canvas-unisex-supersoft-t-shirt-dtg",
+      "required_buyer_payment_for_25_contribution_floor_cents": 4491,
+      "observed_at": "2026-12-19T18:22:13.644763+00:00"
     },
     {
       "url": "https://products.fourthwall.com/all-over-print-basic-pillow-case",
@@ -8306,6 +9108,11 @@
       "observed_at": "2026-12-19T00:36:00.563067+00:00"
     },
     {
+      "url": "https://products.fourthwall.com/comfort-colors-garment-dyed-heavyweight-t-shirt-dtg",
+      "required_buyer_payment_for_25_contribution_floor_cents": 4893,
+      "observed_at": "2026-12-19T18:22:13.644763+00:00"
+    },
+    {
       "url": "https://products.fourthwall.com/yupoong-classic-dad-hat",
       "required_buyer_payment_for_25_contribution_floor_cents": 4958,
       "observed_at": "2026-12-19T06:27:06.358831+00:00"
@@ -8314,6 +9121,11 @@
       "url": "https://products.fourthwall.com/shaka-wear-unisex-active-t-shirt-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 4995,
       "observed_at": "2026-12-18T00:37:41.805363+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/cotton-heritage-mens-premium-heavyweight-tee-dtg",
+      "required_buyer_payment_for_25_contribution_floor_cents": 5045,
+      "observed_at": "2026-12-19T18:22:13.644763+00:00"
     },
     {
       "url": "https://products.fourthwall.com/otto-vintage-wash-dad-hat",
@@ -8341,11 +9153,6 @@
       "observed_at": "2026-12-19T12:23:48.144158+00:00"
     },
     {
-      "url": "https://products.fourthwall.com/framed-high-quality-matte-poster-printed",
-      "required_buyer_payment_for_25_contribution_floor_cents": 6142,
-      "observed_at": "2026-12-17T18:22:05.156289+00:00"
-    },
-    {
       "url": "https://products.fourthwall.com/tultex-unisex-classic-hoodie-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 6527,
       "observed_at": "2026-12-19T06:27:06.358831+00:00"
@@ -8354,6 +9161,16 @@
       "url": "https://products.fourthwall.com/all-over-print-mens-leggings",
       "required_buyer_payment_for_25_contribution_floor_cents": 6576,
       "observed_at": "2026-12-19T06:27:06.358831+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/cotton-heritage-unisex-premium-hoodie-dtfx",
+      "required_buyer_payment_for_25_contribution_floor_cents": 6613,
+      "observed_at": "2026-12-19T18:22:13.644763+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/cotton-heritage-unisex-premium-hoodie-dtg",
+      "required_buyer_payment_for_25_contribution_floor_cents": 6613,
+      "observed_at": "2026-12-19T18:22:13.644763+00:00"
     },
     {
       "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-sweatshirt-dtg",
