@@ -4,14 +4,14 @@
     "product_categories": "unrestricted",
     "available_spend_cents": 0
   },
-  "observed_at": "2026-12-19T06:27:06.358831+00:00",
-  "run_id": "50454347485",
+  "observed_at": "2026-12-19T12:23:48.144158+00:00",
+  "run_id": "50486933730",
   "mode": "live_public_research",
   "sources": [
     {
       "url": "https://royalcraftwood.com/collections/storage-organization",
       "status": "fetched",
-      "sha256": "66adb4232b7dcd94b524136e74a5cecf131cfddc583a59b08faed70bdc6859cf",
+      "sha256": "6e46675a4df17b16a88e3e9a882cdad30ecd0e856dbb172479f00aff209a6d3e",
       "product_urls": [
         "https://royalcraftwood.com/products/bamboo-bathroom-organizer",
         "https://royalcraftwood.com/products/bamboo-cheese-board-16x10",
@@ -61,13 +61,13 @@
     {
       "url": "https://trends.google.com/trending/rss?geo=US",
       "status": "fetched",
-      "sha256": "74422e28bd29884248c7050204e88cc01b82d6148f6c27f1124aecc69ee5f770",
+      "sha256": "990cc1bc7dd82651daa89fae9aee911dc27368dddd4b35397f096d31bf13f8ff",
       "product_urls": []
     },
     {
       "url": "https://products.fourthwall.com/",
       "status": "fetched",
-      "sha256": "a9e9a56a318054d66950aa44f8a1aa5b5f6b6cac816847af7a418901091c8cc3",
+      "sha256": "0229517c5fa1412f7cef497cddc322c4569d63f12a84e01a32d5f5efec367441",
       "product_urls": [
         "https://products.fourthwall.com/all-over-print-basic-pillow-case",
         "https://products.fourthwall.com/all-over-print-mens-leggings",
@@ -153,53 +153,53 @@
       ]
     }
   ],
-  "scan_cursor": 1228,
+  "scan_cursor": 1236,
   "market_attention_queries": [
     {
-      "query": "chris hemsworth",
-      "published": "Fri, 18 Dec 2026 22:10:00 -0800"
+      "query": "sevilla - racing de santander",
+      "published": "Sat, 19 Dec 2026 04:10:00 -0800"
     },
     {
-      "query": "battleworld marvel",
-      "published": "Fri, 18 Dec 2026 22:10:00 -0800"
+      "query": "kate middleton",
+      "published": "Sat, 19 Dec 2026 04:10:00 -0800"
     },
     {
-      "query": "tom hiddleston",
-      "published": "Fri, 18 Dec 2026 22:00:00 -0800"
+      "query": "delcy rodr\u00edguez",
+      "published": "Sat, 19 Dec 2026 04:10:00 -0800"
     },
     {
-      "query": "trevor bauer",
-      "published": "Fri, 18 Dec 2026 22:00:00 -0800"
+      "query": "birmingham vs west ham",
+      "published": "Sat, 19 Dec 2026 04:00:00 -0800"
     },
     {
-      "query": "smiths",
-      "published": "Fri, 18 Dec 2026 21:50:00 -0800"
+      "query": "charlotte weather",
+      "published": "Sat, 19 Dec 2026 04:00:00 -0800"
     },
     {
-      "query": "owen wilson",
-      "published": "Fri, 18 Dec 2026 21:50:00 -0800"
+      "query": "was there a rocket launch this morning",
+      "published": "Sat, 19 Dec 2026 03:50:00 -0800"
     },
     {
-      "query": "hayley atwell",
-      "published": "Fri, 18 Dec 2026 21:50:00 -0800"
+      "query": "common",
+      "published": "Sat, 19 Dec 2026 03:50:00 -0800"
     },
     {
-      "query": "ms marvel",
-      "published": "Fri, 18 Dec 2026 21:50:00 -0800"
+      "query": "andrew garfield",
+      "published": "Sat, 19 Dec 2026 03:50:00 -0800"
     },
     {
-      "query": "doomsday budget",
-      "published": "Fri, 18 Dec 2026 21:50:00 -0800"
+      "query": "people magazine",
+      "published": "Sat, 19 Dec 2026 03:50:00 -0800"
     },
     {
-      "query": "snoqualmie pass weather",
-      "published": "Fri, 18 Dec 2026 21:50:00 -0800"
+      "query": "england vs south africa",
+      "published": "Sat, 19 Dec 2026 03:30:00 -0800"
     }
   ],
   "market_references": [
     {
       "url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-      "observed_at": "2026-12-19T06:27:06.358831+00:00",
+      "observed_at": "2026-12-19T12:23:48.144158+00:00",
       "page_status": "fetched",
       "products": [
         {
@@ -285,7 +285,6 @@
       ],
       "page_sha256": "38a1d2024aab3a1e8326956c4244485e86579365f2844b9eed33093cd526ae50",
       "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -399,7 +398,6 @@
       ],
       "page_sha256": "84d185411617849ded0d0f50095b08b29f769f912a119dbbd3a9fe40d8d54804",
       "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -513,7 +511,6 @@
       ],
       "page_sha256": "60245c8d034774927df20107ae720e22ed5cf3f54d06af36a873c869fe98eccb",
       "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -627,7 +624,6 @@
       ],
       "page_sha256": "17724bf5341acb78c775a2a30ee4645efd7b50a51f85a88498138efb9e5d3cb7",
       "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -719,7 +715,7 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 7,
+                      "minValue": 10,
                       "maxValue": 12,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
@@ -739,8 +735,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "ec947f8ad2a531a5b8ae49e2ecb2ada85d9d3bb077025ebfbe40c774e5a1d6c6",
-      "source_observed_at": "2026-12-18T18:24:16.734392+00:00",
+      "page_sha256": "4d52a1afaa662cdcb9e04ab27b71ce3d5951448f7a7e3eca7263ff85274c86d6",
+      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -777,7 +774,7 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 7,
+                "minValue": 10,
                 "maxValue": 12,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
@@ -833,7 +830,7 @@
                   "deliveryTime": {
                     "transitTime": {
                       "minValue": 11,
-                      "maxValue": 13,
+                      "maxValue": 12,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -863,7 +860,7 @@
                   "deliveryTime": {
                     "transitTime": {
                       "minValue": 11,
-                      "maxValue": 13,
+                      "maxValue": 12,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -893,7 +890,7 @@
                   "deliveryTime": {
                     "transitTime": {
                       "minValue": 11,
-                      "maxValue": 13,
+                      "maxValue": 12,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -912,8 +909,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "8934c41b3839dd882f1d2e4a07200f3d7c387f3e342595235acd9c52ceeddfe9",
-      "source_observed_at": "2026-12-18T18:24:16.734392+00:00",
+      "page_sha256": "b3abf3eeb5dd8e75e64a94cdd94618bffcc3fc49c4a5062621d1f794365abbbf",
+      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -951,7 +949,7 @@
             "transit_time": {
               "transitTime": {
                 "minValue": 11,
-                "maxValue": 13,
+                "maxValue": 12,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -974,7 +972,7 @@
             "transit_time": {
               "transitTime": {
                 "minValue": 11,
-                "maxValue": 13,
+                "maxValue": 12,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -997,7 +995,7 @@
             "transit_time": {
               "transitTime": {
                 "minValue": 11,
-                "maxValue": 13,
+                "maxValue": 12,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -1057,8 +1055,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "21559a94981591ac4ef31f4dd29f794471c902a8629e0e2340d4feb8ceb33821",
-      "source_observed_at": "2026-12-18T18:24:16.734392+00:00",
+      "page_sha256": "831a271c8b1261363aaf30e635b934665b82632eb67b756619be29132d972f1c",
+      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1127,8 +1126,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "54b337c4d8d48688f557ebb7131992a764656ac40a758325e7d48593ef5c676d",
-      "source_observed_at": "2026-12-18T18:24:16.734392+00:00",
+      "page_sha256": "26eddfcdaec0dcf39496ecec60a35c0c3bac3f88dd9932c0e7160452f2919321",
+      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1197,8 +1197,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "03b3c4b6bf126a88d4124bbc1bbe428ffe77d5e801b5b1c8f48f6569aa3db1bd",
-      "source_observed_at": "2026-12-18T18:24:16.734392+00:00",
+      "page_sha256": "7dbc60e43b547a574d5b35c7b32285c79d79dd9dd1a1e95b6e286564e19507b4",
+      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1234,6 +1235,108 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
+      "page_sha256": "c065208b9e3b20e1ac90a88b2bf2fde3c529180197e0d7728a10dde71e63fc52",
+      "public_product_data": [
+        {
+          "name": "AS Colour Premium Oversized Faded T-Shirt",
+          "sku": "pro_jdRtdbSURmauaeahssYxeQ",
+          "catalog_offers": [
+            {
+              "name": "AS Colour Premium Oversized Faded T-Shirt (Faded Black)",
+              "url": "https://products.fourthwall.com/as-colour-premium-oversized-faded-t-shirt-dtfx?selectedColor=Faded+Black",
+              "priceCurrency": "USD",
+              "price": 24.17,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "AS Colour Premium Oversized Faded T-Shirt (Faded Coal)",
+              "url": "https://products.fourthwall.com/as-colour-premium-oversized-faded-t-shirt-dtfx?selectedColor=Faded+Coal",
+              "priceCurrency": "USD",
+              "price": 24.17,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "AS Colour Premium Oversized Faded T-Shirt (Faded Indigo)",
+              "url": "https://products.fourthwall.com/as-colour-premium-oversized-faded-t-shirt-dtfx?selectedColor=Faded+Indigo",
+              "priceCurrency": "USD",
+              "price": 24.17,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 11,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1254,7 +1357,90 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_jdRtdbSURmauaeahssYxeQ",
+            "name": "AS Colour Premium Oversized Faded T-Shirt",
+            "offer_name": "AS Colour Premium Oversized Faded T-Shirt (Faded Black)",
+            "catalog_base_floor_cents": 2417,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 2846,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 4754,
+              "2500": 5840,
+              "4000": 7468
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_jdRtdbSURmauaeahssYxeQ",
+            "name": "AS Colour Premium Oversized Faded T-Shirt",
+            "offer_name": "AS Colour Premium Oversized Faded T-Shirt (Faded Coal)",
+            "catalog_base_floor_cents": 2417,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 2846,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 4754,
+              "2500": 5840,
+              "4000": 7468
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_jdRtdbSURmauaeahssYxeQ",
+            "name": "AS Colour Premium Oversized Faded T-Shirt",
+            "offer_name": "AS Colour Premium Oversized Faded T-Shirt (Faded Indigo)",
+            "catalog_base_floor_cents": 2417,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 2846,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 4754,
+              "2500": 5840,
+              "4000": 7468
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 11,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -1288,8 +1474,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 12,
-                      "maxValue": 14,
+                      "minValue": 11,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -1318,8 +1504,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 12,
-                      "maxValue": 14,
+                      "minValue": 11,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -1348,8 +1534,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 12,
-                      "maxValue": 14,
+                      "minValue": 11,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -1368,8 +1554,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "3f3afa2d00b41da419753874949c1f7d3cffd7f54b4231394c38ec6c0aee75a3",
-      "source_observed_at": "2026-12-18T18:24:16.734392+00:00",
+      "page_sha256": "c9ce855ef1616bd5e59ce0d3c704b317a6f1a9d3ac3702b0ac4764d17274705e",
+      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1406,8 +1593,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 12,
-                "maxValue": 14,
+                "minValue": 11,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -1429,8 +1616,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 12,
-                "maxValue": 14,
+                "minValue": 11,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -1452,8 +1639,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 12,
-                "maxValue": 14,
+                "minValue": 11,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -1488,6 +1675,108 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
+      "page_sha256": "f84b7277e87d36f51989cf431114ab41037a88d81b89ce55e108bf16a698553f",
+      "public_product_data": [
+        {
+          "name": "AS Colour Unisex Premium Relaxed Hoodie",
+          "sku": "pro_aFuN8XE0Q4WKIhqY1-KbxA",
+          "catalog_offers": [
+            {
+              "name": "AS Colour Unisex Premium Relaxed Hoodie (Black)",
+              "url": "https://products.fourthwall.com/as-colour-unisex-premium-relaxed-hoodie-dtfx?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 38.46,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 9,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "AS Colour Unisex Premium Relaxed Hoodie (Pine Green)",
+              "url": "https://products.fourthwall.com/as-colour-unisex-premium-relaxed-hoodie-dtfx?selectedColor=Pine+Green",
+              "priceCurrency": "USD",
+              "price": 38.46,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 9,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "AS Colour Unisex Premium Relaxed Hoodie (Cobalt)",
+              "url": "https://products.fourthwall.com/as-colour-unisex-premium-relaxed-hoodie-dtfx?selectedColor=Cobalt",
+              "priceCurrency": "USD",
+              "price": 38.46,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 9,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 8.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1508,7 +1797,90 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_aFuN8XE0Q4WKIhqY1-KbxA",
+            "name": "AS Colour Unisex Premium Relaxed Hoodie",
+            "offer_name": "AS Colour Unisex Premium Relaxed Hoodie (Black)",
+            "catalog_base_floor_cents": 3846,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 4675,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 6740,
+              "2500": 7826,
+              "4000": 9454
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 9,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_aFuN8XE0Q4WKIhqY1-KbxA",
+            "name": "AS Colour Unisex Premium Relaxed Hoodie",
+            "offer_name": "AS Colour Unisex Premium Relaxed Hoodie (Pine Green)",
+            "catalog_base_floor_cents": 3846,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 4675,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 6740,
+              "2500": 7826,
+              "4000": 9454
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 9,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_aFuN8XE0Q4WKIhqY1-KbxA",
+            "name": "AS Colour Unisex Premium Relaxed Hoodie",
+            "offer_name": "AS Colour Unisex Premium Relaxed Hoodie (Cobalt)",
+            "catalog_base_floor_cents": 3846,
+            "us_shipping_floor_cents": 829,
+            "landed_floor_cents": 4675,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 6740,
+              "2500": 7826,
+              "4000": 9454
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 9,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -5124,7 +5496,6 @@
       ],
       "page_sha256": "6e062041a8ce34339157351e066b1e30e3f3f88364cc175909d0ec1e54433c70",
       "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5284,7 +5655,6 @@
       ],
       "page_sha256": "6b81597e80ae2cf06fbe7f181ad0751a4d38df9053a702b5341bb671146d9bf7",
       "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5458,7 +5828,6 @@
       ],
       "page_sha256": "581d3ff9f000f9cc641356b0b1105b3b1405a90bd38d44378b0567c5cc337412",
       "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5678,7 +6047,6 @@
       ],
       "page_sha256": "660a0117583b4e07ba69b6393fbc422d52a6f824af2d6426242720adafad0635",
       "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6595,7 +6963,6 @@
       ],
       "page_sha256": "4a9a12426a567857668e759eedbe9a8c485deb6615d87b7ff19e3901a937bbd3",
       "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6645,7 +7012,6 @@
       ],
       "page_sha256": "2d346bb10235b0b47aefb7ea2f22fe0a98b46fb0a3aabf45259804fdae12efd4",
       "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6695,7 +7061,6 @@
       ],
       "page_sha256": "4fdc056d148f16d89e98d1881e81c0500f25a44d7e1644fcb4020dfb0cdb826b",
       "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6745,7 +7110,6 @@
       ],
       "page_sha256": "87e578ebb5ac9644c309d5d13c1ccb09d294a6dff6bd4786b1e2ed25863bdf92",
       "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6795,7 +7159,6 @@
       ],
       "page_sha256": "14e17edb09851f6b01e177c1f0c1a374e13aa9d1ddef4109cb5f750fa1d4bfd1",
       "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6845,7 +7208,6 @@
       ],
       "page_sha256": "7f0550e31b635579fe575e3753c0e3d7b65200717e0d988ffee328c0052f9181",
       "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6895,7 +7257,6 @@
       ],
       "page_sha256": "9646e617f8dc64101c8d077120e68fb70a86ef807ac6d0cf21464040f373d0f1",
       "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6945,7 +7306,6 @@
       ],
       "page_sha256": "1c9d4d08ae0c1c52549fb2fd8a9cc6dcc3ed1a98e2a0823923a9a7734be5bf0d",
       "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -6993,8 +7353,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "b9ea2bda4cbb348831a36aaf63af43e0d47884f51fb1a52673c9e5bce7d72e6f",
-      "source_observed_at": "2026-12-18T00:37:41.805363+00:00",
+      "page_sha256": "bad09966365990aa4fc762c8d03af6c3bd4d7fb3b56c80049bba1f7267e7a0e6",
+      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7042,8 +7403,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "b518647b8f4f5e6ade52810749e0038376cf59ac8bd04c4c8a7ca75886ecf2cc",
-      "source_observed_at": "2026-12-18T00:37:41.805363+00:00",
+      "page_sha256": "27eba707519ef6701d9da478fd2581eec9a8cdba6531dc25996cacc46bc7cfb8",
+      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7091,8 +7453,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "456920d6a22022f7896f105209e43ec0dd52e414c49a0f32e84323c0881cc788",
-      "source_observed_at": "2026-12-18T00:37:41.805363+00:00",
+      "page_sha256": "9ce81286508070febad7916aa326db725536482c897201467530297f816c2db5",
+      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7140,8 +7503,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "874b7ad55ffef618542b2a0af18fe87d5c38386410c7aa0e5bedf6b1875075e9",
-      "source_observed_at": "2026-12-18T06:28:54.945212+00:00",
+      "page_sha256": "22b74b8491ca9caaf1846965397df2cb119529f93c9060884c4e4ea86c41032c",
+      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7189,8 +7553,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "ff6ec6cdfcf2a8d1d2ee49ae710c20b75f2688164199d3bc76805787b8461f4e",
-      "source_observed_at": "2026-12-18T06:28:54.945212+00:00",
+      "page_sha256": "27f345c460a24a984f36ee0cf5f54c22522f99685fc53ca606ffae7c31880f14",
+      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7238,8 +7603,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "da271688d0f7188892ad82f060f96f356cccb01c16c06f96abf445f62434aa76",
-      "source_observed_at": "2026-12-18T06:28:54.945212+00:00",
+      "page_sha256": "5cf5c44ea1ecd5296f5609a7a3e2cf7d687c473cc59068287a4aacf37eaa0549",
+      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7287,8 +7653,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "7ca9699b562f114c26e3d70da60d78d3362ac4ac07ed6a3979f5bf66635e979c",
-      "source_observed_at": "2026-12-18T06:28:54.945212+00:00",
+      "page_sha256": "2b8b28fd017f3e1b4c0b15381e815688776a99d4c625b409d83ec23949585c73",
+      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7336,8 +7703,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "41809b0258ad746e990fdf63a3680241b2173ddbefb4065228c95c6538861a7a",
-      "source_observed_at": "2026-12-18T06:28:54.945212+00:00",
+      "page_sha256": "8979b0352e9b17fa14a324e179484476542657fe959e8472c1cb0134ec671c26",
+      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7960,12 +8328,17 @@
     {
       "url": "https://products.fourthwall.com/as-colour-frame-cap-dtfx",
       "required_buyer_payment_for_25_contribution_floor_cents": 5530,
-      "observed_at": "2026-12-18T18:24:16.734392+00:00"
+      "observed_at": "2026-12-19T12:23:48.144158+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/as-colour-premium-oversized-faded-t-shirt-dtfx",
+      "required_buyer_payment_for_25_contribution_floor_cents": 5840,
+      "observed_at": "2026-12-19T12:23:48.144158+00:00"
     },
     {
       "url": "https://products.fourthwall.com/as-colour-unisex-premium-heavyweight-long-sleeve-shirt-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 5964,
-      "observed_at": "2026-12-18T18:24:16.734392+00:00"
+      "observed_at": "2026-12-19T12:23:48.144158+00:00"
     },
     {
       "url": "https://products.fourthwall.com/framed-high-quality-matte-poster-printed",
@@ -8003,6 +8376,11 @@
       "observed_at": "2026-12-19T00:36:00.563067+00:00"
     },
     {
+      "url": "https://products.fourthwall.com/as-colour-unisex-premium-relaxed-hoodie-dtfx",
+      "required_buyer_payment_for_25_contribution_floor_cents": 7826,
+      "observed_at": "2026-12-19T12:23:48.144158+00:00"
+    },
+    {
       "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-side-pocket-hoodie-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 7884,
       "observed_at": "2026-12-19T00:36:00.563067+00:00"
@@ -8015,7 +8393,7 @@
     {
       "url": "https://products.fourthwall.com/all-over-print-unisex-cotton-hoodie-sublimation",
       "required_buyer_payment_for_25_contribution_floor_cents": 8589,
-      "observed_at": "2026-12-18T18:24:16.734392+00:00"
+      "observed_at": "2026-12-19T12:23:48.144158+00:00"
     }
   ],
   "quote_priority_caveat": "Research cost thresholds only. Fixed $25 per-order contribution is a planning case, not a product selection target. Market price, achievable order volume, cash and demand must be evaluated together.",
