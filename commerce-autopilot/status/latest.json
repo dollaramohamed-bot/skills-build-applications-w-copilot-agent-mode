@@ -4,14 +4,14 @@
     "product_categories": "unrestricted",
     "available_spend_cents": 0
   },
-  "observed_at": "2026-12-19T18:22:13.644763+00:00",
-  "run_id": "50523019308",
+  "observed_at": "2026-12-20T00:37:30.297728+00:00",
+  "run_id": "50560303407",
   "mode": "live_public_research",
   "sources": [
     {
       "url": "https://royalcraftwood.com/collections/storage-organization",
       "status": "fetched",
-      "sha256": "1a59c028f461c35e608897bff49698bb35b88c6268e58854d69d7e9ff6605241",
+      "sha256": "a98b15977ca7ad22cb212abd4a9892753b659864e81f3e54b774844bfa7d2f37",
       "product_urls": [
         "https://royalcraftwood.com/products/bamboo-bathroom-organizer",
         "https://royalcraftwood.com/products/bamboo-cheese-board-16x10",
@@ -61,13 +61,13 @@
     {
       "url": "https://trends.google.com/trending/rss?geo=US",
       "status": "fetched",
-      "sha256": "be29a948364977c8a50e54d2d764e71392c3688cc7a9ba9b1574bbbfb22fcf71",
+      "sha256": "f2d6a3c99d9ba921be77f38e5bee42ac1c2e8887c5ebc3e11070bf6ce0c711e3",
       "product_urls": []
     },
     {
       "url": "https://products.fourthwall.com/",
       "status": "fetched",
-      "sha256": "0472f7ef70d7c1852a2d60153e9516ab2ae14709dec8909d38c4407c758983ad",
+      "sha256": "9947a32309f6eda9419e43f66bdd661deb445ee67cc99f5751203628013298b1",
       "product_urls": [
         "https://products.fourthwall.com/all-over-print-basic-pillow-case",
         "https://products.fourthwall.com/all-over-print-mens-leggings",
@@ -125,7 +125,7 @@
     {
       "url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
       "status": "fetched",
-      "sha256": "11b03414f21e047bf3ca623f546fb7058c45465b93f285c9999a3a9f1c40b457",
+      "sha256": "907d68e7def03eb0a0d01a92d1d2d204a7a279997a2dd869cd38925554259c5e",
       "product_urls": [
         "https://deverror101-shop.fourthwall.com/en-aud/products/black-glossy-mug",
         "https://deverror101-shop.fourthwall.com/en-brl/products/black-glossy-mug",
@@ -153,53 +153,53 @@
       ]
     }
   ],
-  "scan_cursor": 1244,
+  "scan_cursor": 1252,
   "market_attention_queries": [
     {
-      "query": "south carolina vs maryland",
-      "published": "Sat, 19 Dec 2026 10:00:00 -0800"
+      "query": "zach charbonnet",
+      "published": "Sat, 19 Dec 2026 16:20:00 -0800"
     },
     {
-      "query": "montana tech football",
-      "published": "Sat, 19 Dec 2026 09:50:00 -0800"
+      "query": "byron murphy",
+      "published": "Sat, 19 Dec 2026 16:20:00 -0800"
     },
     {
-      "query": "virgil van dijk",
-      "published": "Sat, 19 Dec 2026 09:50:00 -0800"
+      "query": "christmas storm forecast",
+      "published": "Sat, 19 Dec 2026 16:20:00 -0800"
     },
     {
-      "query": "christian pulisic",
-      "published": "Sat, 19 Dec 2026 09:50:00 -0800"
+      "query": "steve sarkisian wife",
+      "published": "Sat, 19 Dec 2026 16:20:00 -0800"
     },
     {
-      "query": "flames vs panthers",
-      "published": "Sat, 19 Dec 2026 09:40:00 -0800"
+      "query": "martin short",
+      "published": "Sat, 19 Dec 2026 16:20:00 -0800"
     },
     {
-      "query": "taylor sheridan new streaming show",
-      "published": "Sat, 19 Dec 2026 09:40:00 -0800"
+      "query": "the walking dead",
+      "published": "Sat, 19 Dec 2026 16:20:00 -0800"
     },
     {
-      "query": "wsl",
-      "published": "Sat, 19 Dec 2026 09:40:00 -0800"
+      "query": "bulls vs mavericks",
+      "published": "Sat, 19 Dec 2026 16:10:00 -0800"
     },
     {
-      "query": "ferris state football game today",
-      "published": "Sat, 19 Dec 2026 09:40:00 -0800"
+      "query": "nc state vs ole miss",
+      "published": "Sat, 19 Dec 2026 16:10:00 -0800"
     },
     {
-      "query": "l.j. phillips jr.",
-      "published": "Sat, 19 Dec 2026 09:30:00 -0800"
+      "query": "devonta smith injury",
+      "published": "Sat, 19 Dec 2026 16:10:00 -0800"
     },
     {
-      "query": "lj phillips",
-      "published": "Sat, 19 Dec 2026 09:30:00 -0800"
+      "query": "sfa vs montana state",
+      "published": "Sat, 19 Dec 2026 16:00:00 -0800"
     }
   ],
   "market_references": [
     {
       "url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-      "observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "observed_at": "2026-12-20T00:37:30.297728+00:00",
       "page_status": "fetched",
       "products": [
         {
@@ -1887,9 +1887,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
-      "page_sha256": "f902a1cd4286bd8ef779e3f52b94ae804f435b4440bf2fbc4cb1a7c4875597e3",
       "public_product_data": [
         {
           "name": "Bella+Canvas Unisex Supersoft T-Shirt",
@@ -1989,6 +1986,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "f902a1cd4286bd8ef779e3f52b94ae804f435b4440bf2fbc4cb1a7c4875597e3",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2107,9 +2106,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
-      "page_sha256": "92cf374397d650786add71589e8177f4e0611aec04dcb114d4d634502bb982d0",
       "public_product_data": [
         {
           "name": "Black Glossy Mug",
@@ -2149,6 +2145,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "92cf374397d650786add71589e8177f4e0611aec04dcb114d4d634502bb982d0",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2211,7 +2209,7 @@
       "market_price_comparison": {
         "status": "posted_price_comparison_only",
         "reference_url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-        "observed_at": "2026-12-19T18:22:13.644763+00:00",
+        "observed_at": "2026-12-20T00:37:30.297728+00:00",
         "reference_minimum_price_cents": 1400,
         "contribution_ceiling_if_buyer_pays_shipping_cents": 364,
         "contribution_ceiling_if_seller_pays_shipping_cents": -305,
@@ -2239,9 +2237,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
-      "page_sha256": "e9c384d7f86d2d4aacd17371e48b1509852959d10c08a56fea34f614b482ba73",
       "public_product_data": [
         {
           "name": "Ceramic Mug with Color Inside",
@@ -2341,6 +2336,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "e9c384d7f86d2d4aacd17371e48b1509852959d10c08a56fea34f614b482ba73",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2459,9 +2456,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
-      "page_sha256": "0e82d1ee8167643956c5c52d1ae56e1f8776f87001f548d11e2fc0167cb221ed",
       "public_product_data": [
         {
           "name": "Comfort Colors Garment-Dyed Heavyweight T-Shirt",
@@ -2561,6 +2555,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "0e82d1ee8167643956c5c52d1ae56e1f8776f87001f548d11e2fc0167cb221ed",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2679,9 +2675,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
-      "page_sha256": "797d45ca3c08bb4cca7d94a7d771e14d478ec99c2e054c5be845c842b3e31990",
       "public_product_data": [
         {
           "name": "Corzo Copper Vacuum Insulated Cup",
@@ -2715,6 +2708,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "797d45ca3c08bb4cca7d94a7d771e14d478ec99c2e054c5be845c842b3e31990",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2750,9 +2745,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
-      "page_sha256": "0684ac63e4dda67442f460ff440a28ca5e816ddeede94ba4748dbf8df19c18e7",
       "public_product_data": [
         {
           "name": "Cotton Heritage Men's Premium Heavyweight Tee",
@@ -2852,6 +2844,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "0684ac63e4dda67442f460ff440a28ca5e816ddeede94ba4748dbf8df19c18e7",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2970,9 +2964,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
-      "page_sha256": "b70cd1077989a25bd74a32c826e07302233b3e14e8df86621edb3603aea695e3",
       "public_product_data": [
         {
           "name": "Cotton Heritage Unisex Premium Hoodie",
@@ -3072,6 +3063,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "b70cd1077989a25bd74a32c826e07302233b3e14e8df86621edb3603aea695e3",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3190,9 +3183,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
-      "page_sha256": "cd74d2defafb2889958a1b845cdc998a4d9d30b17f4c94ee783c342f8fc93dd7",
       "public_product_data": [
         {
           "name": "Cotton Heritage Unisex Premium Hoodie",
@@ -3292,6 +3282,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "cd74d2defafb2889958a1b845cdc998a4d9d30b17f4c94ee783c342f8fc93dd7",
+      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3410,6 +3402,26 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_sha256": "26d7f900dc41b00345b8c60f0cfefd83f7226192f0b20dc65d6547daaa37229d",
+      "public_product_data": [
+        {
+          "name": "Custom Plushie",
+          "sku": "pro_QDz2n1iQRraZYS6P5YnN_Q",
+          "catalog_offers": [
+            {
+              "name": "Custom Plushie (White)",
+              "url": "https://products.fourthwall.com/custom-plushie?selectedColor=White",
+              "priceCurrency": "USD",
+              "price": 12.99,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3445,6 +3457,48 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_sha256": "ae29b40a4be2bb2abdd682d5db9d73cfbdcb08821eaa5353b9c8585fc3f708f6",
+      "public_product_data": [
+        {
+          "name": "Enhanced Matte Paper Poster",
+          "sku": "pro_15bc29bc8a324d449d",
+          "catalog_offers": [
+            {
+              "name": "Enhanced Matte Paper Poster (Printed)",
+              "url": "https://products.fourthwall.com/enhanced-matte-paper-poster-printed?selectedColor=Printed",
+              "priceCurrency": "USD",
+              "price": 5.5,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 8,
+                      "maxValue": 11,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.99,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3465,7 +3519,44 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_15bc29bc8a324d449d",
+            "name": "Enhanced Matte Paper Poster",
+            "offer_name": "Enhanced Matte Paper Poster (Printed)",
+            "catalog_base_floor_cents": 550,
+            "us_shipping_floor_cents": 499,
+            "landed_floor_cents": 1049,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 2803,
+              "2500": 3889,
+              "4000": 5517
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 8,
+                "maxValue": 11,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -3479,6 +3570,26 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_sha256": "474ba1beaf87d2ba0861d13417aeb1d423f7cab6c70fd7ba7c75f8840be161ad",
+      "public_product_data": [
+        {
+          "name": "Foam Core Sign",
+          "sku": "pro_N8r9U-ybSkKV7XqZW1uBzg",
+          "catalog_offers": [
+            {
+              "name": "Foam Core Sign (Printed)",
+              "url": "https://products.fourthwall.com/foam-core-sign-printed?selectedColor=Printed",
+              "priceCurrency": "USD",
+              "price": 23.95,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -3515,40 +3626,107 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
-      }
-    },
-    {
-      "url": "https://products.fourthwall.com/gildan-heavyweight-t-shirt-dtfx-1",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_sha256": "decd2e1bf69148cc2f1441522c6a93b57a38e9e2cefd3d464e29a0ccf7e81614",
+      "public_product_data": [
+        {
+          "name": "Framed High-Quality Matte Poster",
+          "sku": "pro_kRSsoYjwSoyyTEmWko5o0A",
+          "catalog_offers": [
+            {
+              "name": "Framed High-Quality Matte Poster (Black)",
+              "url": "https://products.fourthwall.com/framed-high-quality-matte-poster-printed?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 20.35,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 10.89,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Framed High-Quality Matte Poster (Red Oak)",
+              "url": "https://products.fourthwall.com/framed-high-quality-matte-poster-printed?selectedColor=Red+Oak",
+              "priceCurrency": "USD",
+              "price": 20.35,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 10.89,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Framed High-Quality Matte Poster (White)",
+              "url": "https://products.fourthwall.com/framed-high-quality-matte-poster-printed?selectedColor=White",
+              "priceCurrency": "USD",
+              "price": 20.35,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 10.89,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -3570,7 +3748,310 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_kRSsoYjwSoyyTEmWko5o0A",
+            "name": "Framed High-Quality Matte Poster",
+            "offer_name": "Framed High-Quality Matte Poster (Black)",
+            "catalog_base_floor_cents": 2035,
+            "us_shipping_floor_cents": 1089,
+            "landed_floor_cents": 3124,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 5056,
+              "2500": 6142,
+              "4000": 7770
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_kRSsoYjwSoyyTEmWko5o0A",
+            "name": "Framed High-Quality Matte Poster",
+            "offer_name": "Framed High-Quality Matte Poster (Red Oak)",
+            "catalog_base_floor_cents": 2035,
+            "us_shipping_floor_cents": 1089,
+            "landed_floor_cents": 3124,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 5056,
+              "2500": 6142,
+              "4000": 7770
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_kRSsoYjwSoyyTEmWko5o0A",
+            "name": "Framed High-Quality Matte Poster",
+            "offer_name": "Framed High-Quality Matte Poster (White)",
+            "catalog_base_floor_cents": 2035,
+            "us_shipping_floor_cents": 1089,
+            "landed_floor_cents": 3124,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 5056,
+              "2500": 6142,
+              "4000": 7770
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
+      }
+    },
+    {
+      "url": "https://products.fourthwall.com/gildan-heavyweight-t-shirt-dtfx-1",
+      "decision": "hold",
+      "missing": [
+        "exact SKU quote",
+        "US inventory",
+        "delivery commitment",
+        "returns terms",
+        "authorized media",
+        "purchase-intent evidence",
+        "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_sha256": "c0e062818156c12f262e3bca28ec8065d4709ee56c2ba9fe302df6eb3b779b00",
+      "public_product_data": [
+        {
+          "name": "Gildan Heavyweight T-Shirt",
+          "sku": "pro_BedPJwZhRvaLnG0x2kfVzA",
+          "catalog_offers": [
+            {
+              "name": "Gildan Heavyweight T-Shirt (Black)",
+              "url": "https://products.fourthwall.com/gildan-heavyweight-t-shirt-dtfx-1?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 9.5,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 8,
+                      "maxValue": 11,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Gildan Heavyweight T-Shirt (Maroon)",
+              "url": "https://products.fourthwall.com/gildan-heavyweight-t-shirt-dtfx-1?selectedColor=Maroon",
+              "priceCurrency": "USD",
+              "price": 9.5,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 8,
+                      "maxValue": 11,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Gildan Heavyweight T-Shirt (Navy)",
+              "url": "https://products.fourthwall.com/gildan-heavyweight-t-shirt-dtfx-1?selectedColor=Navy",
+              "priceCurrency": "USD",
+              "price": 9.5,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 8,
+                      "maxValue": 11,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
+      "profit_gate": {
+        "decision": "hold",
+        "missing": [
+          "price_cents",
+          "supplier_cost_cents",
+          "seller_shipping_cents",
+          "payment_fee_cents",
+          "return_reserve_cents",
+          "ad_cost_cents",
+          "other_cost_cents",
+          "cash_required_cents",
+          "quote_source",
+          "quote_expires_at",
+          "demand_source",
+          "fulfillment_source",
+          "media_rights_source"
+        ],
+        "profit_per_order_cents": null
+      },
+      "cost_screen": {
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_BedPJwZhRvaLnG0x2kfVzA",
+            "name": "Gildan Heavyweight T-Shirt",
+            "offer_name": "Gildan Heavyweight T-Shirt (Black)",
+            "catalog_base_floor_cents": 950,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 1379,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3161,
+              "2500": 4247,
+              "4000": 5876
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 8,
+                "maxValue": 11,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_BedPJwZhRvaLnG0x2kfVzA",
+            "name": "Gildan Heavyweight T-Shirt",
+            "offer_name": "Gildan Heavyweight T-Shirt (Maroon)",
+            "catalog_base_floor_cents": 950,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 1379,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3161,
+              "2500": 4247,
+              "4000": 5876
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 8,
+                "maxValue": 11,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_BedPJwZhRvaLnG0x2kfVzA",
+            "name": "Gildan Heavyweight T-Shirt",
+            "offer_name": "Gildan Heavyweight T-Shirt (Navy)",
+            "catalog_base_floor_cents": 950,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 1379,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3161,
+              "2500": 4247,
+              "4000": 5876
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 8,
+                "maxValue": 11,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -3584,6 +4065,42 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_sha256": "58a6bb9565bdab169483b3209e2723d6de2252689d599b3d765411a0caa1c9d7",
+      "public_product_data": [
+        {
+          "name": "Independent Trading Co. Pigment Dyed Hoodie",
+          "sku": "pro_gEgxEF1dS0W8OhK8hmgulw",
+          "catalog_offers": [
+            {
+              "name": "Independent Trading Co. Pigment Dyed Hoodie (Pigment Black)",
+              "url": "https://products.fourthwall.com/independent-trading-co-pigment-dyed-hoodie-dtfx-2?selectedColor=Pigment+Black",
+              "priceCurrency": "USD",
+              "price": 45.45,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            },
+            {
+              "name": "Independent Trading Co. Pigment Dyed Hoodie (Pigment Alpine Green)",
+              "url": "https://products.fourthwall.com/independent-trading-co-pigment-dyed-hoodie-dtfx-2?selectedColor=Pigment+Alpine+Green",
+              "priceCurrency": "USD",
+              "price": 45.45,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            },
+            {
+              "name": "Independent Trading Co. Pigment Dyed Hoodie (Pigment Clay)",
+              "url": "https://products.fourthwall.com/independent-trading-co-pigment-dyed-hoodie-dtfx-2?selectedColor=Pigment+Clay",
+              "priceCurrency": "USD",
+              "price": 45.45,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -3620,6 +4137,26 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_sha256": "a07b44b2d91707fb2e831580cd36be242e8a9b8f2d4116fc640d9ea61868efe5",
+      "public_product_data": [
+        {
+          "name": "Jigsaw Puzzle",
+          "sku": "pro_2O8NDLp6TFGBttqSHDpK2Q",
+          "catalog_offers": [
+            {
+              "name": "Jigsaw Puzzle (White)",
+              "url": "https://products.fourthwall.com/jigsaw-puzzle-sublimation?selectedColor=White",
+              "priceCurrency": "USD",
+              "price": 24.45,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3655,6 +4192,48 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_sha256": "16eb4e25526d7e3d5adf19faec780c380c8f0eccee55863a9183fe953ed44a90",
+      "public_product_data": [
+        {
+          "name": "Kiss Cut Stickers",
+          "sku": "pro_358",
+          "catalog_offers": [
+            {
+              "name": "Kiss Cut Stickers (White)",
+              "url": "https://products.fourthwall.com/kiss-cut-stickers-1?selectedColor=White",
+              "priceCurrency": "USD",
+              "price": 2.29,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 8,
+                      "maxValue": 11,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.49,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -3675,7 +4254,44 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_358",
+            "name": "Kiss Cut Stickers",
+            "offer_name": "Kiss Cut Stickers (White)",
+            "catalog_base_floor_cents": 229,
+            "us_shipping_floor_cents": 449,
+            "landed_floor_cents": 678,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 2400,
+              "2500": 3486,
+              "4000": 5115
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 8,
+                "maxValue": 11,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -6974,8 +7590,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "128bc0fe5103b364f0586782e58a0d39fe5c15fc0b2cd63ae20e1d72513820c8",
-      "source_observed_at": "2026-12-18T18:24:16.734392+00:00",
+      "page_sha256": "cdcdc7e40ad7309ccf33692f5c8283064f499ba66249f888da4b6ab9e052c150",
+      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7023,8 +7640,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "f12399f06fa8358c3adddbe2549b852212efe81e0ec4d4dcb1bdb3839c2a954f",
-      "source_observed_at": "2026-12-18T18:24:16.734392+00:00",
+      "page_sha256": "1cc01d4d13e9d4cb2d0227a8d18cde2597a31d51efbb2a92e80fb5cd56079563",
+      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7072,8 +7690,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "defe99e11474821c0ef2c6b7c08d8d254b128762226f1abf030e3b4ed3af156b",
-      "source_observed_at": "2026-12-18T18:24:16.734392+00:00",
+      "page_sha256": "56a77065e39c0f5e2df44aaab80a41e7ab1c6b4df2984ad1794331ca103be193",
+      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7121,8 +7740,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "e14ca1da82eac846f81af388e6f50a73fdb310e18b68f2e30098d6bec7b88ab0",
-      "source_observed_at": "2026-12-18T18:24:16.734392+00:00",
+      "page_sha256": "307788ebefd4c13d6b0449574f8fdfb7022c7627193c423a4a3c91df243d0580",
+      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7170,8 +7790,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "96bc4671322d475a1c4a49c2331e152ebc5e7b77b5c4f0af01fc93775dbd6bc0",
-      "source_observed_at": "2026-12-18T18:24:16.734392+00:00",
+      "page_sha256": "747c1a0271420c6b85645bb0a3c63a2c94eb39d7954b71e18ff6d8275862f695",
+      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8544,7 +9165,6 @@
       ],
       "page_sha256": "900b2b0f3fbc716b49e6c86bf4147101937c52e1712f96f7a5f03985f1d3cd2d",
       "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8594,7 +9214,6 @@
       ],
       "page_sha256": "dc5455424ae3292eb620ebbf104182b132d88b3b994f3269730bf1e12d253cc5",
       "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8644,7 +9263,6 @@
       ],
       "page_sha256": "2f323a382509eca758345e1c3fa66dbca700093062078212faacf4147b608f96",
       "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8694,7 +9312,6 @@
       ],
       "page_sha256": "515fe00f37ccddc2f3643fe2e9734551ad561c0ec4fb43da480b7a378a56933f",
       "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8744,7 +9361,6 @@
       ],
       "page_sha256": "cd52b470f258002fa933d627a8880db186b8c41f1cd1b9ae6a06fe01dd3df7e8",
       "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8794,7 +9410,6 @@
       ],
       "page_sha256": "2b2f046727d1115215b102612a66367640a01d06ea3fb8ba9403cc6384547c24",
       "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8844,7 +9459,6 @@
       ],
       "page_sha256": "9d52ac29285ba7d2ca2d3faae9aae616be6e3626b366ce364c9403f0070eaeb3",
       "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8894,7 +9508,6 @@
       ],
       "page_sha256": "f2b8e97dcc34b785f1b4c14b874a8cca8eee03e912896fc2c9780efae79def15",
       "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8942,8 +9555,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "d0db0dcfe588ddf6d323a11e6193addaae3c6cd9fbf889e1ad14ad66b5463d9e",
-      "source_observed_at": "2026-12-18T12:25:28.853796+00:00",
+      "page_sha256": "5b704919365fb746c1e61cd506f8caab19436728af5e0a58130cf747f3e61e62",
+      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8991,8 +9605,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "717a9b90e14182d194ff880f1ed2e46798a41ccee2f312744e94e8d728dec70e",
-      "source_observed_at": "2026-12-18T12:25:28.853796+00:00",
+      "page_sha256": "94a471c4040ca5d8d6040005a345f699f88df0865bea3ba4c5d4c5cfa8ac17c9",
+      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9040,8 +9655,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "3ed587c69f3a94de7f6594509ae4a01db66a6da221ce842ee7f2d9856f545670",
-      "source_observed_at": "2026-12-18T12:25:28.853796+00:00",
+      "page_sha256": "ec3fd47a1890fcf096fb563fcf2afee98ad87faecb354148fde5743e4ddc26d1",
+      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9068,9 +9684,24 @@
   ],
   "quote_priorities": [
     {
+      "url": "https://products.fourthwall.com/kiss-cut-stickers-1",
+      "required_buyer_payment_for_25_contribution_floor_cents": 3486,
+      "observed_at": "2026-12-20T00:37:30.297728+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/enhanced-matte-paper-poster-printed",
+      "required_buyer_payment_for_25_contribution_floor_cents": 3889,
+      "observed_at": "2026-12-20T00:37:30.297728+00:00"
+    },
+    {
       "url": "https://products.fourthwall.com/white-glossy-mug-sublimation",
       "required_buyer_payment_for_25_contribution_floor_cents": 4122,
       "observed_at": "2026-12-19T06:27:06.358831+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/gildan-heavyweight-t-shirt-dtfx-1",
+      "required_buyer_payment_for_25_contribution_floor_cents": 4247,
+      "observed_at": "2026-12-20T00:37:30.297728+00:00"
     },
     {
       "url": "https://products.fourthwall.com/black-glossy-mug",
@@ -9151,6 +9782,11 @@
       "url": "https://products.fourthwall.com/as-colour-unisex-premium-heavyweight-long-sleeve-shirt-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 5964,
       "observed_at": "2026-12-19T12:23:48.144158+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/framed-high-quality-matte-poster-printed",
+      "required_buyer_payment_for_25_contribution_floor_cents": 6142,
+      "observed_at": "2026-12-20T00:37:30.297728+00:00"
     },
     {
       "url": "https://products.fourthwall.com/tultex-unisex-classic-hoodie-dtg",
