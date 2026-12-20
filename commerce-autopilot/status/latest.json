@@ -4,14 +4,14 @@
     "product_categories": "unrestricted",
     "available_spend_cents": 0
   },
-  "observed_at": "2026-12-20T06:28:09.721454+00:00",
-  "run_id": "50591220565",
+  "observed_at": "2026-12-20T12:23:45.831223+00:00",
+  "run_id": "50624671120",
   "mode": "live_public_research",
   "sources": [
     {
       "url": "https://royalcraftwood.com/collections/storage-organization",
       "status": "fetched",
-      "sha256": "a14a91d0cd3b710b3e492cdf5b563991f5931cc4e5bb773353e8648e527e330d",
+      "sha256": "9ced96c95fc492c3b7dac25a05abca10c1c4e793857ef40f618eb170e54d3c5c",
       "product_urls": [
         "https://royalcraftwood.com/products/bamboo-bathroom-organizer",
         "https://royalcraftwood.com/products/bamboo-cheese-board-16x10",
@@ -61,13 +61,13 @@
     {
       "url": "https://trends.google.com/trending/rss?geo=US",
       "status": "fetched",
-      "sha256": "4132520d09946ff1852745d3be83b86ba6a4aa29d66d70a7b2d63d80b2b9d49d",
+      "sha256": "aea0eeea15885f963b55b9771be6299791288edd61bb3c679d2d9fc01dabaeb9",
       "product_urls": []
     },
     {
       "url": "https://products.fourthwall.com/",
       "status": "fetched",
-      "sha256": "89f8ae9544800cb85ef54f2e735e03b4aef849371d748a990085904d6deecd07",
+      "sha256": "36ed088fcbaf1c1852c125925d817028a39e8df375532c6c0cf4589fbe1dfac7",
       "product_urls": [
         "https://products.fourthwall.com/all-over-print-basic-pillow-case",
         "https://products.fourthwall.com/all-over-print-mens-leggings",
@@ -153,53 +153,53 @@
       ]
     }
   ],
-  "scan_cursor": 1260,
+  "scan_cursor": 1268,
   "market_attention_queries": [
     {
-      "query": "ryan garcia vs teofimo lopez",
-      "published": "Sat, 19 Dec 2026 22:10:00 -0800"
+      "query": "senators vs blackhawks",
+      "published": "Sun, 20 Dec 2026 04:10:00 -0800"
     },
     {
-      "query": "is doom a tony stark variant",
-      "published": "Sat, 19 Dec 2026 22:10:00 -0800"
+      "query": "aberdeen vs celtic",
+      "published": "Sun, 20 Dec 2026 04:10:00 -0800"
     },
     {
-      "query": "olivia rodrigo tour",
-      "published": "Sat, 19 Dec 2026 22:10:00 -0800"
+      "query": "jeremiah smith return chances ohio",
+      "published": "Sun, 20 Dec 2026 04:10:00 -0800"
     },
     {
-      "query": "sicario",
-      "published": "Sat, 19 Dec 2026 22:10:00 -0800"
+      "query": "atlanta braves",
+      "published": "Sun, 20 Dec 2026 04:10:00 -0800"
     },
     {
-      "query": "danny ramirez",
-      "published": "Sat, 19 Dec 2026 22:00:00 -0800"
+      "query": "clippers",
+      "published": "Sun, 20 Dec 2026 04:00:00 -0800"
     },
     {
-      "query": "lindsay lohan",
-      "published": "Sat, 19 Dec 2026 22:00:00 -0800"
+      "query": "new york state police",
+      "published": "Sun, 20 Dec 2026 03:50:00 -0800"
     },
     {
-      "query": "anya taylor joy",
-      "published": "Sat, 19 Dec 2026 22:00:00 -0800"
+      "query": "iran war news",
+      "published": "Sun, 20 Dec 2026 03:50:00 -0800"
     },
     {
-      "query": "snow storm weather forecast",
-      "published": "Sat, 19 Dec 2026 21:50:00 -0800"
+      "query": "cnn news",
+      "published": "Sun, 20 Dec 2026 03:50:00 -0800"
     },
     {
-      "query": "smiths",
-      "published": "Sat, 19 Dec 2026 21:50:00 -0800"
+      "query": "nj lottery",
+      "published": "Sun, 20 Dec 2026 03:50:00 -0800"
     },
     {
-      "query": "new zealand vs australia",
-      "published": "Sat, 19 Dec 2026 21:50:00 -0800"
+      "query": "donald trump cuba",
+      "published": "Sun, 20 Dec 2026 03:40:00 -0800"
     }
   ],
   "market_references": [
     {
       "url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-      "observed_at": "2026-12-20T06:28:09.721454+00:00",
+      "observed_at": "2026-12-20T12:23:45.831223+00:00",
       "page_status": "fetched",
       "products": [
         {
@@ -2209,7 +2209,7 @@
       "market_price_comparison": {
         "status": "posted_price_comparison_only",
         "reference_url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-        "observed_at": "2026-12-20T06:28:09.721454+00:00",
+        "observed_at": "2026-12-20T12:23:45.831223+00:00",
         "reference_minimum_price_cents": 1400,
         "contribution_ceiling_if_buyer_pays_shipping_cents": 364,
         "contribution_ceiling_if_seller_pays_shipping_cents": -305,
@@ -4298,9 +4298,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
-      "page_sha256": "406a2cb185cfc802b784f46f43797845922c3eac1950adfd4b2396ad8ac47c6a",
       "public_product_data": [
         {
           "name": "Knitted Cardigan Without Pocket",
@@ -4318,6 +4315,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "406a2cb185cfc802b784f46f43797845922c3eac1950adfd4b2396ad8ac47c6a",
+      "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4353,9 +4352,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
-      "page_sha256": "e075d1803227c575951b7ed14e73d06fa17dc8e570191b55fe8e0bb29f8fbf4c",
       "public_product_data": [
         {
           "name": "Knitted Unisex Plus Size Crewneck Sweater",
@@ -4373,6 +4369,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "e075d1803227c575951b7ed14e73d06fa17dc8e570191b55fe8e0bb29f8fbf4c",
+      "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4408,9 +4406,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
-      "page_sha256": "41ad7c57702d992c7fb798b42b032801cc3bfc82b1b20b530fca3d8038a10153",
       "public_product_data": [
         {
           "name": "Knitted Unisex Quarter Zip Sweater",
@@ -4428,6 +4423,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "41ad7c57702d992c7fb798b42b032801cc3bfc82b1b20b530fca3d8038a10153",
+      "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4463,9 +4460,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
-      "page_sha256": "946b264f93e30c0d31df16fd5e9b7a3aadfbe75cab5b0023b8ae3cd16d6d9495",
       "public_product_data": [
         {
           "name": " Knitted Unisex Zipped Bomber Jacket",
@@ -4483,6 +4477,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "946b264f93e30c0d31df16fd5e9b7a3aadfbe75cab5b0023b8ae3cd16d6d9495",
+      "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4518,9 +4514,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
-      "page_sha256": "f593990bc1ac05f0e2834163d6b5452e1cdc43a22b09b3e465b0da4eaede7694",
       "public_product_data": [
         {
           "name": "Knitted V-Neck Vest",
@@ -4538,6 +4531,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "f593990bc1ac05f0e2834163d6b5452e1cdc43a22b09b3e465b0da4eaede7694",
+      "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4573,9 +4568,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
-      "page_sha256": "46f766fbd99d717ea2a4cdf2cb10909ba3b58c8b3766678fedda7d4429f081a2",
       "public_product_data": [
         {
           "name": "LA Apparel Womens Ribbed Baby Tee Crop Top",
@@ -4609,6 +4601,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "46f766fbd99d717ea2a4cdf2cb10909ba3b58c8b3766678fedda7d4429f081a2",
+      "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4644,9 +4638,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
-      "page_sha256": "e783b2c28b8402ca11849697537051e848c797fc599939121739afee9840c34b",
       "public_product_data": [
         {
           "name": "Otto Vintage Wash Dad Hat",
@@ -4746,6 +4737,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "e783b2c28b8402ca11849697537051e848c797fc599939121739afee9840c34b",
+      "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4864,9 +4857,6 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "page_status": "fetched",
-      "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
-      "page_sha256": "177d9043bc6670b21300e0882b263f3b90f2712f94ef1627950233f4e3a923fa",
       "public_product_data": [
         {
           "name": "Plastic Yard Sign",
@@ -4884,6 +4874,8 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
+      "page_sha256": "177d9043bc6670b21300e0882b263f3b90f2712f94ef1627950233f4e3a923fa",
+      "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4918,6 +4910,26 @@
         "authorized media",
         "purchase-intent evidence",
         "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_sha256": "444f6ae5d0676bdfdde0a3da3f4cd539fbebe641601b245510bcbc4831b0de1f",
+      "public_product_data": [
+        {
+          "name": "Premium Matte Art Print",
+          "sku": "pro_HHjmoISESmCCMPHVJg9UeQ",
+          "catalog_offers": [
+            {
+              "name": "Premium Matte Art Print (Matte)",
+              "url": "https://products.fourthwall.com/premium-matte-art-print-printed?selectedColor=Matte",
+              "priceCurrency": "USD",
+              "price": 5.7,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": []
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -4954,40 +4966,107 @@
         "purchase-intent evidence",
         "funding before payout"
       ],
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
-      }
-    },
-    {
-      "url": "https://products.fourthwall.com/shaka-wear-unisex-active-t-shirt-dtg",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_sha256": "45e1473ea8f67db695fcf5c1fd35fa88de0fdb62fe976d7ce8033dce9bb715fe",
+      "public_product_data": [
+        {
+          "name": "Richardson Trucker Hat",
+          "sku": "pro_e8da30cfb6df4f8c82",
+          "catalog_offers": [
+            {
+              "name": "Richardson Trucker Hat (Black / Charcoal)",
+              "url": "https://products.fourthwall.com/richardson-trucker-hat-embroidery?selectedColor=Black+%252F+Charcoal",
+              "priceCurrency": "USD",
+              "price": 18.89,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Richardson Trucker Hat (Black)",
+              "url": "https://products.fourthwall.com/richardson-trucker-hat-embroidery?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 18.89,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Richardson Trucker Hat (Charcoal/Black)",
+              "url": "https://products.fourthwall.com/richardson-trucker-hat-embroidery?selectedColor=Charcoal%252FBlack",
+              "priceCurrency": "USD",
+              "price": 18.89,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.69,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
       ],
       "profit_gate": {
         "decision": "hold",
@@ -5009,7 +5088,310 @@
         "profit_per_order_cents": null
       },
       "cost_screen": {
-        "status": "missing_us_cost_or_shipping"
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_e8da30cfb6df4f8c82",
+            "name": "Richardson Trucker Hat",
+            "offer_name": "Richardson Trucker Hat (Black / Charcoal)",
+            "catalog_base_floor_cents": 1889,
+            "us_shipping_floor_cents": 469,
+            "landed_floor_cents": 2358,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 4224,
+              "2500": 5310,
+              "4000": 6939
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_e8da30cfb6df4f8c82",
+            "name": "Richardson Trucker Hat",
+            "offer_name": "Richardson Trucker Hat (Black)",
+            "catalog_base_floor_cents": 1889,
+            "us_shipping_floor_cents": 469,
+            "landed_floor_cents": 2358,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 4224,
+              "2500": 5310,
+              "4000": 6939
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_e8da30cfb6df4f8c82",
+            "name": "Richardson Trucker Hat",
+            "offer_name": "Richardson Trucker Hat (Charcoal/Black)",
+            "catalog_base_floor_cents": 1889,
+            "us_shipping_floor_cents": 469,
+            "landed_floor_cents": 2358,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 4224,
+              "2500": 5310,
+              "4000": 6939
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
+      }
+    },
+    {
+      "url": "https://products.fourthwall.com/shaka-wear-unisex-active-t-shirt-dtg",
+      "decision": "hold",
+      "missing": [
+        "exact SKU quote",
+        "US inventory",
+        "delivery commitment",
+        "returns terms",
+        "authorized media",
+        "purchase-intent evidence",
+        "funding before payout"
+      ],
+      "page_status": "fetched",
+      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_sha256": "ec3f4ad82218c2adab9f0cc6763c10ca8150cc79e1e7fab4deb298449c0132db",
+      "public_product_data": [
+        {
+          "name": "Shaka Wear Unisex Active T-Shirt",
+          "sku": "pro_-eu_2XcAQ8C6RUW2Q4eWXQ",
+          "catalog_offers": [
+            {
+              "name": "Shaka Wear Unisex Active T-Shirt (Black)",
+              "url": "https://products.fourthwall.com/shaka-wear-unisex-active-t-shirt-dtg?selectedColor=Black",
+              "priceCurrency": "USD",
+              "price": 16.39,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Shaka Wear Unisex Active T-Shirt (Navy)",
+              "url": "https://products.fourthwall.com/shaka-wear-unisex-active-t-shirt-dtg?selectedColor=Navy",
+              "priceCurrency": "USD",
+              "price": 16.39,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            },
+            {
+              "name": "Shaka Wear Unisex Active T-Shirt (Brown)",
+              "url": "https://products.fourthwall.com/shaka-wear-unisex-active-t-shirt-dtg?selectedColor=Brown",
+              "priceCurrency": "USD",
+              "price": 16.39,
+              "availability": "https://schema.org/InStock",
+              "shippingDetails": [
+                {
+                  "shippingDestination": {
+                    "addressCountry": "US",
+                    "@type": "DefinedRegion"
+                  },
+                  "deliveryTime": {
+                    "transitTime": {
+                      "minValue": 10,
+                      "maxValue": 12,
+                      "unitCode": "d",
+                      "@type": "QuantitativeValue"
+                    },
+                    "@type": "ShippingDeliveryTime"
+                  },
+                  "shippingRate": {
+                    "value": 4.29,
+                    "currency": "USD",
+                    "@type": "MonetaryAmount"
+                  },
+                  "@type": "OfferShippingDetails"
+                }
+              ]
+            }
+          ],
+          "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
+        }
+      ],
+      "profit_gate": {
+        "decision": "hold",
+        "missing": [
+          "price_cents",
+          "supplier_cost_cents",
+          "seller_shipping_cents",
+          "payment_fee_cents",
+          "return_reserve_cents",
+          "ad_cost_cents",
+          "other_cost_cents",
+          "cash_required_cents",
+          "quote_source",
+          "quote_expires_at",
+          "demand_source",
+          "fulfillment_source",
+          "media_rights_source"
+        ],
+        "profit_per_order_cents": null
+      },
+      "cost_screen": {
+        "status": "catalog_floor_only",
+        "offers": [
+          {
+            "sku": "pro_-eu_2XcAQ8C6RUW2Q4eWXQ",
+            "name": "Shaka Wear Unisex Active T-Shirt",
+            "offer_name": "Shaka Wear Unisex Active T-Shirt (Black)",
+            "catalog_base_floor_cents": 1639,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 2068,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3909,
+              "2500": 4995,
+              "4000": 6624
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_-eu_2XcAQ8C6RUW2Q4eWXQ",
+            "name": "Shaka Wear Unisex Active T-Shirt",
+            "offer_name": "Shaka Wear Unisex Active T-Shirt (Navy)",
+            "catalog_base_floor_cents": 1639,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 2068,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3909,
+              "2500": 4995,
+              "4000": 6624
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "sku": "pro_-eu_2XcAQ8C6RUW2Q4eWXQ",
+            "name": "Shaka Wear Unisex Active T-Shirt",
+            "offer_name": "Shaka Wear Unisex Active T-Shirt (Brown)",
+            "catalog_base_floor_cents": 1639,
+            "us_shipping_floor_cents": 429,
+            "landed_floor_cents": 2068,
+            "required_buyer_payment_for_contribution_cents": {
+              "1500": 3909,
+              "2500": 4995,
+              "4000": 6624
+            },
+            "transit_time": {
+              "transitTime": {
+                "minValue": 10,
+                "maxValue": 12,
+                "unitCode": "d",
+                "@type": "QuantitativeValue"
+              },
+              "@type": "ShippingDeliveryTime"
+            },
+            "availability": "https://schema.org/InStock"
+          }
+        ],
+        "assumptions": {
+          "us_card_rate": "0.029",
+          "fixed_fee_cents": 30,
+          "planning_reserve_rate": "0.05",
+          "ads_cents": 0
+        },
+        "limits": [
+          "Not an exact size, decoration or address quote",
+          "Required selling price has no validated conversion evidence",
+          "Taxes, fixed overhead and exceptional returns may change contribution"
+        ],
+        "eligible_for_checkout": false
       }
     },
     {
@@ -5044,7 +5426,7 @@
                   "deliveryTime": {
                     "transitTime": {
                       "minValue": 9,
-                      "maxValue": 12,
+                      "maxValue": 11,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5074,7 +5456,7 @@
                   "deliveryTime": {
                     "transitTime": {
                       "minValue": 9,
-                      "maxValue": 12,
+                      "maxValue": 11,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5104,7 +5486,7 @@
                   "deliveryTime": {
                     "transitTime": {
                       "minValue": 9,
-                      "maxValue": 12,
+                      "maxValue": 11,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5123,8 +5505,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "2da59619eb9c89448ebd55f85096a3ec29d9e85b814a78347b2a24fa41460d4b",
-      "source_observed_at": "2026-12-19T00:36:00.563067+00:00",
+      "page_sha256": "241b1694a86a2a5e87ab4a9f0fcd778545040d8a484fd7cd3c82d2b69d6d280f",
+      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5162,7 +5545,7 @@
             "transit_time": {
               "transitTime": {
                 "minValue": 9,
-                "maxValue": 12,
+                "maxValue": 11,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5185,7 +5568,7 @@
             "transit_time": {
               "transitTime": {
                 "minValue": 9,
-                "maxValue": 12,
+                "maxValue": 11,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5208,7 +5591,7 @@
             "transit_time": {
               "transitTime": {
                 "minValue": 9,
-                "maxValue": 12,
+                "maxValue": 11,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5263,7 +5646,7 @@
                   "deliveryTime": {
                     "transitTime": {
                       "minValue": 9,
-                      "maxValue": 12,
+                      "maxValue": 11,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5293,7 +5676,7 @@
                   "deliveryTime": {
                     "transitTime": {
                       "minValue": 9,
-                      "maxValue": 12,
+                      "maxValue": 11,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5323,7 +5706,7 @@
                   "deliveryTime": {
                     "transitTime": {
                       "minValue": 9,
-                      "maxValue": 12,
+                      "maxValue": 11,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5342,8 +5725,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "4c21dbf7405f107cd6b32fc7419b8563810cde9ce0e1bb8643533bbf2cf1abc0",
-      "source_observed_at": "2026-12-19T00:36:00.563067+00:00",
+      "page_sha256": "fec4a9b2b5e6ecc32409b1a4ca72e960b62db582515f18912269973f5aa43fa9",
+      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5381,7 +5765,7 @@
             "transit_time": {
               "transitTime": {
                 "minValue": 9,
-                "maxValue": 12,
+                "maxValue": 11,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5404,7 +5788,7 @@
             "transit_time": {
               "transitTime": {
                 "minValue": 9,
-                "maxValue": 12,
+                "maxValue": 11,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5427,7 +5811,7 @@
             "transit_time": {
               "transitTime": {
                 "minValue": 9,
-                "maxValue": 12,
+                "maxValue": 11,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5495,8 +5879,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "317ec2820495a1fb77e3811dfd208fad114f949b985ffe4bf082e4e2648deca4",
-      "source_observed_at": "2026-12-19T00:36:00.563067+00:00",
+      "page_sha256": "35d022dba22df895c3de113fe5900204df727635aef2147e288461abd7e3341b",
+      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5551,8 +5936,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 12,
-                      "maxValue": 13,
+                      "minValue": 10,
+                      "maxValue": 15,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5581,8 +5966,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 12,
-                      "maxValue": 13,
+                      "minValue": 10,
+                      "maxValue": 15,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5611,8 +5996,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 12,
-                      "maxValue": 13,
+                      "minValue": 10,
+                      "maxValue": 15,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5631,8 +6016,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "3d5e830fe6735f41265c00cb838beb29b7557b42db33bf9a2ce5aa2ba4285c5d",
-      "source_observed_at": "2026-12-19T00:36:00.563067+00:00",
+      "page_sha256": "5e6059393a1e1c47624257d94db000a4f2c008fad40f1762026f55408eff4bac",
+      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5669,8 +6055,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 12,
-                "maxValue": 13,
+                "minValue": 10,
+                "maxValue": 15,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5692,8 +6078,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 12,
-                "maxValue": 13,
+                "minValue": 10,
+                "maxValue": 15,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5715,8 +6101,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 12,
-                "maxValue": 13,
+                "minValue": 10,
+                "maxValue": 15,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5770,8 +6156,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 12,
+                      "minValue": 10,
+                      "maxValue": 15,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5800,8 +6186,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 12,
+                      "minValue": 10,
+                      "maxValue": 15,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5830,8 +6216,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 12,
+                      "minValue": 10,
+                      "maxValue": 15,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5850,8 +6236,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "ba8bb57c23ce431686df724e01e62f5b554717ca08d8468db5d2869cc29e24ee",
-      "source_observed_at": "2026-12-19T00:36:00.563067+00:00",
+      "page_sha256": "fc1efc43aede502b8c1994677e7cc9f7b53479079043e0948ac75419d91552a7",
+      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5888,8 +6275,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 11,
-                "maxValue": 12,
+                "minValue": 10,
+                "maxValue": 15,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5911,8 +6298,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 11,
-                "maxValue": 12,
+                "minValue": 10,
+                "maxValue": 15,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5934,8 +6321,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 11,
-                "maxValue": 12,
+                "minValue": 10,
+                "maxValue": 15,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -7507,7 +7894,6 @@
       ],
       "page_sha256": "af219982813550325cc8f73a1536983f20a7bd97be30a208a39af34c15bd95c9",
       "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7557,7 +7943,6 @@
       ],
       "page_sha256": "bfbdb6c98ccea6c8b79cebfedd431cb40994691608e08ed24dba959cc30ad7e9",
       "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7607,7 +7992,6 @@
       ],
       "page_sha256": "22864ea159344131de3c3e5d44f5a32038b0c9e48e9d77dcd644328c0b2fbe49",
       "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7657,7 +8041,6 @@
       ],
       "page_sha256": "802050ba40b1a4689974ed6cc1c6d627fcf039a62c40c4bed72da6bc413de60a",
       "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7707,7 +8090,6 @@
       ],
       "page_sha256": "6a25e731fe26c91fbae18257cb2582236c7c312b0a1f413c8177c4d605ef776b",
       "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7757,7 +8139,6 @@
       ],
       "page_sha256": "19ada453f78a6b1a3ddaed2f859455730c5e829f7fc0e3cff778f1bac64f3ce7",
       "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7807,7 +8188,6 @@
       ],
       "page_sha256": "455426d1917c8bd63a94445d7e7d59722dccdcc03912f456730922072fe2ebc1",
       "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7857,7 +8237,6 @@
       ],
       "page_sha256": "16a98f2e61ba0517128680b36b58e8ae84f3fa42022d57b2ca7fc745b6aefafa",
       "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7905,8 +8284,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "72e571ce3d2b816e1ccf582f2f6ab50fccd46a597ad8fffdd93997dc5d617bd1",
-      "source_observed_at": "2026-12-19T00:36:00.563067+00:00",
+      "page_sha256": "604978a6183c66c46917d849a87bc2212bb989300342d4825da9cb109d0b7560",
+      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7954,8 +8334,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "931717a70fd4430956643f2a7ffbb201383a515018e8c4092ca6f205833af7f6",
-      "source_observed_at": "2026-12-19T00:36:00.563067+00:00",
+      "page_sha256": "9ad467c29037f83d9312dbb0c889161f0cc7712aad1b269ecff66224b0d95cb2",
+      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8003,8 +8384,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "6ce564e7782c75997f7979f33b4f35234ea8aedd804e5e00c4a2decef19204a8",
-      "source_observed_at": "2026-12-19T00:36:00.563067+00:00",
+      "page_sha256": "7de33f16156606596cf7eb9a2f2d4cdc23160a0f996dc0a5184989c24543fcb8",
+      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8052,8 +8434,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "4a9a12426a567857668e759eedbe9a8c485deb6615d87b7ff19e3901a937bbd3",
-      "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
+      "page_sha256": "b4bf867f0b8729ab6cd43e8e24c0981c3ce1e13fbfd559edee1afad6cbb74a90",
+      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8101,8 +8484,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "2d346bb10235b0b47aefb7ea2f22fe0a98b46fb0a3aabf45259804fdae12efd4",
-      "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
+      "page_sha256": "aebd3cddeecfa589d0b4db9f0dc832036fcb59e5dcb85e062b3b52f17b04354e",
+      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8150,8 +8534,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "4fdc056d148f16d89e98d1881e81c0500f25a44d7e1644fcb4020dfb0cdb826b",
-      "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
+      "page_sha256": "cefee5ff35293dd7f52968f4704fb02a6405667b35353b68897b2253225027ef",
+      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8199,8 +8584,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "87e578ebb5ac9644c309d5d13c1ccb09d294a6dff6bd4786b1e2ed25863bdf92",
-      "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
+      "page_sha256": "97f5ec1848aa484c9211002e7589bb3185d9be92770ff280914c566d516fd7c9",
+      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8248,8 +8634,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "14e17edb09851f6b01e177c1f0c1a374e13aa9d1ddef4109cb5f750fa1d4bfd1",
-      "source_observed_at": "2026-12-19T06:27:06.358831+00:00",
+      "page_sha256": "39e8a12c50148843f3c749de63551f9ea768370b0b5a5528e4ad9b29556e859e",
+      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9406,7 +9793,7 @@
     {
       "url": "https://products.fourthwall.com/stanley-stella-organic-cotton-t-shirt-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 4790,
-      "observed_at": "2026-12-19T00:36:00.563067+00:00"
+      "observed_at": "2026-12-20T12:23:45.831223+00:00"
     },
     {
       "url": "https://products.fourthwall.com/comfort-colors-garment-dyed-heavyweight-t-shirt-dtg",
@@ -9419,6 +9806,11 @@
       "observed_at": "2026-12-19T06:27:06.358831+00:00"
     },
     {
+      "url": "https://products.fourthwall.com/shaka-wear-unisex-active-t-shirt-dtg",
+      "required_buyer_payment_for_25_contribution_floor_cents": 4995,
+      "observed_at": "2026-12-20T12:23:45.831223+00:00"
+    },
+    {
       "url": "https://products.fourthwall.com/cotton-heritage-mens-premium-heavyweight-tee-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 5045,
       "observed_at": "2026-12-19T18:22:13.644763+00:00"
@@ -9427,6 +9819,11 @@
       "url": "https://products.fourthwall.com/otto-vintage-wash-dad-hat",
       "required_buyer_payment_for_25_contribution_floor_cents": 5191,
       "observed_at": "2026-12-20T06:28:09.721454+00:00"
+    },
+    {
+      "url": "https://products.fourthwall.com/richardson-trucker-hat-embroidery",
+      "required_buyer_payment_for_25_contribution_floor_cents": 5310,
+      "observed_at": "2026-12-20T12:23:45.831223+00:00"
     },
     {
       "url": "https://products.fourthwall.com/as-colour-frame-cap-dtfx",
@@ -9486,7 +9883,7 @@
     {
       "url": "https://products.fourthwall.com/stanley-stella-unisex-eco-sweatshirt-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 7450,
-      "observed_at": "2026-12-19T00:36:00.563067+00:00"
+      "observed_at": "2026-12-20T12:23:45.831223+00:00"
     },
     {
       "url": "https://products.fourthwall.com/as-colour-unisex-premium-relaxed-hoodie-dtfx",
@@ -9496,12 +9893,12 @@
     {
       "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-side-pocket-hoodie-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 7884,
-      "observed_at": "2026-12-19T00:36:00.563067+00:00"
+      "observed_at": "2026-12-20T12:23:45.831223+00:00"
     },
     {
       "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-oversized-sweatshirt-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 7995,
-      "observed_at": "2026-12-19T00:36:00.563067+00:00"
+      "observed_at": "2026-12-20T12:23:45.831223+00:00"
     },
     {
       "url": "https://products.fourthwall.com/all-over-print-unisex-cotton-hoodie-sublimation",
