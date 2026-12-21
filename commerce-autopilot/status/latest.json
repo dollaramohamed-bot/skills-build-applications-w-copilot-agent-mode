@@ -4,14 +4,14 @@
     "product_categories": "unrestricted",
     "available_spend_cents": 0
   },
-  "observed_at": "2026-12-21T00:44:13.554000+00:00",
-  "run_id": "50702801234",
+  "observed_at": "2026-12-21T06:38:30.236643+00:00",
+  "run_id": "50744488088",
   "mode": "live_public_research",
   "sources": [
     {
       "url": "https://royalcraftwood.com/collections/storage-organization",
       "status": "fetched",
-      "sha256": "ddd11aa598715a935201a27b4ed722731626b3599ffd851e55e0c2949eb9df38",
+      "sha256": "4902de243557664978dec48bcb545dba6cb1236e5cacfb9d2375b5e058192279",
       "product_urls": [
         "https://royalcraftwood.com/products/bamboo-bathroom-organizer",
         "https://royalcraftwood.com/products/bamboo-cheese-board-16x10",
@@ -61,13 +61,13 @@
     {
       "url": "https://trends.google.com/trending/rss?geo=US",
       "status": "fetched",
-      "sha256": "38107ec5ec3b1e1cffdc9af06bc6a801d525c0512874d01a1e0c9920478342cc",
+      "sha256": "c0b3e0b616c84807eddae4b870a3836900de162b8183102fd8f9aecc27588b96",
       "product_urls": []
     },
     {
       "url": "https://products.fourthwall.com/",
       "status": "fetched",
-      "sha256": "b2c730536935823c2338c6f9ae936747bcee115c44e7d468d2ef765101e5f1c6",
+      "sha256": "6ed973ce0419cdac1cd7d198346dfe78a05dc9602f5bb35026660157238bba8d",
       "product_urls": [
         "https://products.fourthwall.com/all-over-print-basic-pillow-case",
         "https://products.fourthwall.com/all-over-print-mens-leggings",
@@ -125,7 +125,7 @@
     {
       "url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
       "status": "fetched",
-      "sha256": "11b03414f21e047bf3ca623f546fb7058c45465b93f285c9999a3a9f1c40b457",
+      "sha256": "907d68e7def03eb0a0d01a92d1d2d204a7a279997a2dd869cd38925554259c5e",
       "product_urls": [
         "https://deverror101-shop.fourthwall.com/en-aud/products/black-glossy-mug",
         "https://deverror101-shop.fourthwall.com/en-brl/products/black-glossy-mug",
@@ -153,53 +153,53 @@
       ]
     }
   ],
-  "scan_cursor": 1284,
+  "scan_cursor": 1292,
   "market_attention_queries": [
     {
-      "query": "south carolina vs notre dame",
-      "published": "Sun, 20 Dec 2026 16:30:00 -0800"
+      "query": "sf weather",
+      "published": "Sun, 20 Dec 2026 22:20:00 -0800"
     },
     {
-      "query": "russo brothers",
-      "published": "Sun, 20 Dec 2026 16:30:00 -0800"
+      "query": "doomsday explained",
+      "published": "Sun, 20 Dec 2026 22:20:00 -0800"
     },
     {
-      "query": "cardinals standings nfl",
-      "published": "Sun, 20 Dec 2026 16:20:00 -0800"
+      "query": "paul atreides",
+      "published": "Sun, 20 Dec 2026 22:10:00 -0800"
     },
     {
-      "query": "jets standings nfl",
-      "published": "Sun, 20 Dec 2026 16:20:00 -0800"
+      "query": "open ai",
+      "published": "Sun, 20 Dec 2026 22:00:00 -0800"
     },
     {
-      "query": "troy franklin",
-      "published": "Sun, 20 Dec 2026 16:20:00 -0800"
+      "query": "nz vs aus",
+      "published": "Sun, 20 Dec 2026 21:50:00 -0800"
     },
     {
-      "query": "kirk cousins stats",
-      "published": "Sun, 20 Dec 2026 16:20:00 -0800"
+      "query": "latveria",
+      "published": "Sun, 20 Dec 2026 21:40:00 -0800"
     },
     {
-      "query": "detroit lions schedule",
-      "published": "Sun, 20 Dec 2026 16:20:00 -0800"
+      "query": "namor",
+      "published": "Sun, 20 Dec 2026 21:30:00 -0800"
     },
     {
-      "query": "are the cowboys eliminated from the playoffs",
-      "published": "Sun, 20 Dec 2026 16:20:00 -0800"
+      "query": "janelle brown",
+      "published": "Sun, 20 Dec 2026 21:20:00 -0800"
     },
     {
-      "query": "denver broncos game today",
-      "published": "Sun, 20 Dec 2026 16:20:00 -0800"
+      "query": "jeremiah fears",
+      "published": "Sun, 20 Dec 2026 21:20:00 -0800"
     },
     {
-      "query": "warriors vs bucks",
-      "published": "Sun, 20 Dec 2026 16:10:00 -0800"
+      "query": "pike",
+      "published": "Sun, 20 Dec 2026 21:10:00 -0800"
     }
   ],
   "market_references": [
     {
       "url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-      "observed_at": "2026-12-21T00:44:13.554000+00:00",
+      "observed_at": "2026-12-21T06:38:30.236643+00:00",
       "page_status": "fetched",
       "products": [
         {
@@ -398,7 +398,6 @@
       ],
       "page_sha256": "057524f87f88a0ce524a204c481057eb03c4de647097e74ba2461e6a53c69a19",
       "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -512,7 +511,6 @@
       ],
       "page_sha256": "b78e1678ef507c6e9f1122241601f26136e419fb427d11d6145ee8bcf79e834e",
       "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -626,7 +624,6 @@
       ],
       "page_sha256": "1999d326039805f22c62c4da03505dae53a4a594f8196388999a442e4fed581f",
       "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -740,7 +737,6 @@
       ],
       "page_sha256": "48f1bb3d8f1427d66769df28a459f93ae17b30b8d46f42e5e1f10e8c9643a19e",
       "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -914,7 +910,6 @@
       ],
       "page_sha256": "bf74b36c2bc6fc72dbaae8b705a45b8189ad0c506ee8f429545437ae164a090f",
       "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1060,7 +1055,6 @@
       ],
       "page_sha256": "00a2d2181a32c43753c32ad6428b9e939ee5d4a1e11bcdcdc268659472ea8fdf",
       "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1131,7 +1125,6 @@
       ],
       "page_sha256": "3409378105148fc25694cd321a1e87830c726190cad4eb7f662305add8081d65",
       "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1202,7 +1195,6 @@
       ],
       "page_sha256": "4627049cee36632bcdaab88a8a7044a88be9b9827b1dfdf5c8b056cc4794b9b5",
       "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1257,8 +1249,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 12,
+                      "minValue": 9,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -1287,8 +1279,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 12,
+                      "minValue": 9,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -1317,8 +1309,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 12,
+                      "minValue": 9,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -1337,8 +1329,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "c065208b9e3b20e1ac90a88b2bf2fde3c529180197e0d7728a10dde71e63fc52",
-      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
+      "page_sha256": "da55608e02c55c86d1138ca17912dbc4c85d910598ab4e3794ff79e448230ade",
+      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1375,8 +1368,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 11,
-                "maxValue": 12,
+                "minValue": 9,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -1398,8 +1391,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 11,
-                "maxValue": 12,
+                "minValue": 9,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -1421,8 +1414,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 11,
-                "maxValue": 12,
+                "minValue": 9,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -1476,8 +1469,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 13,
+                      "minValue": 10,
+                      "maxValue": 15,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -1506,8 +1499,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 13,
+                      "minValue": 10,
+                      "maxValue": 15,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -1536,8 +1529,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 13,
+                      "minValue": 10,
+                      "maxValue": 15,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -1556,8 +1549,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "c9ce855ef1616bd5e59ce0d3c704b317a6f1a9d3ac3702b0ac4764d17274705e",
-      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
+      "page_sha256": "4c9f7f5b09a38b3d5229efd8cf6104f34414eb7776828be8f151adee0deacfe4",
+      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1594,8 +1588,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 11,
-                "maxValue": 13,
+                "minValue": 10,
+                "maxValue": 15,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -1617,8 +1611,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 11,
-                "maxValue": 13,
+                "minValue": 10,
+                "maxValue": 15,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -1640,8 +1634,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 11,
-                "maxValue": 13,
+                "minValue": 10,
+                "maxValue": 15,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -1695,8 +1689,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 12,
+                      "minValue": 8,
+                      "maxValue": 10,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -1725,8 +1719,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 12,
+                      "minValue": 8,
+                      "maxValue": 10,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -1755,8 +1749,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 12,
+                      "minValue": 8,
+                      "maxValue": 10,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -1775,8 +1769,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "f84b7277e87d36f51989cf431114ab41037a88d81b89ce55e108bf16a698553f",
-      "source_observed_at": "2026-12-19T12:23:48.144158+00:00",
+      "page_sha256": "d4c0312ddea9c54ededa7012f56115dcd0957939c1a5580f60b9be00ec181f05",
+      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -1813,8 +1808,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 12,
+                "minValue": 8,
+                "maxValue": 10,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -1836,8 +1831,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 12,
+                "minValue": 8,
+                "maxValue": 10,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -1859,8 +1854,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 12,
+                "minValue": 8,
+                "maxValue": 10,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -1914,8 +1909,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 16,
+                      "minValue": 9,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -1944,8 +1939,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 16,
+                      "minValue": 9,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -1974,8 +1969,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 16,
+                      "minValue": 9,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -1994,8 +1989,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "f902a1cd4286bd8ef779e3f52b94ae804f435b4440bf2fbc4cb1a7c4875597e3",
-      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_sha256": "2987060453ff380d6eec7b6f511a180b6d05f57dc6552b0df23bb86711dbf0d0",
+      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2032,8 +2028,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 11,
-                "maxValue": 16,
+                "minValue": 9,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -2055,8 +2051,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 11,
-                "maxValue": 16,
+                "minValue": 9,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -2078,8 +2074,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 11,
-                "maxValue": 16,
+                "minValue": 9,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -2133,8 +2129,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 12,
+                      "minValue": 9,
+                      "maxValue": 11,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -2153,8 +2149,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "92cf374397d650786add71589e8177f4e0611aec04dcb114d4d634502bb982d0",
-      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_sha256": "f400d1709f4738ba407a50307f8d2402d27a8488604e029dfd2962d07e9fb31d",
+      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2191,8 +2188,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 11,
-                "maxValue": 12,
+                "minValue": 9,
+                "maxValue": 11,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -2217,7 +2214,7 @@
       "market_price_comparison": {
         "status": "posted_price_comparison_only",
         "reference_url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-        "observed_at": "2026-12-21T00:44:13.554000+00:00",
+        "observed_at": "2026-12-21T06:38:30.236643+00:00",
         "reference_minimum_price_cents": 1400,
         "contribution_ceiling_if_buyer_pays_shipping_cents": 364,
         "contribution_ceiling_if_seller_pays_shipping_cents": -305,
@@ -2264,8 +2261,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 12,
+                      "minValue": 9,
+                      "maxValue": 11,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -2294,8 +2291,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 12,
+                      "minValue": 9,
+                      "maxValue": 11,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -2324,8 +2321,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 12,
+                      "minValue": 9,
+                      "maxValue": 11,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -2344,8 +2341,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "e9c384d7f86d2d4aacd17371e48b1509852959d10c08a56fea34f614b482ba73",
-      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_sha256": "1a117386e6bcdf342282a285c4bdb88b61977954e680603847905100bd46e7e0",
+      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2382,8 +2380,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 11,
-                "maxValue": 12,
+                "minValue": 9,
+                "maxValue": 11,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -2405,8 +2403,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 11,
-                "maxValue": 12,
+                "minValue": 9,
+                "maxValue": 11,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -2428,8 +2426,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 11,
-                "maxValue": 12,
+                "minValue": 9,
+                "maxValue": 11,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -2483,8 +2481,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 16,
+                      "minValue": 9,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -2513,8 +2511,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 16,
+                      "minValue": 9,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -2543,8 +2541,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 11,
-                      "maxValue": 16,
+                      "minValue": 9,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -2563,8 +2561,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "0e82d1ee8167643956c5c52d1ae56e1f8776f87001f548d11e2fc0167cb221ed",
-      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_sha256": "541d074d8a0fa76e5c363dcc64e251e3c7ec816530f3b294da1f396a6b0e4bcf",
+      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -2601,8 +2600,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 11,
-                "maxValue": 16,
+                "minValue": 9,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -2624,8 +2623,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 11,
-                "maxValue": 16,
+                "minValue": 9,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -2647,8 +2646,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 11,
-                "maxValue": 16,
+                "minValue": 9,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -2716,8 +2715,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "797d45ca3c08bb4cca7d94a7d771e14d478ec99c2e054c5be845c842b3e31990",
-      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_sha256": "520cf8738f82ec511777de655ef75fcab9db69895e54157f2fc4970fcc3633f7",
+      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7647,8 +7647,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "cdcdc7e40ad7309ccf33692f5c8283064f499ba66249f888da4b6ab9e052c150",
-      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_sha256": "aec3b3264e7eab559cf6460c05471379555c28f1586eec0881c440f15e0d94e1",
+      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7696,8 +7697,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "1cc01d4d13e9d4cb2d0227a8d18cde2597a31d51efbb2a92e80fb5cd56079563",
-      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_sha256": "20486580e5803334ce9b169203f9499e8e4e9384423f2d0032119e55595c0af4",
+      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9070,7 +9072,6 @@
       ],
       "page_sha256": "eb041fc768cf65e9afb6b943550c1678cfff4fa2eb9ea273801779ca8bc2757a",
       "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9120,7 +9121,6 @@
       ],
       "page_sha256": "7302652c5bffa318dc06af86c1a060cf1073ef30843ee7abd863a3876f2cefdc",
       "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9170,7 +9170,6 @@
       ],
       "page_sha256": "6d2de714b82093c64585430329e0071bc3c29ce671d6444df22b496f3629c530",
       "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9220,7 +9219,6 @@
       ],
       "page_sha256": "3adf97a6c7dbebe09cbe71d6909c4cabc8bdd2e63134bc9ef86e80f309d8ea34",
       "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9270,7 +9268,6 @@
       ],
       "page_sha256": "04a6f45fe39a8587083dae6fb6ce0ecbe31a9b4ae78697e38d814edf9ffc11bd",
       "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9320,7 +9317,6 @@
       ],
       "page_sha256": "981869e1b6395c08e03e96e1bdf31f9ea8da1b1b9acee2e5f1f18f377943001d",
       "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9370,7 +9366,6 @@
       ],
       "page_sha256": "87fc6a4736cb8cf21c9315d8a58f428d264575d037b857545b12e1a0545cd63d",
       "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9420,7 +9415,6 @@
       ],
       "page_sha256": "990f70d980555550745280ea11ede8dc7288f92bc800d44dfdaa40862235eee7",
       "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9468,8 +9462,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "2b2f046727d1115215b102612a66367640a01d06ea3fb8ba9403cc6384547c24",
-      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_sha256": "37a04f2124da3df6506d12eb46d587e02fd78505ff22f843f3e6844e075eacc2",
+      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9517,8 +9512,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "9d52ac29285ba7d2ca2d3faae9aae616be6e3626b366ce364c9403f0070eaeb3",
-      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_sha256": "8f9d84f43f51e679b2c050fea4b23c14efdadd7ed69f11f79491e751c0a5f236",
+      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9566,8 +9562,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "f2b8e97dcc34b785f1b4c14b874a8cca8eee03e912896fc2c9780efae79def15",
-      "source_observed_at": "2026-12-19T18:22:13.644763+00:00",
+      "page_sha256": "611ffc775f99825bcb1a3fdab3e8d116945663ba49df7a1d2429675697e75a99",
+      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9615,8 +9612,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "5b704919365fb746c1e61cd506f8caab19436728af5e0a58130cf747f3e61e62",
-      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_sha256": "3e9ec2a4c4b5b85a39dc207d975e62d9291e7544a0fb2ae8c9c254de079725c5",
+      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9664,8 +9662,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "94a471c4040ca5d8d6040005a345f699f88df0865bea3ba4c5d4c5cfa8ac17c9",
-      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_sha256": "2b1de3d0722000f3ff475f0f387af31fd6e3076893cd6e1a2686e9efb3517e1a",
+      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9713,8 +9712,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "ec3fd47a1890fcf096fb563fcf2afee98ad87faecb354148fde5743e4ddc26d1",
-      "source_observed_at": "2026-12-20T00:37:30.297728+00:00",
+      "page_sha256": "db281dbdbdbb77dc975668a712bb91bc124b59b8734438b899a3960b65fa247b",
+      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9763,17 +9763,17 @@
     {
       "url": "https://products.fourthwall.com/black-glossy-mug",
       "required_buyer_payment_for_25_contribution_floor_cents": 4448,
-      "observed_at": "2026-12-19T18:22:13.644763+00:00"
+      "observed_at": "2026-12-21T06:38:30.236643+00:00"
     },
     {
       "url": "https://products.fourthwall.com/ceramic-mug-with-color-inside-1",
       "required_buyer_payment_for_25_contribution_floor_cents": 4448,
-      "observed_at": "2026-12-19T18:22:13.644763+00:00"
+      "observed_at": "2026-12-21T06:38:30.236643+00:00"
     },
     {
       "url": "https://products.fourthwall.com/bella-canvas-unisex-supersoft-t-shirt-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 4491,
-      "observed_at": "2026-12-19T18:22:13.644763+00:00"
+      "observed_at": "2026-12-21T06:38:30.236643+00:00"
     },
     {
       "url": "https://products.fourthwall.com/all-over-print-basic-pillow-case",
@@ -9798,7 +9798,7 @@
     {
       "url": "https://products.fourthwall.com/comfort-colors-garment-dyed-heavyweight-t-shirt-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 4893,
-      "observed_at": "2026-12-19T18:22:13.644763+00:00"
+      "observed_at": "2026-12-21T06:38:30.236643+00:00"
     },
     {
       "url": "https://products.fourthwall.com/yupoong-classic-dad-hat",
@@ -9833,12 +9833,12 @@
     {
       "url": "https://products.fourthwall.com/as-colour-premium-oversized-faded-t-shirt-dtfx",
       "required_buyer_payment_for_25_contribution_floor_cents": 5840,
-      "observed_at": "2026-12-19T12:23:48.144158+00:00"
+      "observed_at": "2026-12-21T06:38:30.236643+00:00"
     },
     {
       "url": "https://products.fourthwall.com/as-colour-unisex-premium-heavyweight-long-sleeve-shirt-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 5964,
-      "observed_at": "2026-12-19T12:23:48.144158+00:00"
+      "observed_at": "2026-12-21T06:38:30.236643+00:00"
     },
     {
       "url": "https://products.fourthwall.com/framed-high-quality-matte-poster-printed",
@@ -9888,7 +9888,7 @@
     {
       "url": "https://products.fourthwall.com/as-colour-unisex-premium-relaxed-hoodie-dtfx",
       "required_buyer_payment_for_25_contribution_floor_cents": 7826,
-      "observed_at": "2026-12-19T12:23:48.144158+00:00"
+      "observed_at": "2026-12-21T06:38:30.236643+00:00"
     },
     {
       "url": "https://products.fourthwall.com/stanley-stella-unisex-organic-side-pocket-hoodie-dtg",
