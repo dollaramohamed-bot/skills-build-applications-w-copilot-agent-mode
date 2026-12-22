@@ -4,24 +4,17 @@
     "product_categories": "unrestricted",
     "available_spend_cents": 0
   },
-  "observed_at": "2026-12-21T18:23:33.721485+00:00",
-  "run_id": "50868548602",
+  "observed_at": "2026-12-22T00:37:31.307713+00:00",
+  "run_id": "50936794683",
   "mode": "live_public_research",
   "sources": [
     {
       "url": "https://royalcraftwood.com/collections/storage-organization",
       "status": "fetched",
-      "sha256": "dd430ecb4d9db7bd8f862d1bfacddbfb15130f3f6a426a8b6bd1f7cc8e4ea761",
+      "sha256": "cbe2d0a199d3a5eb3103bdf161f8576b3e911ac03df17c91b15ab16aa8ae2fb9",
       "product_urls": [
         "https://royalcraftwood.com/products/bamboo-bathroom-organizer",
-        "https://royalcraftwood.com/products/bamboo-cheese-board-16x10",
-        "https://royalcraftwood.com/products/bamboo-cheese-board-xxl-with-cutlery-set",
-        "https://royalcraftwood.com/products/bamboo-cutting-board-m-15x10",
-        "https://royalcraftwood.com/products/bamboo-cutting-board-s-12x8",
         "https://royalcraftwood.com/products/bamboo-cutting-board-set-of-3",
-        "https://royalcraftwood.com/products/bamboo-cutting-board-set-of-4",
-        "https://royalcraftwood.com/products/bamboo-cutting-board-set-of-5",
-        "https://royalcraftwood.com/products/bamboo-cutting-board-xxl-20x14",
         "https://royalcraftwood.com/products/bamboo-drawer-dividers-22-black",
         "https://royalcraftwood.com/products/bamboo-drawer-dividers-22-gray",
         "https://royalcraftwood.com/products/bamboo-drawer-dividers-22-natural",
@@ -40,34 +33,21 @@
         "https://royalcraftwood.com/products/bamboo-utensil-drawer-organizer-natural",
         "https://royalcraftwood.com/products/bamboo-utensil-drawer-organizer-white",
         "https://royalcraftwood.com/products/bathtub-caddy-tray-lite-natural",
-        "https://royalcraftwood.com/products/cheese-and-cracker-tray",
-        "https://royalcraftwood.com/products/cheese-board-with-knives-16-5x11",
-        "https://royalcraftwood.com/products/cheese-board-with-slate-plate",
-        "https://royalcraftwood.com/products/cutting-board-xl-18x12",
-        "https://royalcraftwood.com/products/dish-washing-brush",
-        "https://royalcraftwood.com/products/extra-large-cutting-board",
-        "https://royalcraftwood.com/products/foldable-bathtub-caddy-tray-black",
-        "https://royalcraftwood.com/products/foldable-bathtub-caddy-tray-brown",
-        "https://royalcraftwood.com/products/food-grade-mineral-oil",
         "https://royalcraftwood.com/products/jewelry-box-organizer",
-        "https://royalcraftwood.com/products/rotating-cheese-board-with-knives",
-        "https://royalcraftwood.com/products/round-cheese-board",
         "https://royalcraftwood.com/products/silverware-tray",
-        "https://royalcraftwood.com/products/storage-box-set-of-5-brown",
-        "https://royalcraftwood.com/products/wood-charcuterie-board",
-        "https://royalcraftwood.com/products/wood-cutting-board-set-of-2"
+        "https://royalcraftwood.com/products/storage-box-set-of-5-brown"
       ]
     },
     {
       "url": "https://trends.google.com/trending/rss?geo=US",
       "status": "fetched",
-      "sha256": "0e5793a0e3df2e007e0a86e4b91c9012a800ffa51a4a841966846845b4f53bda",
+      "sha256": "9e954001534a6180fbdc273e4a98e601f453843844020b04ec924e9cb17c2680",
       "product_urls": []
     },
     {
       "url": "https://products.fourthwall.com/",
       "status": "fetched",
-      "sha256": "032736c838696b206e154d4120f73d1b5af02a1fef9275e3a1b6377b7db9e9c9",
+      "sha256": "a2172b3a87e03bd7bd07e7201b48a36a7ee221369ad1e0d1ebdb1d8d867a0686",
       "product_urls": [
         "https://products.fourthwall.com/all-over-print-basic-pillow-case",
         "https://products.fourthwall.com/all-over-print-mens-leggings",
@@ -153,53 +133,53 @@
       ]
     }
   ],
-  "scan_cursor": 1308,
+  "scan_cursor": 1316,
   "market_attention_queries": [
     {
-      "query": "capitals vs maple leafs",
-      "published": "Mon, 21 Dec 2026 10:10:00 -0800"
+      "query": "ryan seacrest",
+      "published": "Mon, 21 Dec 2026 16:20:00 -0800"
     },
     {
-      "query": "market",
-      "published": "Mon, 21 Dec 2026 10:10:00 -0800"
+      "query": "utah state basketball",
+      "published": "Mon, 21 Dec 2026 16:20:00 -0800"
     },
     {
-      "query": "taika waititi",
-      "published": "Mon, 21 Dec 2026 10:10:00 -0800"
+      "query": "bucks vs spurs",
+      "published": "Mon, 21 Dec 2026 16:10:00 -0800"
     },
     {
-      "query": "adam schefter",
-      "published": "Mon, 21 Dec 2026 10:10:00 -0800"
+      "query": "suns vs timberwolves",
+      "published": "Mon, 21 Dec 2026 16:10:00 -0800"
     },
     {
-      "query": "spacex stock",
-      "published": "Mon, 21 Dec 2026 10:00:00 -0800"
+      "query": "grizzlies vs pelicans",
+      "published": "Mon, 21 Dec 2026 16:10:00 -0800"
     },
     {
-      "query": "rio ave vs benfica",
-      "published": "Mon, 21 Dec 2026 10:00:00 -0800"
+      "query": "florida a&m vs florida",
+      "published": "Mon, 21 Dec 2026 16:10:00 -0800"
     },
     {
-      "query": "ap top 25",
-      "published": "Mon, 21 Dec 2026 10:00:00 -0800"
+      "query": "meta anna's archive piracy lawsuit",
+      "published": "Mon, 21 Dec 2026 16:10:00 -0800"
     },
     {
-      "query": "jim cramer stock picks",
-      "published": "Mon, 21 Dec 2026 10:00:00 -0800"
+      "query": "texas tech vs duke",
+      "published": "Mon, 21 Dec 2026 16:00:00 -0800"
     },
     {
-      "query": "the pitt season 3 trailer",
-      "published": "Mon, 21 Dec 2026 09:50:00 -0800"
+      "query": "alabama vs iowa",
+      "published": "Mon, 21 Dec 2026 16:00:00 -0800"
     },
     {
-      "query": "rosie o'donnell saved by blake",
-      "published": "Mon, 21 Dec 2026 09:50:00 -0800"
+      "query": "sc state vs west virginia",
+      "published": "Mon, 21 Dec 2026 16:00:00 -0800"
     }
   ],
   "market_references": [
     {
       "url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-      "observed_at": "2026-12-21T18:23:33.721485+00:00",
+      "observed_at": "2026-12-22T00:37:31.307713+00:00",
       "page_status": "fetched",
       "products": [
         {
@@ -2209,7 +2189,7 @@
       "market_price_comparison": {
         "status": "posted_price_comparison_only",
         "reference_url": "https://deverror101-shop.fourthwall.com/products/black-glossy-mug",
-        "observed_at": "2026-12-21T18:23:33.721485+00:00",
+        "observed_at": "2026-12-22T00:37:31.307713+00:00",
         "reference_minimum_price_cents": 1400,
         "contribution_ceiling_if_buyer_pays_shipping_cents": 364,
         "contribution_ceiling_if_seller_pays_shipping_cents": -305,
@@ -4096,7 +4076,6 @@
       ],
       "page_sha256": "9b0118d346befea3aa9e28d1cf7232ca70f4da8ea48e76e6f96df2a9233a16a5",
       "source_observed_at": "2026-12-21T18:23:33.721485+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4151,7 +4130,6 @@
       ],
       "page_sha256": "b2fcfb4b56784de1f5435461289fe3afc05bd60917fe1e400d40312aefdbbee2",
       "source_observed_at": "2026-12-21T18:23:33.721485+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4228,7 +4206,6 @@
       ],
       "page_sha256": "fe01c1edc70cb6fe5f0d6a198c7f5e3172f51e6fe19942daa72c49004452ca25",
       "source_observed_at": "2026-12-21T18:23:33.721485+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4320,7 +4297,6 @@
       ],
       "page_sha256": "35db7766f57e8dc69f95bf8a5b43613297642807c2aaf70fc5bb4e24350aaec6",
       "source_observed_at": "2026-12-21T18:23:33.721485+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4375,7 +4351,6 @@
       ],
       "page_sha256": "9f2ca9d97eb00d8324f33ae21b6c7caa32d7652ab8d032f80c2a4cdfc415c29b",
       "source_observed_at": "2026-12-21T18:23:33.721485+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4430,7 +4405,6 @@
       ],
       "page_sha256": "8b7fdfc15b081d0063532f093c2d1df28911123eb8d2d0548ae98e8a498d4865",
       "source_observed_at": "2026-12-21T18:23:33.721485+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4485,7 +4459,6 @@
       ],
       "page_sha256": "d1ed32812b6630489e2513a6b09d210dc9c3169aa8188947cb802ad84081b1ff",
       "source_observed_at": "2026-12-21T18:23:33.721485+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4540,7 +4513,6 @@
       ],
       "page_sha256": "ae872d180ea78ade11fe6c0d01b208c7a2813fb1bd71d24e5c045f81ab9bfb49",
       "source_observed_at": "2026-12-21T18:23:33.721485+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4609,8 +4581,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "46f766fbd99d717ea2a4cdf2cb10909ba3b58c8b3766678fedda7d4429f081a2",
-      "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
+      "page_sha256": "839bd9f7012f43f9e1db537983dee69a548661732085dad3660d7bf001e31748",
+      "source_observed_at": "2026-12-22T00:37:31.307713+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4665,8 +4638,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 10,
-                      "maxValue": 12,
+                      "minValue": 8,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -4695,8 +4668,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 10,
-                      "maxValue": 12,
+                      "minValue": 8,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -4725,8 +4698,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 10,
-                      "maxValue": 12,
+                      "minValue": 8,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -4745,8 +4718,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "e783b2c28b8402ca11849697537051e848c797fc599939121739afee9840c34b",
-      "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
+      "page_sha256": "eaea7a3ec4233eb975b89c8c7094cc20b8815cef2a8c648bc224f89607bde960",
+      "source_observed_at": "2026-12-22T00:37:31.307713+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4783,8 +4757,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 10,
-                "maxValue": 12,
+                "minValue": 8,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -4806,8 +4780,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 10,
-                "maxValue": 12,
+                "minValue": 8,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -4829,8 +4803,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 10,
-                "maxValue": 12,
+                "minValue": 8,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -4882,8 +4856,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "177d9043bc6670b21300e0882b263f3b90f2712f94ef1627950233f4e3a923fa",
-      "source_observed_at": "2026-12-20T06:28:09.721454+00:00",
+      "page_sha256": "0591d0dff5be576ac2dce698640e2115bc4ec96aab5f64c9a3d3fce18226cad7",
+      "source_observed_at": "2026-12-22T00:37:31.307713+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4936,8 +4911,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "444f6ae5d0676bdfdde0a3da3f4cd539fbebe641601b245510bcbc4831b0de1f",
-      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_sha256": "76a99649876e8ec60d0daf387747f5c6a7cb797426b5c7f19ed2fd9c60b4b90d",
+      "source_observed_at": "2026-12-22T00:37:31.307713+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -4992,8 +4968,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 10,
-                      "maxValue": 12,
+                      "minValue": 8,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5022,8 +4998,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 10,
-                      "maxValue": 12,
+                      "minValue": 8,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5052,8 +5028,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 10,
-                      "maxValue": 12,
+                      "minValue": 8,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5072,8 +5048,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "45e1473ea8f67db695fcf5c1fd35fa88de0fdb62fe976d7ce8033dce9bb715fe",
-      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_sha256": "9c543aa4547838e84f1317c3c4dfaa79ccde8e05d65750f4c09f5078e3c0cef2",
+      "source_observed_at": "2026-12-22T00:37:31.307713+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5110,8 +5087,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 10,
-                "maxValue": 12,
+                "minValue": 8,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5133,8 +5110,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 10,
-                "maxValue": 12,
+                "minValue": 8,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5156,8 +5133,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 10,
-                "maxValue": 12,
+                "minValue": 8,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5211,8 +5188,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 10,
-                      "maxValue": 12,
+                      "minValue": 9,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5241,8 +5218,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 10,
-                      "maxValue": 12,
+                      "minValue": 9,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5271,8 +5248,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 10,
-                      "maxValue": 12,
+                      "minValue": 9,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5291,8 +5268,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "ec3f4ad82218c2adab9f0cc6763c10ca8150cc79e1e7fab4deb298449c0132db",
-      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_sha256": "ad5e74fe29fd3f46246cfcd942d705915522dfc8859b721f7ad4c142e2ea7dbc",
+      "source_observed_at": "2026-12-22T00:37:31.307713+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5329,8 +5307,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 10,
-                "maxValue": 12,
+                "minValue": 9,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5352,8 +5330,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 10,
-                "maxValue": 12,
+                "minValue": 9,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5375,8 +5353,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 10,
-                "maxValue": 12,
+                "minValue": 9,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5430,8 +5408,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 11,
+                      "minValue": 8,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5460,8 +5438,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 11,
+                      "minValue": 8,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5490,8 +5468,8 @@
                   },
                   "deliveryTime": {
                     "transitTime": {
-                      "minValue": 9,
-                      "maxValue": 11,
+                      "minValue": 8,
+                      "maxValue": 13,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5510,8 +5488,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "241b1694a86a2a5e87ab4a9f0fcd778545040d8a484fd7cd3c82d2b69d6d280f",
-      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_sha256": "07e3f83a092c79a8f70d91df5195d55be8180342682ac7175ef6cb46894d338c",
+      "source_observed_at": "2026-12-22T00:37:31.307713+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5548,8 +5527,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 11,
+                "minValue": 8,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5571,8 +5550,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 11,
+                "minValue": 8,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5594,8 +5573,8 @@
             },
             "transit_time": {
               "transitTime": {
-                "minValue": 9,
-                "maxValue": 11,
+                "minValue": 8,
+                "maxValue": 13,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5650,7 +5629,7 @@
                   "deliveryTime": {
                     "transitTime": {
                       "minValue": 9,
-                      "maxValue": 11,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5680,7 +5659,7 @@
                   "deliveryTime": {
                     "transitTime": {
                       "minValue": 9,
-                      "maxValue": 11,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5710,7 +5689,7 @@
                   "deliveryTime": {
                     "transitTime": {
                       "minValue": 9,
-                      "maxValue": 11,
+                      "maxValue": 14,
                       "unitCode": "d",
                       "@type": "QuantitativeValue"
                     },
@@ -5729,8 +5708,9 @@
           "cost_basis": "Supplier catalog starting costs; exact variant quote unverified"
         }
       ],
-      "page_sha256": "fec4a9b2b5e6ecc32409b1a4ca72e960b62db582515f18912269973f5aa43fa9",
-      "source_observed_at": "2026-12-20T12:23:45.831223+00:00",
+      "page_sha256": "4ca092c853e09709b032264a98014bd28cac2766dfb9b721da663e3ee071fa7e",
+      "source_observed_at": "2026-12-22T00:37:31.307713+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -5768,7 +5748,7 @@
             "transit_time": {
               "transitTime": {
                 "minValue": 9,
-                "maxValue": 11,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5791,7 +5771,7 @@
             "transit_time": {
               "transitTime": {
                 "minValue": 9,
-                "maxValue": 11,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -5814,7 +5794,7 @@
             "transit_time": {
               "transitTime": {
                 "minValue": 9,
-                "maxValue": 11,
+                "maxValue": 14,
                 "unitCode": "d",
                 "@type": "QuantitativeValue"
               },
@@ -7647,204 +7627,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "aec3b3264e7eab559cf6460c05471379555c28f1586eec0881c440f15e0d94e1",
-      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "requires_wholesale_quote"
-      }
-    },
-    {
-      "url": "https://royalcraftwood.com/products/bamboo-cheese-board-16x10",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
-      ],
-      "public_product_data": [
-        {
-          "name": "Cheese Board, 15.5\u201d x 10\u201d",
-          "sku": "RCW-CHSBO-SM",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "20486580e5803334ce9b169203f9499e8e4e9384423f2d0032119e55595c0af4",
-      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "requires_wholesale_quote"
-      }
-    },
-    {
-      "url": "https://royalcraftwood.com/products/bamboo-cheese-board-xxl-with-cutlery-set",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
-      ],
-      "public_product_data": [
-        {
-          "name": "Cheese Board XXL with Cutlery Set",
-          "sku": "RCW-CHBXXL-KNS",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "09168b00ea166dab6fd3238fe893fecc4485500b58bed30b2aedb1059b69b08d",
-      "source_observed_at": "2026-12-21T12:26:29.936814+00:00",
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "requires_wholesale_quote"
-      }
-    },
-    {
-      "url": "https://royalcraftwood.com/products/bamboo-cutting-board-m-15x10",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
-      ],
-      "public_product_data": [
-        {
-          "name": "Cutting Board L, 15\u201dx10\u201d",
-          "sku": "RCW-CUTBO-M",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "206771baa918e54a1db46df869883cd65e71fcba37dadef0bd8e958653786988",
-      "source_observed_at": "2026-12-21T12:26:29.936814+00:00",
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "requires_wholesale_quote"
-      }
-    },
-    {
-      "url": "https://royalcraftwood.com/products/bamboo-cutting-board-s-12x8",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
-      ],
-      "public_product_data": [
-        {
-          "name": "Cutting Board M, 12\u201dx8\u201d",
-          "sku": "RCW-CUTBO-S",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "246fd737c54825546eb2eab87dc3f950ef3ed400a711db9bcc648f4232e25ff2",
-      "source_observed_at": "2026-12-21T12:26:29.936814+00:00",
+      "page_sha256": "e9a5d953c989fef74479d6ed6f106d0983970c21e77542da3011dfd2618242a0",
+      "source_observed_at": "2026-12-22T00:37:31.307713+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -7892,155 +7677,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "2d2a6b3d190aed0045a3e892e84e984e9fa24a01f527f6e40c622fb30cff7524",
-      "source_observed_at": "2026-12-21T12:26:29.936814+00:00",
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "requires_wholesale_quote"
-      }
-    },
-    {
-      "url": "https://royalcraftwood.com/products/bamboo-cutting-board-set-of-4",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
-      ],
-      "public_product_data": [
-        {
-          "name": "Cutting Board Set of 4, Bamboo",
-          "sku": "RCW-CUTBO-SET-4",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "71219b2423cacb96d3b9a5b8f3f8950395b78cc99f815c12483fa85b7242105e",
-      "source_observed_at": "2026-12-21T12:26:29.936814+00:00",
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "requires_wholesale_quote"
-      }
-    },
-    {
-      "url": "https://royalcraftwood.com/products/bamboo-cutting-board-set-of-5",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
-      ],
-      "public_product_data": [
-        {
-          "name": "Cutting Board Set of 5, Bamboo",
-          "sku": "RCW-CUTBO-SET-5",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "6f8e04100a61cb42c8f4f62080e3bedbf67597c79acb57e74689bdd660a6023c",
-      "source_observed_at": "2026-12-21T12:26:29.936814+00:00",
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "requires_wholesale_quote"
-      }
-    },
-    {
-      "url": "https://royalcraftwood.com/products/bamboo-cutting-board-xxl-20x14",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
-      ],
-      "public_product_data": [
-        {
-          "name": "Cutting Board XXL, 20\u201dx14\u201d",
-          "sku": "RCW-CUTBO-XL",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "ffe2abc585b60c282f41dcfa960ea2b91ccfc99638fdb6c01c678e0afcb9dcf4",
-      "source_observed_at": "2026-12-21T12:26:29.936814+00:00",
+      "page_sha256": "f781f7ede6d51d6b483991c9117133ead4c61f4eca4a2960ac060cf76be5a855",
+      "source_observed_at": "2026-12-22T00:37:31.307713+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8088,8 +7727,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "90884ad05d6a2b500b165e5efe0f6b0870a3e3b2e14bdb0efa6742f6d153eec5",
-      "source_observed_at": "2026-12-21T12:26:29.936814+00:00",
+      "page_sha256": "f523d3ff0f4272249f634c3fce328a1de213ddd94e995019e371a47834650da6",
+      "source_observed_at": "2026-12-22T00:37:31.307713+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8137,8 +7777,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "0b63cab5532048ddd8923d6652e8f3230bf6a61f15c0ac7197db21b2ee768a2c",
-      "source_observed_at": "2026-12-21T18:23:33.721485+00:00",
+      "page_sha256": "1775c39d52b90a7f2f32150c634e4e09edf4c7773138c630ef7121c1d00c3138",
+      "source_observed_at": "2026-12-22T00:37:31.307713+00:00",
       "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
@@ -8187,8 +7827,8 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "58ba97d4368afb78dd3310b1b2f7f22930f61bc51e4b73aeb7de4b49d092793f",
-      "source_observed_at": "2026-12-21T18:23:33.721485+00:00",
+      "page_sha256": "bcfba77c7dd63ac151d691b964d9e4016b791f58cc07c3566dab2f7a1ac9f8e2",
+      "source_observed_at": "2026-12-22T00:37:31.307713+00:00",
       "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
@@ -8239,7 +7879,6 @@
       ],
       "page_sha256": "d4af47bbc4663d579dc5f6ec70cd06cbe854156740163c4e8de9eb479a88887e",
       "source_observed_at": "2026-12-21T18:23:33.721485+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8289,7 +7928,6 @@
       ],
       "page_sha256": "71cc88e27fdb7055b334d75b17ffa4b2a24d51b1f846c1e68582c2df50870d21",
       "source_observed_at": "2026-12-21T18:23:33.721485+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8339,7 +7977,6 @@
       ],
       "page_sha256": "b97a1afb24eb4b56e3895c2ee80332a64e278c281172e70ffa5fc9e78d789efd",
       "source_observed_at": "2026-12-21T18:23:33.721485+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8389,7 +8026,6 @@
       ],
       "page_sha256": "3254e3aa44c74478811bcac4e969d6d11d9fbf1877a937c9ef917b47be5b88f4",
       "source_observed_at": "2026-12-21T18:23:33.721485+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8439,7 +8075,6 @@
       ],
       "page_sha256": "d90f9e5fff412961238167867197993d0a30eb0c6cafecc3658d874b4ccd5527",
       "source_observed_at": "2026-12-21T18:23:33.721485+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8489,7 +8124,6 @@
       ],
       "page_sha256": "8879af230849754e1155a7a782b28412cdb8f6c84fb3ec077a7b29626d99d48f",
       "source_observed_at": "2026-12-21T18:23:33.721485+00:00",
-      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -8955,447 +8589,6 @@
       }
     },
     {
-      "url": "https://royalcraftwood.com/products/cheese-and-cracker-tray",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
-      ],
-      "public_product_data": [
-        {
-          "name": "Cheese Board Set with Slate Plate",
-          "sku": "RCW-CHBSLPL-ST",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "2ce8fd516526a2de6f6255e26ea7af376572c38b6b1eed51b64d12b1a7b4bc1f",
-      "source_observed_at": "2026-12-20T18:23:45.954142+00:00",
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "requires_wholesale_quote"
-      }
-    },
-    {
-      "url": "https://royalcraftwood.com/products/cheese-board-with-knives-16-5x11",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
-      ],
-      "public_product_data": [
-        {
-          "name": "Cheese Board w/knives, 16.5\"x11\"",
-          "sku": "RCW-CHSBO-KNS",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "f9c7779bced39b968c6d8e6f1cffde38380e21f9fb59e32dbd2d8ea10bdcd169",
-      "source_observed_at": "2026-12-20T18:23:45.954142+00:00",
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "requires_wholesale_quote"
-      }
-    },
-    {
-      "url": "https://royalcraftwood.com/products/cheese-board-with-slate-plate",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
-      ],
-      "public_product_data": [
-        {
-          "name": "Cheese Board with Slate Plate",
-          "sku": "RCW-CHBSLPL",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "eb041fc768cf65e9afb6b943550c1678cfff4fa2eb9ea273801779ca8bc2757a",
-      "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "requires_wholesale_quote"
-      }
-    },
-    {
-      "url": "https://royalcraftwood.com/products/cutting-board-xl-18x12",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
-      ],
-      "public_product_data": [
-        {
-          "name": "Cutting Board XL, 18\u201dx12\u201d",
-          "sku": "RCW-CUTBO-L",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "7302652c5bffa318dc06af86c1a060cf1073ef30843ee7abd863a3876f2cefdc",
-      "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "requires_wholesale_quote"
-      }
-    },
-    {
-      "url": "https://royalcraftwood.com/products/dish-washing-brush",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
-      ],
-      "public_product_data": [
-        {
-          "name": "Dish Washing Brush",
-          "sku": "RCW-DWB-BMB",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "6d2de714b82093c64585430329e0071bc3c29ce671d6444df22b496f3629c530",
-      "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "requires_wholesale_quote"
-      }
-    },
-    {
-      "url": "https://royalcraftwood.com/products/extra-large-cutting-board",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
-      ],
-      "public_product_data": [
-        {
-          "name": "Cutting Board 3XL, 24\u201d x 18\u201d",
-          "sku": "RCW-CUTBO-3XL",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "3adf97a6c7dbebe09cbe71d6909c4cabc8bdd2e63134bc9ef86e80f309d8ea34",
-      "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "requires_wholesale_quote"
-      }
-    },
-    {
-      "url": "https://royalcraftwood.com/products/foldable-bathtub-caddy-tray-black",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
-      ],
-      "public_product_data": [
-        {
-          "name": "Foldable Bathtub Caddy Tray, Black",
-          "sku": "RCW-FLD-CAD-BLK",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "04a6f45fe39a8587083dae6fb6ce0ecbe31a9b4ae78697e38d814edf9ffc11bd",
-      "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "requires_wholesale_quote"
-      }
-    },
-    {
-      "url": "https://royalcraftwood.com/products/foldable-bathtub-caddy-tray-brown",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
-      ],
-      "public_product_data": [
-        {
-          "name": "Foldable Bathtub Caddy Tray, Brown",
-          "sku": "RCW-FLD-CAD-BRW",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "981869e1b6395c08e03e96e1bdf31f9ea8da1b1b9acee2e5f1f18f377943001d",
-      "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "requires_wholesale_quote"
-      }
-    },
-    {
-      "url": "https://royalcraftwood.com/products/food-grade-mineral-oil",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
-      ],
-      "public_product_data": [
-        {
-          "name": "Cutting Board Mineral Oil, 300ml",
-          "sku": "RCW-CBOIL-300",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "87fc6a4736cb8cf21c9315d8a58f428d264575d037b857545b12e1a0545cd63d",
-      "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "requires_wholesale_quote"
-      }
-    },
-    {
       "url": "https://royalcraftwood.com/products/jewelry-box-organizer",
       "decision": "hold",
       "missing": [
@@ -9419,106 +8612,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "990f70d980555550745280ea11ede8dc7288f92bc800d44dfdaa40862235eee7",
-      "source_observed_at": "2026-12-21T00:44:13.554000+00:00",
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "requires_wholesale_quote"
-      }
-    },
-    {
-      "url": "https://royalcraftwood.com/products/rotating-cheese-board-with-knives",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
-      ],
-      "public_product_data": [
-        {
-          "name": "Cheese Board Set, Round",
-          "sku": "RCW-CUTBO-CPTS",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "37a04f2124da3df6506d12eb46d587e02fd78505ff22f843f3e6844e075eacc2",
-      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "requires_wholesale_quote"
-      }
-    },
-    {
-      "url": "https://royalcraftwood.com/products/round-cheese-board",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
-      ],
-      "public_product_data": [
-        {
-          "name": "Cheese Board, Round",
-          "sku": "RCW-RCHSBO",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "8f9d84f43f51e679b2c050fea4b23c14efdadd7ed69f11f79491e751c0a5f236",
-      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
+      "page_sha256": "167bdc4a233f0325ba3f699224c50dfa78f1e853afc2bd37302a4bc7b7add20a",
+      "source_observed_at": "2026-12-22T00:37:31.307713+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9566,8 +8662,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "611ffc775f99825bcb1a3fdab3e8d116945663ba49df7a1d2429675697e75a99",
-      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
+      "page_sha256": "e9f94b784d65727448b163495a7cb88395edef90fa6ba449397e594ca3b76ef1",
+      "source_observed_at": "2026-12-22T00:37:31.307713+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9615,106 +8712,9 @@
           "cost_basis": "Retail page only; wholesale and freight unverified"
         }
       ],
-      "page_sha256": "3e9ec2a4c4b5b85a39dc207d975e62d9291e7544a0fb2ae8c9c254de079725c5",
-      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "requires_wholesale_quote"
-      }
-    },
-    {
-      "url": "https://royalcraftwood.com/products/wood-charcuterie-board",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
-      ],
-      "public_product_data": [
-        {
-          "name": "Cheese Board Set with Side Trays",
-          "sku": "RCW-CHBXXL-ST",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "2b1de3d0722000f3ff475f0f387af31fd6e3076893cd6e1a2686e9efb3517e1a",
-      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
-      "profit_gate": {
-        "decision": "hold",
-        "missing": [
-          "price_cents",
-          "supplier_cost_cents",
-          "seller_shipping_cents",
-          "payment_fee_cents",
-          "return_reserve_cents",
-          "ad_cost_cents",
-          "other_cost_cents",
-          "cash_required_cents",
-          "quote_source",
-          "quote_expires_at",
-          "demand_source",
-          "fulfillment_source",
-          "media_rights_source"
-        ],
-        "profit_per_order_cents": null
-      },
-      "cost_screen": {
-        "status": "requires_wholesale_quote"
-      }
-    },
-    {
-      "url": "https://royalcraftwood.com/products/wood-cutting-board-set-of-2",
-      "decision": "hold",
-      "missing": [
-        "exact SKU quote",
-        "US inventory",
-        "delivery commitment",
-        "returns terms",
-        "authorized media",
-        "purchase-intent evidence",
-        "funding before payout"
-      ],
-      "public_product_data": [
-        {
-          "name": "Cutting Board Set of 2, Bamboo",
-          "sku": "RCW-CUTBO-SET-2",
-          "catalog_offers": [
-            {
-              "shippingDetails": []
-            }
-          ],
-          "cost_basis": "Retail page only; wholesale and freight unverified"
-        }
-      ],
-      "page_sha256": "db281dbdbdbb77dc975668a712bb91bc124b59b8734438b899a3960b65fa247b",
-      "source_observed_at": "2026-12-21T06:38:30.236643+00:00",
+      "page_sha256": "1b3786a61d8277a14585817dc5cd54cf984d27e303d351f6f1075aae1055cc2c",
+      "source_observed_at": "2026-12-22T00:37:31.307713+00:00",
+      "page_status": "fetched",
       "profit_gate": {
         "decision": "hold",
         "missing": [
@@ -9793,7 +8793,7 @@
     {
       "url": "https://products.fourthwall.com/stanley-stella-organic-cotton-t-shirt-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 4790,
-      "observed_at": "2026-12-20T12:23:45.831223+00:00"
+      "observed_at": "2026-12-22T00:37:31.307713+00:00"
     },
     {
       "url": "https://products.fourthwall.com/comfort-colors-garment-dyed-heavyweight-t-shirt-dtg",
@@ -9808,7 +8808,7 @@
     {
       "url": "https://products.fourthwall.com/shaka-wear-unisex-active-t-shirt-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 4995,
-      "observed_at": "2026-12-20T12:23:45.831223+00:00"
+      "observed_at": "2026-12-22T00:37:31.307713+00:00"
     },
     {
       "url": "https://products.fourthwall.com/cotton-heritage-mens-premium-heavyweight-tee-dtg",
@@ -9818,12 +8818,12 @@
     {
       "url": "https://products.fourthwall.com/otto-vintage-wash-dad-hat",
       "required_buyer_payment_for_25_contribution_floor_cents": 5191,
-      "observed_at": "2026-12-20T06:28:09.721454+00:00"
+      "observed_at": "2026-12-22T00:37:31.307713+00:00"
     },
     {
       "url": "https://products.fourthwall.com/richardson-trucker-hat-embroidery",
       "required_buyer_payment_for_25_contribution_floor_cents": 5310,
-      "observed_at": "2026-12-20T12:23:45.831223+00:00"
+      "observed_at": "2026-12-22T00:37:31.307713+00:00"
     },
     {
       "url": "https://products.fourthwall.com/as-colour-frame-cap-dtfx",
@@ -9883,7 +8883,7 @@
     {
       "url": "https://products.fourthwall.com/stanley-stella-unisex-eco-sweatshirt-dtg",
       "required_buyer_payment_for_25_contribution_floor_cents": 7450,
-      "observed_at": "2026-12-20T12:23:45.831223+00:00"
+      "observed_at": "2026-12-22T00:37:31.307713+00:00"
     },
     {
       "url": "https://products.fourthwall.com/as-colour-unisex-premium-relaxed-hoodie-dtfx",
